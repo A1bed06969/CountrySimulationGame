@@ -79,6 +79,22 @@ for pid, t in topics.items():
         events.append({'id': f'ev-{int(pid):02d}-{i+1}', 'prefId': int(pid), 'name': name, 'kind': 'festival', 'months': [m],
                        'monthStatus': 'draft', 'heritage': None, 'createdBy': 'builtin', 'source': SRC_PROTO, 'status': 'draft'})
 
+# 出典で確認した下書き(verified.txt)を反映する
+for l in lines('verified.txt'):
+    kind, pid, name, val, src = l.split('|'); pid = int(pid); t, u, a = src.split(';'); source = {'title': t, 'url': u, 'asOf': a}
+    rows = events if kind == 'event' else specialties
+    hit = [r for r in rows if r['prefId'] == pid and (r['name'] == name or name in r.get('aka', []))]
+    if not hit: raise SystemExit(f'verified.txt: 見つかりません {kind} {pid} {name}')
+    r = hit[0]
+    if kind == 'event':
+        r['months'] = [int(x) for x in val.split(',')]; r['monthStatus'] = 'verified'
+        if r['status'] == 'draft': r['source'] = source; r['status'] = 'verified'
+        else: r['monthSource'] = source
+    else:
+        a_, b_ = map(int, val.split('-')); r['season'] = [a_, b_]; r['seasonStatus'] = 'verified'
+        if r['status'] == 'draft': r['source'] = source; r['status'] = 'verified'
+        else: r['seasonSource'] = source
+
 # 歴史: 旧国名(下書き)
 history = []
 for l in lines('kuni.txt'):

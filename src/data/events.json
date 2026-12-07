@@ -897,15 +897,15 @@
   "months": [
    2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "北海道観光振興機構「さっぽろ雪まつり」(2026年2月4日〜11日)",
+   "url": "https://www.visit-hokkaido.jp/event/detail_11001.html",
+   "asOf": "2026-02"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-01-2",
@@ -915,15 +915,15 @@
   "months": [
    6
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "YOSAKOIソーラン祭り公式サイト(第35回 6月10日〜14日)",
+   "url": "https://www.yosakoi-soran.jp/?p=5755",
+   "asOf": "2026-01-13"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-02-1",
@@ -933,15 +933,15 @@
   "months": [
    4
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "JR東日本 note「弘前さくらまつり」(2026年は4月10日〜5月5日、弘前市提供)",
+   "url": "https://media.jreast.co.jp/articles/5510",
+   "asOf": "2026-03-30"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-02-2",
@@ -951,15 +951,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「青森ねぶた祭 概要」(毎年8月2日〜7日)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001539188.docx",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-03-1",
@@ -969,15 +969,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岩手県 束稲山麓地域イベントカレンダー(春の藤原まつり 5/1〜5/5)",
+   "url": "https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/074/689/ibento.pdf",
+   "asOf": "2024"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-03-2",
@@ -987,15 +987,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "盛岡市 報道発表「第49回盛岡さんさ踊りの開催について」(8月1日〜4日)",
+   "url": "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/056/053/260731kanko.pdf",
+   "asOf": "2026-07-31"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-04-1",

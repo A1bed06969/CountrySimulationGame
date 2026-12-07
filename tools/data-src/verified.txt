@@ -1,0 +1,11 @@
+# 試作版の下書きを、出典で確認したもの。build-culture.py が読み込み、status を verified にする。
+# 種類|県ID|名前|月(行事は 開催月をカンマ区切り / 特産品は 旬の 始め-終わり)|出典名;URL;いつ時点か
+# --- 1 北海道 ---
+event|1|さっぽろ雪まつり|2|北海道観光振興機構「さっぽろ雪まつり」(2026年2月4日〜11日);https://www.visit-hokkaido.jp/event/detail_11001.html;2026-02
+event|1|YOSAKOIソーラン祭り|6|YOSAKOIソーラン祭り公式サイト(第35回 6月10日〜14日);https://www.yosakoi-soran.jp/?p=5755;2026-01-13
+# --- 2 青森 ---
+event|2|弘前さくらまつり|4|JR東日本 note「弘前さくらまつり」(2026年は4月10日〜5月5日、弘前市提供);https://media.jreast.co.jp/articles/5510;2026-03-30
+event|2|青森ねぶた祭|8|国土交通省 観光庁 多言語解説文DB「青森ねぶた祭 概要」(毎年8月2日〜7日);https://www.mlit.go.jp/tagengo-db/common/001539188.docx;2026-12-07
+# --- 3 岩手 ---
+event|3|平泉の藤原まつり|5|岩手県 束稲山麓地域イベントカレンダー(春の藤原まつり 5/1〜5/5);https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/074/689/ibento.pdf;2024
+event|3|盛岡さんさ踊り|8|盛岡市 報道発表「第49回盛岡さんさ踊りの開催について」(8月1日〜4日);https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/056/053/260731kanko.pdf;2026-07-31
