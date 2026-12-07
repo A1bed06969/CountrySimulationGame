@@ -1,6 +1,8 @@
 // @ts-nocheck
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { GENS, clamp, r1, S, ratio, growthWith, approval, bump } from '../game/core';
+import { LANDMARKS, siteState, survey, stars, SURVEY_COST, PROTECT_COST } from './sites';
+import { PREF } from '../data/prefectures';
 
 export const ACTIONS={
   talk:{name:'国民と対話する',cat:'people',short:'全世代の満足度が少し上がる',meta:'費用なし ・ すぐ効く',
@@ -23,6 +25,11 @@ export const ACTIONS={
     can:()=>S.adminUsed<3&&S.other>3.01,whyNot:()=>'これ以上は削れません。',
     detail:()=>'行政経費を毎年0.5兆円減らします。長く効く節約ですが、反発で現役と若者の満足度が少し下がります。',
     run(e,L){S.other=r1(S.other-0.5);S.adminUsed++;bump('work',-2);bump('young',-1.5);bump('old',-1);L.push('行政経費を毎年0.5兆円削減することにしました。反発で満足度が少し下がります。');}},
+  survey:{name:'文化財を調査する',cat:'culture',short:'世界遺産などを探して、図鑑に登録する',meta:'費用 0.1兆円(国債) ・ 見つかる確率 75%',
+    can:()=>LANDMARKS.some(l=>!siteState(l.id)),whyNot:()=>'すべて発見済みです。',
+    detail:()=>`調査団を送り、まだ見つけていない文化財を探します。地図で県を選んでいると、その地方を優先して探します。見つけたら、図鑑から予算をつけて保護できます(1件 年${PROTECT_COST}兆円)。`,
+    run(e,L,c){c.oneOff+=SURVEY_COST;const f=survey(S.selPref);
+      L.push(f?`調査団が「${f.name}」(${PREF[f.prefId-1].n}・${stars(f.rarity)})を見つけました。図鑑に登録されました。保護すると、国民の満足度が少し上がります。`:'調査を行いましたが、今回は新しい発見はありませんでした。');}},
   wait:{name:'様子を見る',cat:'neutral',short:'何もせず、状況を見守る',meta:'費用なし',
     can:()=>true,whyNot:()=>'',
     detail:()=>'今月は何もしません。数字の動きを見守るのも、大切な判断です。',
@@ -36,7 +43,7 @@ export const ACTIONS={
     detail:()=>'国の資産を売って8兆円を得て、借金の返済にあてます。1回限りの収入で、全世代の満足度は少し下がります。',
     run(e,L,c){c.oneOff-=8;S.lastSale=S.t;GENS.forEach(k=>bump(k,-2));L.push('国の資産を売却し、8兆円を借金の返済にあてました。一度きりの手立てです。');}}
 };
-export const MAIN_ACTIONS=['talk','stim','child','care','admin','wait'];
+export const MAIN_ACTIONS=['talk','stim','child','care','admin','survey','wait'];
 export const EMERG_ACTIONS=['tax','sale'];
 
 export function hintAction(){

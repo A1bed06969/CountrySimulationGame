@@ -1,6 +1,7 @@
 // @ts-nocheck
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { PREF } from '../data/prefectures';
+import { siteCost, heritageBonus } from './sites';
 
 /*LOGIC_START*/
 export const C={
@@ -47,7 +48,7 @@ export function focusBonus(){
   const tot=PREF.reduce((a,p)=>a+p.pop,0),f=focusOf();
   return 2.5*PREF.reduce((a,p)=>a+(f[p.id]||0)*p.pop/tot,0);
 }
-export function fixedAnnual(){return C.fixed.local+C.fixed.defense+S.other+focusCost();}
+export function fixedAnnual(){return C.fixed.local+C.fixed.defense+S.other+focusCost()+siteCost();}
 export function changeTax(dpp){
   const nr=clamp(Math.round((S.taxRate+dpp/100)*1000)/1000,0.06,0.20),d=(nr-S.taxRate)*100;
   if(Math.abs(d)<1e-9)return;
@@ -76,7 +77,7 @@ export function targets(a){
   const ro=a.social/need-1,pr=a.public/C.base.public-1,er=a.edu/C.base.edu-1,cr=a.child/C.base.child-1;
   const worry=Math.max(0,ratio()-1.8)*2;
   const gE=growthWith(a)-1.0;
-  const mk=(base,parts)=>{const sum=parts.reduce((s,p)=>s+p.v,0);return {t:clamp(base+sum+(S.easy?4:0)+focusBonus(),8,92),parts};};
+  const mk=(base,parts)=>{const sum=parts.reduce((s,p)=>s+p.v,0);return {t:clamp(base+sum+(S.easy?4:0)+focusBonus()+heritageBonus(),8,92),parts};};
   return {
     old:mk(60,[{k:'social',l:'社会保障の手当て',v:220*ro},{k:'public',l:'公共投資',v:8*pr},{k:'growth',l:'景気',v:3*gE},{k:'worry',l:'財政への不安',v:-3*worry}]),
     work:mk(52,[{k:'public',l:'公共投資',v:12*pr},{k:'edu',l:'教育への投資',v:8*er},{k:'child',l:'子育て支援',v:6*cr},{k:'social',l:'社会保障の安心感',v:8*ro},{k:'growth',l:'景気',v:6*gE},{k:'worry',l:'財政への不安',v:-8*worry}]),

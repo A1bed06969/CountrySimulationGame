@@ -8,13 +8,15 @@ import { fmt, save } from '../ui/core';
 import { prefTopics, monthFests } from '../game/topics';
 import { TAGN, RURAL, ECOS } from '../data/traits';
 import { cultureHTML } from './culture';
+import { prefHeritageBonus } from '../game/sites';
+import { pinsSvg } from './sites';
 
 export function prefMix(p){const o=p.aged/100,y=Math.max(.14,Math.min(.27,.20+(.287-o)*.5));return {old:o,young:y,work:1-o-y};}
 export function prefSats(){
   const T=targets(S.alloc),pubRel=S.alloc.public/C.base.public-1,gE=growthWith(S.alloc)-1,worry=Math.max(0,ratio()-1.8)*2;
   const raw=PREF.map(p=>{const m=prefMix(p);
     const base=m.old*S.sat.old+m.young*S.sat.young+m.work*S.sat.work;
-    const aFoc=1.2*(focusOf()[p.id]||0),aPub=10*pubRel*(RURAL[p.tag]-.45),aG=5*gE*(ECOS[p.tag]-.6),aF=-(0.5-Math.min(.9,p.fis))*5*worry;
+    const aFoc=1.2*(focusOf()[p.id]||0)+prefHeritageBonus(p.id),aPub=10*pubRel*(RURAL[p.tag]-.45),aG=5*gE*(ECOS[p.tag]-.6),aF=-(0.5-Math.min(.9,p.fis))*5*worry;
     return {p,base,adj:aPub+aG+aF+aFoc,aPub,aG,aF,aFoc};});
   const totPop=PREF.reduce((a,p)=>a+p.pop,0),mean=raw.reduce((a,r)=>a+(r.base+r.adj)*r.p.pop,0)/totPop;
   const out={};raw.forEach(r=>{out[r.p.id]={v:Math.max(4,Math.min(96,mean+2.5*(r.base+r.adj-mean))),aPub:r.aPub,aG:r.aG,aF:r.aF};});
@@ -35,7 +37,7 @@ export function mapSvg(){
   const sats=prefSats(),mode=S.mapMode||'sat';
   const paths=PREF.map(p=>`<path class="pf ${S.selPref===p.id?'on':''}" d="${MAP.paths[p.id]}" fill="${colorFor(mode,p,sats)}" data-pref="${p.id}" tabindex="0" role="button" aria-label="${p.n}"/>`).join('');
   const f=MAP.frame;
-  return `<svg viewBox="-3 -3 ${MAP.w+6} ${MAP.h+6}" role="group" aria-label="日本地図。都道府県を選ぶと詳しく見られます">${paths}<rect x="${f[0]}" y="${f[1]}" width="${f[2]}" height="${f[3]}" fill="none" stroke="var(--rule)" stroke-dasharray="3 3"/></svg>`;
+  return `<svg viewBox="-3 -3 ${MAP.w+6} ${MAP.h+6}" role="group" aria-label="日本地図。都道府県を選ぶと詳しく見られます">${paths}<rect x="${f[0]}" y="${f[1]}" width="${f[2]}" height="${f[3]}" fill="none" stroke="var(--rule)" stroke-dasharray="3 3"/>${pinsSvg()}</svg>`;
 }
 export function prefPanel(sats){
   const id=S.selPref;

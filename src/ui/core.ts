@@ -2,6 +2,7 @@
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { S } from '../game/core';
 import { TERMS } from '../data/terms';
+import { LANDMARKS, foundCount } from '../game/sites';
 import { SAVE_KEY, SAVE_VERSION, migrate } from '../game/save';
 
 /* ---------- 表示 ---------- */
@@ -22,6 +23,7 @@ export function loadSave(){try{return migrate(JSON.parse(localStorage.getItem(SA
 export function topBar(){
   return `<div class="bar-top"><span class="brand">国づくり</span><div class="tools">
     <button class="tbtn" data-nav="gloss">用語 ${Object.keys(S.seen).length}/${Object.keys(TERMS).length}</button>
+    <button class="tbtn" data-nav="book">図鑑 ${foundCount()}/${LANDMARKS.length}</button>
     <button class="tbtn" data-nav="hist">年表</button>
     <button class="tbtn" data-nav="hint" aria-pressed="${S.hints}">解説 ${S.hints?'オン':'オフ'}</button></div></div>`;
 }

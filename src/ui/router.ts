@@ -2,12 +2,14 @@
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { clamp, S, newState, limits, changeTax, changeAlloc, changeFocus, setS } from '../game/core';
 import { takeAction, nextStep, newYear } from '../game/turn';
-import { app, sheet, $, fmt, save, loadSave, closeSheet, showTerm, showGloss, showHist } from '../ui/core';
+import { app, sheet, $, fmt, save, loadSave, closeSheet, showTerm, showGloss, showHist, openSheet } from '../ui/core';
 import { renderStart } from '../ui/screens/start';
 import { renderBudget, updateBudget } from '../ui/screens/budget';
 import { refreshMonth, renderMonth } from '../ui/screens/month';
 import { refreshMap } from '../ui/map';
 import { renderActions, renderResult, renderYearEnd } from '../ui/screens/result';
+import { LANDMARKS, setProtected } from '../game/sites';
+import { siteDetailHTML, bookHTML } from './sites';
 
 export function route(){
   if(!S){renderStart();return;}
@@ -17,8 +19,11 @@ export function route(){
 export function bindEvents(){
 app.addEventListener('change',ev=>{if(ev.target.id==='fsel'){S.focusSel=Number(ev.target.value)||0;refreshMonth();return;}
   if(ev.target.id==='pfsel'){S.selPref=Number(ev.target.value)||null;refreshMap();}});
-app.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('path[data-pref]')){ev.preventDefault();S.selPref=Number(ev.target.dataset.pref);refreshMap();}});
+app.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('g[data-site]')){ev.preventDefault();ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));return;}
+  if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('path[data-pref]')){ev.preventDefault();S.selPref=Number(ev.target.dataset.pref);refreshMap();}});
 app.addEventListener('click',ev=>{
+  const st=ev.target.closest('[data-site]');
+  if(st){const l=LANDMARKS.find(x=>x.id===st.dataset.site);openSheet(l?l.name:'文化財',siteDetailHTML(st.dataset.site));return;}
   const pf=ev.target.closest('[data-pref]');
   if(pf){const id=Number(pf.dataset.pref);S.selPref=S.selPref===id&&pf.tagName==='path'?null:id;refreshMap();return;}
   const t=ev.target.closest('button,[data-term]');if(!t)return;
@@ -34,6 +39,7 @@ app.addEventListener('click',ev=>{
   if(d.term){showTerm(d.term);return;}
   if(d.nav==='gloss'){showGloss();return;}
   if(d.nav==='hist'){showHist();return;}
+  if(d.nav==='book'){openSheet('文化財図鑑',bookHTML());return;}
   if(d.nav==='hint'){S.hints=!S.hints;const keep=window.scrollY;route();window.scrollTo(0,keep);save();return;}
   if(d.step){
     const k=d.step,[lo,hi]=limits(k);
@@ -50,7 +56,15 @@ app.addEventListener('click',ev=>{
   if(t.id==='next'){nextStep();save();route();return;}
   if(t.id==='newyear'){newYear();save();route();return;}
 });
-sheet.addEventListener('click',ev=>{if(ev.target.dataset&&ev.target.dataset.close)closeSheet();});
+sheet.addEventListener('click',ev=>{
+  if(ev.target.dataset&&ev.target.dataset.close){closeSheet();return;}
+  const pr=ev.target.closest('[data-protect]');
+  if(pr){const id=pr.dataset.protect;setProtected(id,pr.dataset.on==='1');save();
+    const l=LANDMARKS.find(x=>x.id===id);openSheet(l.name,siteDetailHTML(id));
+    if(S.screen==='month'){const keep=window.scrollY;route();window.scrollTo(0,keep);}return;}
+  const st=ev.target.closest('[data-site]');
+  if(st){const l=LANDMARKS.find(x=>x.id===st.dataset.site);openSheet(l.name,siteDetailHTML(st.dataset.site));}
+});
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!sheet.hidden)closeSheet();});
 }
 

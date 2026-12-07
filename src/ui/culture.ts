@@ -1,4 +1,5 @@
 // 県の詳細パネルの「文化」欄(名物・特産品、伝統工芸、行事、歴史)。
+import { prefSitesHTML } from './sites';
 import { specialtiesOf, craftsOf, eventsOf, historyOf, type Source, type Status } from '../game/culture';
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
@@ -36,6 +37,6 @@ export function cultureHTML(prefId: number): string {
     ? `<ul class="clist">${hi.map((h) => `<li><b>${esc(h.title)}</b> ${esc(h.summary)}${badge(h.status)}</li>`).join('')}</ul>`
     : '<p class="sub">まだ登録されていません。</p>';
   return `<div class="culture"><h5>県の文化</h5>
-    ${section('名物・特産品', sp.length, spBody, true)}${section('伝統工芸', cr.length, crBody)}${section('行事・祭り', ev.length, evBody)}${section('歴史', hi.length, hiBody)}
+    ${section('名物・特産品', sp.length, spBody, true)}${section('伝統工芸', cr.length, crBody)}${section('行事・祭り', ev.length, evBody)}${section('歴史', hi.length, hiBody)}${prefSitesHTML(prefId)}
     <p class="note">「確認中」は、出典の確認がまだのデータです。</p></div>`;
 }
