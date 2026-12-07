@@ -10,6 +10,8 @@ import { refreshMap } from '../ui/map';
 import { renderActions, renderResult, renderYearEnd } from '../ui/screens/result';
 import { LANDMARKS, setProtected } from '../game/sites';
 import { siteDetailHTML, bookHTML } from './sites';
+import { changeIndFocus } from '../game/industry';
+import { jobBookHTML } from './industry';
 
 export function route(){
   if(!S){renderStart();return;}
@@ -17,7 +19,8 @@ export function route(){
   window.scrollTo(0,0);
 }
 export function bindEvents(){
-app.addEventListener('change',ev=>{if(ev.target.id==='fsel'){S.focusSel=Number(ev.target.value)||0;refreshMonth();return;}
+app.addEventListener('change',ev=>{if(ev.target.id==='isel'){S.indSel=ev.target.value||'';refreshMonth();return;}
+  if(ev.target.id==='fsel'){S.focusSel=Number(ev.target.value)||0;refreshMonth();return;}
   if(ev.target.id==='pfsel'){S.selPref=Number(ev.target.value)||null;refreshMap();}});
 app.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('g[data-site]')){ev.preventDefault();ev.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));return;}
   if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('path[data-pref]')){ev.preventDefault();S.selPref=Number(ev.target.dataset.pref);refreshMap();}});
@@ -33,12 +36,15 @@ app.addEventListener('click',ev=>{
   if(d.mstep){changeAlloc(d.mstep,Number(d.d));refreshMonth();return;}
   if(d.mtax){changeTax(Number(d.d));refreshMonth();return;}
   if(d.mfocus){changeFocus(S.focusSel,Number(d.d));refreshMonth();return;}
+  if(d.ifocus){changeIndFocus(d.ifocus,Number(d.d));refreshMonth();return;}
+  if(d.ipick){S.indSel=d.ipick;refreshMonth();return;}
   if(d.fpick){S.focusSel=Number(d.fpick);refreshMonth();return;}
   if(d.view){S.view=d.view;refreshMap();return;}
   if(d.mode){S.mapMode=d.mode;refreshMap();return;}
   if(d.term){showTerm(d.term);return;}
   if(d.nav==='gloss'){showGloss();return;}
   if(d.nav==='hist'){showHist();return;}
+  if(d.nav==='jobs'){openSheet('産業と職業の図鑑',jobBookHTML());return;}
   if(d.nav==='book'){openSheet('文化財図鑑',bookHTML());return;}
   if(d.nav==='hint'){S.hints=!S.hints;const keep=window.scrollY;route();window.scrollTo(0,keep);save();return;}
   if(d.step){

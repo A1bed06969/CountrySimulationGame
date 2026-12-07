@@ -10,6 +10,7 @@ import { budgetCalc } from '../../game/turn';
 import { app, fmt, pct, ti, save, topBar } from '../../ui/core';
 import { mapCardHTML } from '../../ui/map';
 import { renderActions } from '../../ui/screens/result';
+import { industrySettingsHTML } from '../industry';
 
 export function faceOf(k){
   if(!S.face)S.face={};
@@ -75,6 +76,7 @@ export function settingsHTML(){
   ${sel?`<div class="brow"><div class="bl"><span class="bn">${PREF[sel-1].n}</span><span class="bsub">1段階ごとに年0.25兆円。最大3段階</span></div>
     <div class="stp"><button data-mfocus="1" data-d="-1" ${lv<=0?'disabled':''} aria-label="支援を減らす">−</button><output class="tabular">Lv${lv}</output><button data-mfocus="1" data-d="1" ${lv>=3?'disabled':''} aria-label="支援を増やす">＋</button></div></div>`:''}
   ${chips?`<div class="pfhint">${chips}</div>`:''}
+  ${industrySettingsHTML()}
   <h4>外交・日銀・イベント</h4><p class="sub">この設定は、国の運営に慣れてから順に開放されます。(開発中)</p>
   <p class="setsum">いまの設定だと、年間で<b>${B.deficit>=0?'赤字':'黒字'} ${fmt(Math.abs(B.deficit))}兆円</b>、1年後の借金/GDPは<b>${pct(B.endRatio)}%</b>の見込みです。</p></details>`;
 }

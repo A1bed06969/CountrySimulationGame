@@ -1,6 +1,6 @@
 // 保存データの版と移行。保存の形を変えたら SAVE_VERSION を上げ、migrate に古い形からの変換を足す。
 export const SAVE_KEY = 'kunizukuri_v1';
-export const SAVE_VERSION = 2;
+export const SAVE_VERSION = 3;
 
 export function migrate(s: any): any {
   if (!s || !s.started) return null;
@@ -9,5 +9,7 @@ export function migrate(s: any): any {
   if (v < 1) s.saveVersion = 1;
   // 1 → 2: 収集マップ(フェーズ2)の発見・保護の記録 sites を追加。
   if (v < 2) { s.sites ??= {}; s.saveVersion = 2; }
+  // 2 → 3: 産業(フェーズ3)の発展度 ind と支援 indFocus を追加。
+  if (v < 3) { s.ind ??= {}; s.indFocus ??= {}; s.saveVersion = 3; }
   return s;
 }

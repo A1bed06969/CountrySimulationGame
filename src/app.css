@@ -213,3 +213,12 @@ ul.book .sub{font-size:12px}
 #sheet .tag{display:inline-block;padding:0 6px;border-radius:4px;background:var(--soft);color:var(--indigo);font-size:11px;line-height:18px}
 #sheet .src{font-size:12px;color:var(--muted);word-break:break-all;margin-top:10px}
 #sheet .src a{color:var(--indigo)}
+/* 産業と職業(フェーズ3) */
+.devbar{display:block;height:6px;border-radius:3px;background:var(--rule);overflow:hidden;margin:4px 0}
+.devbar span{display:block;height:100%;background:var(--indigo)}
+.indrow{padding:8px 0;border-bottom:1px solid var(--rule)}
+.indrow.locked{color:var(--muted)}
+.indhead{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.indhead .tabular{margin-left:auto}
+.share3{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0}
+.share3 .s1{background:var(--good)}.share3 .s2{background:var(--warn)}.share3 .s3{background:var(--indigo)}

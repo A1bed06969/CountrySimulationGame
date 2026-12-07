@@ -2,6 +2,7 @@
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { PREF } from '../data/prefectures';
 import { siteCost, heritageBonus } from './sites';
+import { industryCost, industryGrowth } from './industry';
 
 /*LOGIC_START*/
 export const C={
@@ -48,7 +49,7 @@ export function focusBonus(){
   const tot=PREF.reduce((a,p)=>a+p.pop,0),f=focusOf();
   return 2.5*PREF.reduce((a,p)=>a+(f[p.id]||0)*p.pop/tot,0);
 }
-export function fixedAnnual(){return C.fixed.local+C.fixed.defense+S.other+focusCost()+siteCost();}
+export function fixedAnnual(){return C.fixed.local+C.fixed.defense+S.other+focusCost()+siteCost()+industryCost();}
 export function changeTax(dpp){
   const nr=clamp(Math.round((S.taxRate+dpp/100)*1000)/1000,0.06,0.20),d=(nr-S.taxRate)*100;
   if(Math.abs(d)<1e-9)return;
@@ -70,7 +71,7 @@ export function ratioStatus(r){
 export function growthWith(a){
   const pr=a.public/C.base.public-1;
   const drag=Math.min(1.5,Math.max(0,ratio()-2.3)*1.5);
-  return S.potG+C.infl+pr*0.6+(S.stim.left>0?S.stim.pp:0)+(S.shock.left>0?S.shock.pp:0)+(S.easy?0.3:0)-drag-(S.taxRate-C.taxRate0)*10;
+  return S.potG+C.infl+pr*0.6+(S.stim.left>0?S.stim.pp:0)+(S.shock.left>0?S.shock.pp:0)+(S.easy?0.3:0)-drag-(S.taxRate-C.taxRate0)*10+industryGrowth();
 }
 export function targets(a){
   const need=socialNeed();

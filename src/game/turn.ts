@@ -3,6 +3,7 @@
 import { C, GENS, clamp, S, newYearLog, limits, allocSum, fixedAnnual, ratio, rateOf, growthWith, targets, approval, eff, rng } from '../game/core';
 import { ACTIONS } from '../game/actions';
 import { reasons, snap } from '../game/voice';
+import { industryMonth } from './industry';
 
 export function randomEvent(L){
   if(S.shock.left>0||rng()>=0.05)return;
@@ -45,6 +46,7 @@ export function monthEnd(oneOff,L){
   if(S.lowStreak>=3)governmentChange(L);
   if(S.stim.left>0){S.stim.left--;if(S.stim.left===0)L.push('補正予算による景気の押し上げ効果が終わりました。');}
   if(S.shock.left>0){S.shock.left--;if(S.shock.left===0)L.push(`${S.shock.label}の影響が落ち着きました。`);}
+  industryMonth(L);
   const yl=S.yearLog;yl.rev+=revM;yl.spend+=spendM;yl.interest+=intM;
   S.t++;
   return {revM,spendM,intM,rate};
