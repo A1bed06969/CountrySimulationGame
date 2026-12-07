@@ -21,3 +21,26 @@ event|6|山形花笠まつり|8|日本政府観光局(JNTO)「山形花笠まつ
 # --- 7 福島 ---
 event|7|相馬野馬追|5|共同通信(熊本日日新聞掲載)「相馬野馬追、武者が出陣式」(2026年は5月23日開幕。試作版の7月から修正);https://kumanichi.com/articles/1994322;2026-05-23
 event|7|福島わらじまつり|8|福島市 記者発表資料(2026年8月7日〜9日);https://www.city.fukushima.fukushima.jp/material/files/group/1/kaiken2026052903.pdf;2026-05-29
+# --- 8 茨城 ---
+event|8|水戸の梅まつり|2,3|茨城県「いばらきの梅満喫特集2026」(第130回 2月11日〜3月22日);https://www.pref.ibaraki.jp/bugai/koho/kenmin/syun/20260205.html;2026-02-05
+event|8|国営ひたち海浜公園のネモフィラ|4|茨城県「国営ひたち海浜公園『ネモフィラ』見頃のご案内2026」(4月中旬が見頃);https://www.pref.ibaraki.jp/soshiki/eigyo/promo/20260522.html;2026-04
+event|8|土浦全国花火競技大会|11|ウェザーニュース(土浦市商工観光課提供)「第95回土浦全国花火競技大会」(2026年11月7日);https://weathernews.jp/hanabi/spot/1701029/;2026-12-07
+# --- 9 栃木 ---
+event|9|日光東照宮 春季例大祭|5|日本政府観光局(JNTO)「日光東照宮春季例大祭」(毎年5月17・18日);https://www.japan.travel/tw/spot/296/;2026-12-07
+event|9|宇都宮餃子まつり|11|協同組合宇都宮餃子会 プレスリリース「宇都宮餃子祭り2026」(11月7日・8日);https://kyodonewsprwire.jp/release/202610268703;2026-10-29
+# --- 10 群馬 ---
+event|10|高崎だるま市|1|高崎市 報告資料「高崎だるま市の開催について」(毎年1月1日・2日);https://www.city.takasaki.gunma.jp/uploaded/attachment/25736.pdf;2024-11-26
+event|10|前橋まつり|10|前橋市「広報まえばし」2025年11月号(10月11日・12日に開催。試作版の8月から修正);https://www.city.maebashi.gunma.jp/material/files/group/10/koho202511_p16-p17.pdf;2025-11
+# --- 11 埼玉 ---
+alias|11|秩父夜祭|秩父祭の屋台行事と神楽|
+# --- 12 千葉 ---
+event|12|成田祇園祭|7|千葉県公式観光サイト まるごとe!ちば「成田祇園祭」(2026年7月10日〜12日);https://maruchiba.jp/event/detail_12947.html;2026-12-07
+# --- 13 東京 ---
+event|13|三社祭|5|東京都公式観光サイト GO TOKYO「三社祭」(2026年5月15日〜17日);https://www.gotokyo.org/jp/spot/ev030/index.html;2026-05-18
+event|13|隅田川花火大会|7|ウェザーニュース「第49回隅田川花火大会」(2026年7月25日);https://weathernews.jp/hanabi/spot/2201007/;2026-12-07
+event|13|酉の市|11|東京都公式観光サイト GO TOKYO「浅草酉の市」(2026年11月7日・19日);https://www.gotokyo.org/tc/spot/ev090/index.html;2026-12-07
+event|13|浅草の羽子板市|12|東京都公式観光サイト GO TOKYO「浅草寺歳の市(羽子板市)」(毎年12月17〜19日);https://www.gotokyo.org/jp/spot/ev152/index.html;2025-12-20
+# --- 14 神奈川 ---
+event|14|鎌倉まつり|4|神奈川県観光協会「第68回鎌倉まつり」(4月第2日曜〜第3日曜);https://kanagawa-kankou.or.jp/event/7699;2026-12-07
+event|14|横浜開港祭|6|横浜市「広報よこはま」2026年5月号(6月1日・2日);https://www.city.yokohama.lg.jp/city-info/koho-kocho/koho/insatsubutsu/koyoko/shiban/2026/202605.files/0026_20260428.pdf;2026-04-28
+event|14|小田原北条五代祭り|5|神奈川県観光協会「第62回小田原北條五代祭り」(毎年5月3日);https://kanagawa-kankou.or.jp/event/1983;2026-12-07

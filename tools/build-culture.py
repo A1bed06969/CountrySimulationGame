@@ -81,7 +81,12 @@ for pid, t in topics.items():
 
 # 出典で確認した下書き(verified.txt)を反映する
 for l in lines('verified.txt'):
-    kind, pid, name, val, src = l.split('|'); pid = int(pid); t, u, a = src.split(';'); source = {'title': t, 'url': u, 'asOf': a}
+    kind, pid, name, val, src = l.split('|'); pid = int(pid)
+    if kind == 'alias':  # 試作版の行事が、確認済みの行事と同じものだったとき(名前を別名に移して下書きを消す)
+        tgt = next(e for e in events if e['prefId'] == pid and e['name'] == val)
+        dup = next(e for e in events if e['prefId'] == pid and e['name'] == name)
+        tgt.setdefault('aka', []).append(name); events.remove(dup); continue
+    t, u, a = src.split(';'); source = {'title': t, 'url': u, 'asOf': a}
     rows = events if kind == 'event' else specialties
     hit = [r for r in rows if r['prefId'] == pid and (r['name'] == name or name in r.get('aka', []))]
     if not hit: raise SystemExit(f'verified.txt: 見つかりません {kind} {pid} {name}')

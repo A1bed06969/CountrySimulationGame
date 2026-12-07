@@ -227,7 +227,10 @@
    "url": "https://online.bunka.go.jp/index.php/special_content/ilink1",
    "asOf": "2026-12-07"
   },
-  "status": "verified"
+  "status": "verified",
+  "aka": [
+   "秩父夜祭"
+  ]
  },
  {
   "id": "yhy-11",
@@ -1147,17 +1150,18 @@
   "name": "水戸の梅まつり",
   "kind": "festival",
   "months": [
-   2
+   2,
+   3
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "茨城県「いばらきの梅満喫特集2026」(第130回 2月11日〜3月22日)",
+   "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/syun/20260205.html",
+   "asOf": "2026-02-05"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-08-2",
@@ -1167,15 +1171,15 @@
   "months": [
    4
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "茨城県「国営ひたち海浜公園『ネモフィラ』見頃のご案内2026」(4月中旬が見頃)",
+   "url": "https://www.pref.ibaraki.jp/soshiki/eigyo/promo/20260522.html",
+   "asOf": "2026-04"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-08-3",
@@ -1185,15 +1189,15 @@
   "months": [
    11
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ウェザーニュース(土浦市商工観光課提供)「第95回土浦全国花火競技大会」(2026年11月7日)",
+   "url": "https://weathernews.jp/hanabi/spot/1701029/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-09-1",
@@ -1203,15 +1207,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本政府観光局(JNTO)「日光東照宮春季例大祭」(毎年5月17・18日)",
+   "url": "https://www.japan.travel/tw/spot/296/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-09-2",
@@ -1221,15 +1225,15 @@
   "months": [
    11
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "協同組合宇都宮餃子会 プレスリリース「宇都宮餃子祭り2026」(11月7日・8日)",
+   "url": "https://kyodonewsprwire.jp/release/202610268703",
+   "asOf": "2026-10-29"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-10-1",
@@ -1239,15 +1243,15 @@
   "months": [
    1
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "高崎市 報告資料「高崎だるま市の開催について」(毎年1月1日・2日)",
+   "url": "https://www.city.takasaki.gunma.jp/uploaded/attachment/25736.pdf",
+   "asOf": "2024-11-26"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-10-2",
@@ -1255,35 +1259,17 @@
   "name": "前橋まつり",
   "kind": "festival",
   "months": [
-   8
+   10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "前橋市「広報まえばし」2025年11月号(10月11日・12日に開催。試作版の8月から修正)",
+   "url": "https://www.city.maebashi.gunma.jp/material/files/group/10/koho202511_p16-p17.pdf",
+   "asOf": "2025-11"
   },
-  "status": "draft"
- },
- {
-  "id": "ev-11-2",
-  "prefId": 11,
-  "name": "秩父夜祭",
-  "kind": "festival",
-  "months": [
-   12
-  ],
-  "monthStatus": "draft",
-  "heritage": null,
-  "createdBy": "builtin",
-  "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
-  },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-12-1",
@@ -1293,15 +1279,15 @@
   "months": [
    7
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "千葉県公式観光サイト まるごとe!ちば「成田祇園祭」(2026年7月10日〜12日)",
+   "url": "https://maruchiba.jp/event/detail_12947.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-13-1",
@@ -1311,15 +1297,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "東京都公式観光サイト GO TOKYO「三社祭」(2026年5月15日〜17日)",
+   "url": "https://www.gotokyo.org/jp/spot/ev030/index.html",
+   "asOf": "2026-05-18"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-13-2",
@@ -1329,15 +1315,15 @@
   "months": [
    7
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ウェザーニュース「第49回隅田川花火大会」(2026年7月25日)",
+   "url": "https://weathernews.jp/hanabi/spot/2201007/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-13-3",
@@ -1347,15 +1333,15 @@
   "months": [
    11
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "東京都公式観光サイト GO TOKYO「浅草酉の市」(2026年11月7日・19日)",
+   "url": "https://www.gotokyo.org/tc/spot/ev090/index.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-13-4",
@@ -1365,15 +1351,15 @@
   "months": [
    12
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "東京都公式観光サイト GO TOKYO「浅草寺歳の市(羽子板市)」(毎年12月17〜19日)",
+   "url": "https://www.gotokyo.org/jp/spot/ev152/index.html",
+   "asOf": "2025-12-20"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-14-1",
@@ -1383,15 +1369,15 @@
   "months": [
    4
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "神奈川県観光協会「第68回鎌倉まつり」(4月第2日曜〜第3日曜)",
+   "url": "https://kanagawa-kankou.or.jp/event/7699",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-14-2",
@@ -1401,15 +1387,15 @@
   "months": [
    6
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "横浜市「広報よこはま」2026年5月号(6月1日・2日)",
+   "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/koho/insatsubutsu/koyoko/shiban/2026/202605.files/0026_20260428.pdf",
+   "asOf": "2026-04-28"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-14-3",
@@ -1419,15 +1405,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "神奈川県観光協会「第62回小田原北條五代祭り」(毎年5月3日)",
+   "url": "https://kanagawa-kankou.or.jp/event/1983",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-15-1",
