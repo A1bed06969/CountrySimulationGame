@@ -1,0 +1,257 @@
+{
+ "_note": "イベント制作と国家プロジェクト(フェーズ6)のゲーム用の定義。数値はゲームの目安で、実在の大会や事業の費用ではありません。",
+ "fiction": true,
+ "scales": [
+  {
+   "id": "s",
+   "name": "小さめ",
+   "cost": 0.1,
+   "prepMin": 3,
+   "mult": 0.5
+  },
+  {
+   "id": "m",
+   "name": "ふつう",
+   "cost": 0.5,
+   "prepMin": 6,
+   "mult": 1
+  },
+  {
+   "id": "l",
+   "name": "大きい",
+   "cost": 2.0,
+   "prepMin": 12,
+   "mult": 2
+  }
+ ],
+ "eventTypes": [
+  {
+   "id": "sports",
+   "name": "国際スポーツ大会",
+   "suffix": "国際スポーツ大会",
+   "industries": [
+    "tour",
+    "build"
+   ],
+   "gens": {
+    "young": 3,
+    "work": 2,
+    "old": 1
+   },
+   "booms": [
+    "スポーツ観戦",
+    "ランニング",
+    "応援グッズ集め"
+   ],
+   "summary": "世界から選手が集まる大会。建設と観光がにぎわう。"
+  },
+  {
+   "id": "expo",
+   "name": "万国博覧会",
+   "suffix": "万博",
+   "industries": [
+    "ict",
+    "maker",
+    "tour"
+   ],
+   "gens": {
+    "young": 2,
+    "work": 2,
+    "old": 2
+   },
+   "booms": [
+    "未来技術体験",
+    "パビリオン巡り"
+   ],
+   "summary": "世界の国と企業が新しい技術や文化を見せ合う。"
+  },
+  {
+   "id": "music",
+   "name": "音楽フェス",
+   "suffix": "音楽フェス",
+   "industries": [
+    "tour",
+    "trade"
+   ],
+   "gens": {
+    "young": 4,
+    "work": 1,
+    "old": 0
+   },
+   "booms": [
+    "フェス遠征",
+    "ご当地アイドル"
+   ],
+   "summary": "野外で何日も続く音楽の祭典。若い世代に人気。"
+  },
+  {
+   "id": "food",
+   "name": "食の博覧会",
+   "suffix": "食の博覧会",
+   "industries": [
+    "agri",
+    "fish",
+    "tour"
+   ],
+   "gens": {
+    "young": 1,
+    "work": 2,
+    "old": 2
+   },
+   "booms": [
+    "ご当地グルメ巡り",
+    "産地直送"
+   ],
+   "summary": "全国の農産物や海の幸、郷土料理が集まる。"
+  },
+  {
+   "id": "culture",
+   "name": "伝統文化の祭典",
+   "suffix": "伝統文化の祭典",
+   "industries": [
+    "maker",
+    "tour"
+   ],
+   "gens": {
+    "young": 1,
+    "work": 1,
+    "old": 3
+   },
+   "booms": [
+    "伝統芸能体験",
+    "着物でおでかけ"
+   ],
+   "summary": "工芸や芸能など、各地の伝統を紹介する。"
+  },
+  {
+   "id": "science",
+   "name": "科学技術の見本市",
+   "suffix": "科学技術フェア",
+   "industries": [
+    "ict",
+    "semi",
+    "robot"
+   ],
+   "gens": {
+    "young": 3,
+    "work": 2,
+    "old": 0
+   },
+   "booms": [
+    "ロボット教室",
+    "プログラミング学習"
+   ],
+   "summary": "新しい技術や研究を体験できる展示会。"
+  }
+ ],
+ "projects": [
+  {
+   "id": "pj-kids",
+   "name": "全国こども科学館",
+   "years": 3,
+   "perYear": 0.2,
+   "needsPref": false,
+   "unlockYear": 1,
+   "growth": 0.01,
+   "sat": 0.5,
+   "prefBonus": 0,
+   "industries": {
+    "ict": 3
+   },
+   "gens": {
+    "young": 3,
+    "work": 1,
+    "old": 0
+   },
+   "boom": "親子で科学",
+   "summary": "全国に体験型の科学館をつくる。子どもと親の満足度が上がる。"
+  },
+  {
+   "id": "pj-shinkansen",
+   "name": "新幹線の延伸",
+   "years": 5,
+   "perYear": 0.8,
+   "needsPref": true,
+   "unlockYear": 1,
+   "growth": 0.05,
+   "sat": 0.5,
+   "prefBonus": 4,
+   "industries": {
+    "tour": 5,
+    "logi": 5
+   },
+   "gens": {
+    "young": 1,
+    "work": 3,
+    "old": 1
+   },
+   "boom": "{pref}への新幹線旅",
+   "summary": "新幹線をその県まで延ばす。人の行き来が増え、経済が伸びる。"
+  },
+  {
+   "id": "pj-research",
+   "name": "国立研究機関",
+   "years": 4,
+   "perYear": 0.3,
+   "needsPref": true,
+   "unlockYear": 1,
+   "growth": 0.04,
+   "sat": 0.3,
+   "prefBonus": 2,
+   "industries": {
+    "ict": 5,
+    "semi": 5
+   },
+   "gens": {
+    "young": 3,
+    "work": 1,
+    "old": 0
+   },
+   "boom": "サイエンスカフェ",
+   "summary": "最先端の研究所をつくる。情報通信や半導体が育つ。"
+  },
+  {
+   "id": "pj-renew",
+   "name": "再生可能エネルギー基地",
+   "years": 5,
+   "perYear": 0.5,
+   "needsPref": true,
+   "unlockYear": 5,
+   "growth": 0.05,
+   "sat": 0.5,
+   "prefBonus": 3,
+   "industries": {
+    "green": 10
+   },
+   "gens": {
+    "young": 2,
+    "work": 2,
+    "old": 1
+   },
+   "boom": "電気の地産地消",
+   "summary": "風力や太陽光の大きな発電所をつくる。"
+  },
+  {
+   "id": "pj-space",
+   "name": "宇宙開発拠点",
+   "years": 8,
+   "perYear": 0.5,
+   "needsPref": true,
+   "unlockYear": 7,
+   "growth": 0.05,
+   "sat": 1.0,
+   "prefBonus": 4,
+   "industries": {
+    "robot": 8,
+    "ict": 4
+   },
+   "gens": {
+    "young": 4,
+    "work": 2,
+    "old": 1
+   },
+   "boom": "宇宙ブーム",
+   "summary": "ロケットの発射場と研究施設をつくる。完成まで長い。"
+  }
+ ]
+}

@@ -15,6 +15,8 @@ import { jobBookHTML } from './industry';
 import { hire, dismiss } from '../game/experts';
 import { expertsHTML } from './experts';
 import { newsSheetHTML } from './trends';
+import { plansSheetHTML, setPlanTab, draft } from './plans';
+import { planEvent, cancelEvent, startProject, cancelProject } from '../game/plans';
 
 export function route(){
   if(!S){renderStart();return;}
@@ -47,6 +49,7 @@ app.addEventListener('click',ev=>{
   if(d.term){showTerm(d.term);return;}
   if(d.nav==='gloss'){showGloss();return;}
   if(d.nav==='hist'){showHist();return;}
+  if(d.nav==='plans'){openSheet('イベントと国家プロジェクト',plansSheetHTML());return;}
   if(d.nav==='news'){openSheet('ニュースとトレンド',newsSheetHTML());return;}
   if(d.nav==='experts'){openSheet('専門家と発見',expertsHTML());return;}
   if(d.nav==='jobs'){openSheet('産業と職業の図鑑',jobBookHTML());return;}
@@ -67,8 +70,23 @@ app.addEventListener('click',ev=>{
   if(t.id==='next'){nextStep();save();route();return;}
   if(t.id==='newyear'){newYear();save();route();return;}
 });
+const replan=(msg)=>{const keep=sheet.querySelector('.panel')?.scrollTop||0;openSheet('イベントと国家プロジェクト',plansSheetHTML()+(msg?`<p class="banner bad">${msg}</p>`:''));const pn=sheet.querySelector('.panel');if(pn)pn.scrollTop=keep;if(S.screen==='month'){const k=window.scrollY;route();window.scrollTo(0,k);}};
+sheet.addEventListener('change',ev=>{
+  const t=ev.target;if(!t.id||!t.id.startsWith('pl-'))return;
+  if(t.id==='pl-type')draft.type=t.value;if(t.id==='pl-pref')draft.prefId=Number(t.value);if(t.id==='pl-scale')draft.scale=t.value;if(t.id==='pl-lead')draft.lead=Number(t.value);
+  if(t.id!=='pl-name')replan();
+});
+sheet.addEventListener('input',ev=>{if(ev.target.id==='pl-name')draft.name=ev.target.value;});
 sheet.addEventListener('click',ev=>{
   if(ev.target.dataset&&ev.target.dataset.close){closeSheet();return;}
+  const pl=ev.target.closest('[data-pl-tab],[data-pl-create],[data-pl-cancel],[data-pj-start],[data-pj-cancel]');
+  if(pl){const ds=pl.dataset;let msg='';
+    if(ds.plTab)setPlanTab(ds.plTab);
+    if(pl.hasAttribute('data-pl-create')){const r=planEvent({...draft});if(typeof r==='string')msg=r;else draft.name='';}
+    if(ds.plCancel)cancelEvent(ds.plCancel);
+    if(ds.pjStart){const sel=sheet.querySelector('#pj-pref-'+ds.pjStart);msg=startProject(ds.pjStart,sel?Number(sel.value):undefined)||'';}
+    if(ds.pjCancel)cancelProject(ds.pjCancel);
+    save();replan(msg);return;}
   const hb=ev.target.closest('[data-hire],[data-dismiss]');
   if(hb){if(hb.dataset.hire)hire(hb.dataset.hire);else dismiss(hb.dataset.dismiss);save();const keep=sheet.querySelector('.panel')?.scrollTop||0;openSheet('専門家と発見',expertsHTML());const pn=sheet.querySelector('.panel');if(pn)pn.scrollTop=keep;
     if(S.screen==='month'){const k=window.scrollY;route();window.scrollTo(0,k);}return;}

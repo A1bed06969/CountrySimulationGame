@@ -1,6 +1,6 @@
 // 保存データの版と移行。保存の形を変えたら SAVE_VERSION を上げ、migrate に古い形からの変換を足す。
 export const SAVE_KEY = 'kunizukuri_v1';
-export const SAVE_VERSION = 5;
+export const SAVE_VERSION = 6;
 
 export function migrate(s: any): any {
   if (!s || !s.started) return null;
@@ -15,5 +15,7 @@ export function migrate(s: any): any {
   if (v < 4) { s.experts ??= {}; s.preds ??= []; s.discoveries ??= {}; s.saveVersion = 4; }
   // 4 → 5: ニュースとトレンド(フェーズ5)。trends、news、trendSeed を追加。
   if (v < 5) { s.trends ??= []; s.news ??= []; s.trendSeed ??= 20261207; s.saveVersion = 5; }
+  // 5 → 6: イベント制作と国家プロジェクト(フェーズ6)。events、projects、prefEvent、evBoost、customTrends を追加。
+  if (v < 6) { s.events ??= []; s.projects ??= {}; s.prefEvent ??= {}; s.evBoost ??= { left: 0, pp: 0 }; s.customTrends ??= {}; s.saveVersion = 6; }
   return s;
 }

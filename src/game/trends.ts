@@ -9,7 +9,7 @@ import { PREF } from '../data/prefectures';
 
 export interface Stage { id: string; name: string; months: number; strength: number }
 export interface TrendDef { id: string; name: string; industry: string; gen: 'young' | 'work' | 'old'; summary: string }
-export interface ActiveTrend { id: string; stage: number; left: number; boosted?: boolean; startT: number }
+export interface ActiveTrend { id: string; stage: number; left: number; boosted?: boolean; startT: number; made?: boolean }
 export interface News { y: number; m: number; cat: string; text: string }
 
 export const STAGES = data.stages as Stage[];
@@ -19,7 +19,9 @@ export const BOOST_COST = 0.2;
 const st = () => S as any;
 export const activeTrends = (): ActiveTrend[] => (st().trends ||= []);
 export const newsList = (): News[] => (st().news ||= []);
-export const trendDef = (id: string) => TRENDS.find((t) => t.id === id)!;
+/** イベントやプロジェクトから生まれたブーム(状態に保存する) */
+export const customTrends = (): Record<string, TrendDef> => (st().customTrends ||= {});
+export const trendDef = (id: string): TrendDef => TRENDS.find((t) => t.id === id) ?? customTrends()[id];
 export const strengthOf = (a: ActiveTrend) => STAGES[a.stage].strength;
 
 /** トレンド用の乱数(状態に保存。メインの rng とは別) */
@@ -31,7 +33,7 @@ function trng(): number {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
-function addNews(cat: string, text: string) {
+export function addNews(cat: string, text: string) {
   const n = newsList(); n.push({ y: S.year, m: S.month, cat, text });
   while (n.length > 120) n.shift();
 }
@@ -45,6 +47,19 @@ export function trendMultiplier(industryId: string): number {
 /** いちばん勢いのあるトレンド */
 export function topTrend(): ActiveTrend | undefined {
   return activeTrends().slice().sort((a, b) => strengthOf(b) - strengthOf(a))[0];
+}
+
+/** イベントやプロジェクトから新しいブームを起こす。「拡大」から始まる。同じ名前のブームが続いていれば勢いをピークに戻す */
+export function startBoom(name: string, industry: string, gen: TrendDef['gen'], summary: string): ActiveTrend {
+  const list = activeTrends();
+  const same = list.find((a) => trendDef(a.id)?.name === name);
+  if (same) { if (same.stage !== 2) { same.stage = 2; same.left = STAGES[2].months; } return same; }
+  const id = `boom-${S.t}-${Object.keys(customTrends()).length}`;
+  customTrends()[id] = { id, name, industry, gen, summary };
+  const a: ActiveTrend = { id, stage: 1, left: STAGES[1].months, startT: S.t, made: true };
+  list.push(a);
+  addNews('トレンド', `新しいブーム「${name}」が生まれました。${summary}`);
+  return a;
 }
 
 /** 一手「流行を後押しする」: いちばん勢いのあるトレンドのピークを3か月のばし、関係する産業と世代に少し効く */
@@ -73,14 +88,14 @@ export function trendsMonth(L: string[], info: { growth: number; govChanged: boo
   for (const a of list.slice()) {
     a.left--;
     if (a.left > 0) continue;
-    if (a.stage >= STAGES.length - 1) { list.splice(list.indexOf(a), 1); addNews('トレンド', `「${trendDef(a.id).name}」のブームが落ち着きました`); continue; }
+    if (a.stage >= STAGES.length - 1) { list.splice(list.indexOf(a), 1); addNews('トレンド', `「${trendDef(a.id).name}」のブームが落ち着きました`); if (a.made) delete customTrends()[a.id]; continue; }
     a.stage++; a.left = STAGES[a.stage].months + (trng() < 0.5 ? 0 : 1);
     const d = trendDef(a.id);
     if (STAGES[a.stage].id === 'peak') addNews('トレンド', `「${d.name}」がブームの頂点に。${d.summary}`);
     else if (STAGES[a.stage].id === 'grow') addNews('トレンド', `「${d.name}」の人気が広がっています`);
   }
   // 新しいトレンドの発生(同時に3つまで。解放ずみの産業に関係するものだけ)
-  if (list.length < 3 && trng() < 0.25) {
+  if (list.filter((a) => !a.made).length < 3 && trng() < 0.25) {
     const cand = TRENDS.filter((t) => !list.some((a) => a.id === t.id) && isUnlocked(INDUSTRIES.find((i) => i.id === t.industry)!));
     if (cand.length) {
       const t = cand[Math.floor(trng() * cand.length)];

@@ -2,28 +2,247 @@
  "_note": "トレンドはゲーム用の架空の流行です(実在の流行の統計ではありません)。fiction: true のデータは出典検査の対象外。",
  "fiction": true,
  "stages": [
-  {"id":"emerge","name":"発生","months":2,"strength":0.2},
-  {"id":"grow","name":"拡大","months":3,"strength":0.6},
-  {"id":"peak","name":"ピーク","months":3,"strength":1.0},
-  {"id":"mature","name":"成熟","months":4,"strength":0.6},
-  {"id":"decline","name":"衰退","months":3,"strength":0.3}
+  {
+   "id": "emerge",
+   "name": "発生",
+   "months": 2,
+   "strength": 0.2
+  },
+  {
+   "id": "grow",
+   "name": "拡大",
+   "months": 3,
+   "strength": 0.6
+  },
+  {
+   "id": "peak",
+   "name": "ピーク",
+   "months": 3,
+   "strength": 1.0
+  },
+  {
+   "id": "mature",
+   "name": "成熟",
+   "months": 4,
+   "strength": 0.6
+  },
+  {
+   "id": "decline",
+   "name": "衰退",
+   "months": 3,
+   "strength": 0.3
+  }
  ],
  "trends": [
-  {"id":"tr-camp","name":"ソロキャンプ","industry":"tour","gen":"young","summary":"ひとりで自然を楽しむキャンプが人気に。"},
-  {"id":"tr-sauna","name":"サウナ","industry":"tour","gen":"work","summary":"温泉地や街なかのサウナがにぎわう。"},
-  {"id":"tr-ferment","name":"発酵食品","industry":"agri","gen":"work","summary":"みそ・ぬか漬けなど、昔ながらの食品が見直される。"},
-  {"id":"tr-oshi","name":"推し活","industry":"trade","gen":"young","summary":"好きな人やキャラを応援する買い物や旅が広がる。"},
-  {"id":"tr-kominka","name":"古民家カフェ","industry":"tour","gen":"work","summary":"古い家を直したカフェが地方に増える。"},
-  {"id":"tr-esports","name":"eスポーツ","industry":"ict","gen":"young","summary":"ゲームの大会が盛り上がり、配信を見る人も増える。"},
-  {"id":"tr-relocate","name":"地方移住","industry":"build","gen":"work","summary":"都会から地方へ移り住む人が増える。"},
-  {"id":"tr-walk","name":"健康ウォーキング","industry":"care","gen":"old","summary":"歩いて健康づくりをする人が増える。"},
-  {"id":"tr-craftgift","name":"伝統工芸のギフト","industry":"maker","gen":"old","summary":"職人の器や布を贈り物に選ぶ人が増える。"},
-  {"id":"tr-ev","name":"電気自動車","industry":"maker","gen":"work","summary":"電気で走る車に乗りかえる人が増える。"},
-  {"id":"tr-cashless","name":"キャッシュレス","industry":"fin","gen":"young","summary":"現金を使わない支払いが当たり前に。"},
-  {"id":"tr-delivery","name":"ネット宅配","industry":"logi","gen":"old","summary":"買い物を家まで届けてもらう人が増える。"},
-  {"id":"tr-solar","name":"屋根の太陽光","industry":"green","gen":"work","summary":"家の屋根で電気をつくる家庭が増える。"},
-  {"id":"tr-aiassist","name":"AIアシスタント","industry":"robot","gen":"young","summary":"仕事や勉強をAIに手伝ってもらう人が増える。"},
-  {"id":"tr-fishfood","name":"魚食回帰","industry":"fish","gen":"old","summary":"旬の魚を食べる人がまた増える。"},
-  {"id":"tr-woodhouse","name":"木の家","industry":"forest","gen":"work","summary":"国産の木で建てた家が人気に。"}
+  {
+   "id": "tr-camp",
+   "name": "ソロキャンプ",
+   "industry": "tour",
+   "gen": "young",
+   "summary": "ひとりで自然を楽しむキャンプが人気に。"
+  },
+  {
+   "id": "tr-sauna",
+   "name": "サウナ",
+   "industry": "tour",
+   "gen": "work",
+   "summary": "温泉地や街なかのサウナがにぎわう。"
+  },
+  {
+   "id": "tr-ferment",
+   "name": "発酵食品",
+   "industry": "agri",
+   "gen": "work",
+   "summary": "みそ・ぬか漬けなど、昔ながらの食品が見直される。"
+  },
+  {
+   "id": "tr-oshi",
+   "name": "推し活",
+   "industry": "trade",
+   "gen": "young",
+   "summary": "好きな人やキャラを応援する買い物や旅が広がる。"
+  },
+  {
+   "id": "tr-kominka",
+   "name": "古民家カフェ",
+   "industry": "tour",
+   "gen": "work",
+   "summary": "古い家を直したカフェが地方に増える。"
+  },
+  {
+   "id": "tr-esports",
+   "name": "eスポーツ",
+   "industry": "ict",
+   "gen": "young",
+   "summary": "ゲームの大会が盛り上がり、配信を見る人も増える。"
+  },
+  {
+   "id": "tr-relocate",
+   "name": "地方移住",
+   "industry": "build",
+   "gen": "work",
+   "summary": "都会から地方へ移り住む人が増える。"
+  },
+  {
+   "id": "tr-walk",
+   "name": "健康ウォーキング",
+   "industry": "care",
+   "gen": "old",
+   "summary": "歩いて健康づくりをする人が増える。"
+  },
+  {
+   "id": "tr-craftgift",
+   "name": "伝統工芸のギフト",
+   "industry": "maker",
+   "gen": "old",
+   "summary": "職人の器や布を贈り物に選ぶ人が増える。"
+  },
+  {
+   "id": "tr-ev",
+   "name": "電気自動車",
+   "industry": "maker",
+   "gen": "work",
+   "summary": "電気で走る車に乗りかえる人が増える。"
+  },
+  {
+   "id": "tr-cashless",
+   "name": "キャッシュレス",
+   "industry": "fin",
+   "gen": "young",
+   "summary": "現金を使わない支払いが当たり前に。"
+  },
+  {
+   "id": "tr-delivery",
+   "name": "ネット宅配",
+   "industry": "logi",
+   "gen": "old",
+   "summary": "買い物を家まで届けてもらう人が増える。"
+  },
+  {
+   "id": "tr-solar",
+   "name": "屋根の太陽光",
+   "industry": "green",
+   "gen": "work",
+   "summary": "家の屋根で電気をつくる家庭が増える。"
+  },
+  {
+   "id": "tr-aiassist",
+   "name": "AIアシスタント",
+   "industry": "robot",
+   "gen": "young",
+   "summary": "仕事や勉強をAIに手伝ってもらう人が増える。"
+  },
+  {
+   "id": "tr-fishfood",
+   "name": "魚食回帰",
+   "industry": "fish",
+   "gen": "old",
+   "summary": "旬の魚を食べる人がまた増える。"
+  },
+  {
+   "id": "tr-woodhouse",
+   "name": "木の家",
+   "industry": "forest",
+   "gen": "work",
+   "summary": "国産の木で建てた家が人気に。"
+  },
+  {
+   "id": "tr-retro",
+   "name": "レトロ喫茶",
+   "industry": "tour",
+   "gen": "old",
+   "summary": "昭和の雰囲気の喫茶店に人が集まる。"
+  },
+  {
+   "id": "tr-garden",
+   "name": "家庭菜園",
+   "industry": "agri",
+   "gen": "old",
+   "summary": "庭やベランダで野菜を育てる人が増える。"
+  },
+  {
+   "id": "tr-bento",
+   "name": "手作り弁当",
+   "industry": "agri",
+   "gen": "work",
+   "summary": "お弁当を作って持っていく人が増える。"
+  },
+  {
+   "id": "tr-cycling",
+   "name": "サイクリング旅",
+   "industry": "tour",
+   "gen": "work",
+   "summary": "自転車で地方をめぐる旅が人気に。"
+  },
+  {
+   "id": "tr-reuse",
+   "name": "リユース",
+   "industry": "trade",
+   "gen": "young",
+   "summary": "中古品を売り買いする人が増える。"
+  },
+  {
+   "id": "tr-sidejob",
+   "name": "副業",
+   "industry": "fin",
+   "gen": "work",
+   "summary": "本業のほかに小さな仕事を持つ人が増える。"
+  },
+  {
+   "id": "tr-remote",
+   "name": "リモートワーク",
+   "industry": "ict",
+   "gen": "work",
+   "summary": "家や地方で働く人が増える。"
+  },
+  {
+   "id": "tr-shortvid",
+   "name": "ショート動画",
+   "industry": "ict",
+   "gen": "young",
+   "summary": "短い動画を作って見せ合うのが流行る。"
+  },
+  {
+   "id": "tr-anime-pilgrim",
+   "name": "作品の舞台めぐり",
+   "industry": "tour",
+   "gen": "young",
+   "summary": "物語の舞台になった土地を訪ねる旅が広がる。"
+  },
+  {
+   "id": "tr-diy",
+   "name": "DIY",
+   "industry": "build",
+   "gen": "work",
+   "summary": "家の修理や家具づくりを自分でする人が増える。"
+  },
+  {
+   "id": "tr-care-robot",
+   "name": "見守りロボット",
+   "industry": "robot",
+   "gen": "old",
+   "summary": "高齢者の暮らしを助けるロボットが広がる。"
+  },
+  {
+   "id": "tr-chips",
+   "name": "国産チップ",
+   "industry": "semi",
+   "gen": "work",
+   "summary": "国内でつくる半導体に注目が集まる。"
+  },
+  {
+   "id": "tr-seafood-can",
+   "name": "おしゃれ缶詰",
+   "industry": "fish",
+   "gen": "young",
+   "summary": "魚の缶詰がおしゃれなおつまみとして人気に。"
+  },
+  {
+   "id": "tr-insurance",
+   "name": "備えの見直し",
+   "industry": "fin",
+   "gen": "old",
+   "summary": "保険や貯えを見直す人が増える。"
+  }
  ]
 }

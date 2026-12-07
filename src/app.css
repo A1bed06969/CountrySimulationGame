@@ -239,3 +239,19 @@ button.small{min-height:36px;padding:4px 14px;font-size:14px}
 .tlife span.past{opacity:.75}
 .tlife span.now{opacity:1;background:var(--indigo);color:#fff;font-weight:600}
 .tlife i{font-style:normal;opacity:.4}
+/* イベントと国家プロジェクト(フェーズ6) */
+.pltabs{display:flex;gap:6px;margin:4px 0 10px}
+.pltabs button{flex:1;padding:8px;border:1px solid var(--rule);border-radius:8px;background:var(--card);font:inherit}
+.pltabs button.on{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.plform label{display:block;margin:8px 0 2px;font-size:14px}
+.plform select,.plform input{display:block;width:100%;margin-top:3px;padding:8px;font-size:16px;border:1px solid var(--rule);border-radius:8px;background:var(--card);box-sizing:border-box}
+.plform .primary{margin-top:10px;width:100%}
+.plprev{border:1px dashed var(--rule);border-radius:8px;padding:8px 10px;margin:10px 0 0}
+.plcard{border:1px solid var(--rule);border-radius:8px;padding:8px 10px;margin:8px 0;background:var(--card)}
+.plcard.on{border-color:var(--indigo);box-shadow:inset 3px 0 0 var(--indigo)}
+.plcard label{display:block;font-size:14px;margin:6px 0}
+.plcard select{display:block;width:100%;padding:6px;font-size:16px;margin-top:3px}
+.pbar{height:6px;border-radius:3px;background:var(--rule);overflow:hidden;margin:6px 0 2px}
+.pbar i{display:block;height:100%;background:var(--indigo)}
+.plsum{list-style:none;padding:0;margin:6px 0}
+.plsum li{padding:4px 0;font-size:14px}

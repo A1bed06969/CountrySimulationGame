@@ -6,6 +6,7 @@ import { reasons, snap } from '../game/voice';
 import { industryMonth } from './industry';
 import { expertsMonth } from './experts';
 import { trendsMonth } from './trends';
+import { plansMonth } from './plans';
 
 export function randomEvent(L){
   if(S.shock.left>0||rng()>=0.05)return;
@@ -50,6 +51,7 @@ export function monthEnd(oneOff,L){
   if(S.shock.left>0){S.shock.left--;if(S.shock.left===0)L.push(`${S.shock.label}の影響が落ち着きました。`);}
   industryMonth(L);
   expertsMonth(L,S.shock.left>0);
+  plansMonth(L);
   trendsMonth(L,{growth:g,govChanged:L.some(l=>l.startsWith('政権交代')),shockStarted:(L.find(l=>l.startsWith('出来事:'))||'').replace(/^出来事: /,'').replace(/。.*$/,'')||null});
   const yl=S.yearLog;yl.rev+=revM;yl.spend+=spendM;yl.interest+=intM;
   S.t++;

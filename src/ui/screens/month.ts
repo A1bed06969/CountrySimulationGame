@@ -13,6 +13,7 @@ import { renderActions } from '../../ui/screens/result';
 import { industrySettingsHTML } from '../industry';
 import { briefingHTML } from '../experts';
 import { newsSectionHTML } from '../trends';
+import { plansSummaryHTML } from '../plans';
 
 export function faceOf(k){
   if(!S.face)S.face={};
@@ -93,6 +94,7 @@ export function renderMonth(){
   <section><h3>国民の様子</h3>${approvalBlock()}<div style="margin-top:12px">${genRows()}<p class="sub">満足度${ti('satisfaction')} と 影響力${ti('influence')}</p></div>
     <div class="voices">${GENS.slice().reverse().map(k=>`<div class="voice"><b>${C.gen[k]}の声</b>「${voice(k,T)}」</div>`).join('')}</div></section>
   <section><h3>国の財政</h3>${financeStats()}</section>
+  ${plansSummaryHTML()}
   ${newsSectionHTML()}
   ${briefingHTML()}
   <section>${settingsHTML()}</section>
