@@ -103,9 +103,12 @@ for l in lines('verified.txt'):
 # 歴史: 旧国名(下書き)
 history = []
 for l in lines('kuni.txt'):
-    pid, kuni = l.split('|')
+    pid, kuni, *rest = l.split('|')
+    url = rest[0] if rest else ''
+    src = {'title': 'nippon.com 都道府県紹介「at a Glance」(旧国名)', 'url': url, 'asOf': '2026-12-07'} if url else SRC_PROTO
     history.append({'id': f'hist-{int(pid):02d}-kuni', 'prefId': int(pid), 'era': '古代〜江戸', 'title': '昔の国の名前',
-                    'summary': f'おおむね{kuni}' + ('' if '(' in kuni else '国') + 'にあたる地域です。', 'source': SRC_PROTO, 'status': 'draft'})
+                    'summary': f'おおむね{kuni}' + ('' if '(' in kuni else '国') + 'にあたる地域です。', 'source': src,
+                    'status': 'verified' if url else 'draft'})
 for h in history:  # 「蝦夷地(…)国」のような不自然な語尾を避ける
     h['summary'] = h['summary'].replace('・', '国・') if '(' not in h['summary'] else h['summary']
 
