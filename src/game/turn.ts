@@ -7,6 +7,7 @@ import { industryMonth } from './industry';
 import { expertsMonth } from './experts';
 import { trendsMonth } from './trends';
 import { plansMonth } from './plans';
+import { stagesMonth, stagesNewYear } from './stages';
 
 export function randomEvent(L){
   if(S.shock.left>0||rng()>=0.05)return;
@@ -52,6 +53,7 @@ export function monthEnd(oneOff,L){
   industryMonth(L);
   expertsMonth(L,S.shock.left>0);
   plansMonth(L);
+  stagesMonth(L,g);
   trendsMonth(L,{growth:g,govChanged:L.some(l=>l.startsWith('政権交代')),shockStarted:(L.find(l=>l.startsWith('出来事:'))||'').replace(/^出来事: /,'').replace(/。.*$/,'')||null});
   const yl=S.yearLog;yl.rev+=revM;yl.spend+=spendM;yl.interest+=intM;
   S.t++;
@@ -83,6 +85,7 @@ export function newYear(){
   S.year++;S.month=4;S.yearLog=newYearLog();S.yearRep=null;
   ['social','public','edu','child'].forEach(k=>{const [lo,hi]=limits(k);S.alloc[k]=clamp(S.alloc[k],lo,hi);});
   S.screen='budget';
+  S.notices.push(...stagesNewYear());
 }
 export function budgetCalc(a){
   a=a||S.alloc;

@@ -262,3 +262,7 @@ button.small{min-height:36px;padding:4px 14px;font-size:14px}
 .lpol{display:flex;flex-direction:column;gap:6px;margin:8px 0}
 .lpol button{text-align:left;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);font:inherit}
 .lpol button.on{border-color:var(--indigo);box-shadow:inset 3px 0 0 var(--indigo);font-weight:600}
+/* 段階開放(フェーズ8) */
+.stgh{margin-top:14px}
+.stg{border:1px solid var(--rule);border-radius:8px;padding:6px 10px;margin:8px 0;background:var(--card)}
+.stg h4{margin:4px 0}

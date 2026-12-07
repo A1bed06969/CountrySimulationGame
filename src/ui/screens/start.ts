@@ -5,7 +5,7 @@ import { app, loadSave } from '../../ui/core';
 
 export function renderStart(){
   const saved=loadSave();
-  app.innerHTML=`<header class="cover"><p class="eyebrow">試作版 ・ 段階1(財政と国民の満足度)</p><h1>国づくり</h1>
+  app.innerHTML=`<header class="cover"><p class="eyebrow">試作版 ・ 2年目から毎年4月に新しい政策が開きます</p><h1>国づくり</h1>
     ${sceneHTML(4,true)}<p class="lead" style="margin-top:14px">日本をモデルにした、国家運営のシミュレーションです。政治や経済にくわしくなくても、考えて学びながら遊べるようにつくっています。</p></header>
   <section><h3>遊び方</h3><ol class="steps">
     <li>毎年4月に、1年分の予算の配分を決めます。</li>

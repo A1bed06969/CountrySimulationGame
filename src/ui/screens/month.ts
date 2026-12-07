@@ -13,6 +13,7 @@ import { renderActions } from '../../ui/screens/result';
 import { industrySettingsHTML } from '../industry';
 import { briefingHTML } from '../experts';
 import { modeToggleHTML, localSettingsHTML } from '../detail';
+import { stagesSettingsHTML } from '../stages';
 import { maxLevel } from '../../game/detail';
 import { newsSectionHTML } from '../trends';
 import { plansSummaryHTML } from '../plans';
@@ -84,7 +85,7 @@ export function settingsHTML(){
   ${chips?`<div class="pfhint">${chips}</div>`:''}
   ${industrySettingsHTML()}
   ${localSettingsHTML()}
-  <h4>外交・日銀・イベント</h4><p class="sub">この設定は、国の運営に慣れてから順に開放されます。(開発中)</p>
+  ${stagesSettingsHTML()}
   <p class="setsum">いまの設定だと、年間で<b>${B.deficit>=0?'赤字':'黒字'} ${fmt(Math.abs(B.deficit))}兆円</b>、1年後の借金/GDPは<b>${pct(B.endRatio)}%</b>の見込みです。</p></details>`;
 }
 export function refreshMonth(){const keep=window.scrollY;renderMonth();window.scrollTo(0,keep);save();}

@@ -2,6 +2,7 @@
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { GENS, clamp, r1, S, ratio, growthWith, approval, bump } from '../game/core';
 import { LANDMARKS, siteState, survey, stars, SURVEY_COST, PROTECT_COST } from './sites';
+import { unlocked, space, outbreak, health, boj, diplo, actEnergySubsidy, actLaunchShow, actVaccine, actRelief, actSummit } from './stages';
 import { topTrend, trendDef, boostTrend, BOOST_COST, genName } from './trends';
 import { DISCOVERIES, discovered, hiredIn, surveyDiscovery, regionName } from './experts';
 import { PREF } from '../data/prefectures';
@@ -38,6 +39,21 @@ export const ACTIONS={
     can:()=>!!topTrend(),whyNot:()=>'いまは目立つ流行がありません。',
     detail:()=>{const a=topTrend();if(!a)return '';const d=trendDef(a.id);return `いま勢いのある「${d.name}」をキャンペーンで後押しします。ブームのピークが3か月のび、関係する産業が少し発展し、${genName(d.gen)}の満足度が少し上がります。`;},
     run(e,L,c){c.oneOff+=BOOST_COST;boostTrend(L);}},
+  eco:{name:'省エネ家電を補助する',cat:'culture',short:'温室効果ガスを減らし、家計も助ける',meta:'費用 0.3兆円(国債) ・ 環境・SDGs',show:()=>unlocked('env'),
+    can:()=>true,whyNot:()=>'',detail:()=>'省エネ家電への買い替えを補助します。温室効果ガスが少し減り、災害の起きやすさが下がります。若者と現役の満足度が少し上がります。',
+    run(e,L,c){c.oneOff+=0.3;actEnergySubsidy(L);}},
+  launch:{name:'ロケット打ち上げを公開する',cat:'culture',short:'宇宙開発の成果を国民に見せる',meta:'費用 0.1兆円(国債) ・ 宇宙開発',show:()=>unlocked('space'),
+    can:()=>space().done>0,whyNot:()=>'宇宙開発の最初の成果(人工衛星)が出てから使えます。宇宙予算をつけて研究を進めましょう。',
+    detail:()=>'打ち上げを全国に中継します。若い世代の満足度が上がります。',run(e,L,c){c.oneOff+=0.1;actLaunchShow(L);}},
+  vaccine:{name:'ワクチン接種を進める',cat:'people',short:'感染症の流行を早く収める',meta:'費用 0.5兆円(国債) ・ 感染症と医療',show:()=>unlocked('health'),
+    can:()=>outbreak(),whyNot:()=>'いまは感染症がはやっていません。はやったときに使えます。',
+    detail:()=>`流行の残り期間を3か月短くし、高齢者の満足度を上げます。(いまの流行はあと${health().left}か月)`,run(e,L,c){c.oneOff+=0.5;actVaccine(L);}},
+  relief:{name:'物価高対策の給付金',cat:'people',short:'家計を助ける。物価は少し上がりやすくなる',meta:'費用 0.8兆円(国債) ・ 日銀(金融政策)',show:()=>unlocked('boj'),
+    can:()=>boj().infl>2,whyNot:()=>'物価上昇率が2%を超えたときに使えます。',
+    detail:()=>`全世代の満足度が上がります(高齢者が大きめ)。お金が出回るので、物価はわずかに上がりやすくなります。いまの物価上昇率は${boj().infl.toFixed(1)}%。`,run(e,L,c){c.oneOff+=0.8;actRelief(L);}},
+  summit:{name:'首脳会談を開く',cat:'economy',short:'国際的な信頼を高め、輸出を伸ばす',meta:'費用 0.05兆円(国債) ・ 外交と防衛',show:()=>unlocked('diplo'),
+    can:()=>true,whyNot:()=>'',detail:()=>`国際的な信頼が上がり(いま${Math.round(diplo().trust)})、3か月のあいだ成長率が少し上がります。信頼が70以上だと、毎年4月に貿易協定を結べることがあります。`,
+    run(e,L,c){c.oneOff+=0.05;actSummit(L);}},
   wait:{name:'様子を見る',cat:'neutral',short:'何もせず、状況を見守る',meta:'費用なし',
     can:()=>true,whyNot:()=>'',
     detail:()=>'今月は何もしません。数字の動きを見守るのも、大切な判断です。',
@@ -51,7 +67,7 @@ export const ACTIONS={
     detail:()=>'国の資産を売って8兆円を得て、借金の返済にあてます。1回限りの収入で、全世代の満足度は少し下がります。',
     run(e,L,c){c.oneOff-=8;S.lastSale=S.t;GENS.forEach(k=>bump(k,-2));L.push('国の資産を売却し、8兆円を借金の返済にあてました。一度きりの手立てです。');}}
 };
-export const MAIN_ACTIONS=['talk','stim','child','care','admin','survey','boost','wait'];
+export const MAIN_ACTIONS=['talk','stim','child','care','admin','survey','boost','eco','launch','vaccine','relief','summit','wait'];
 export const EMERG_ACTIONS=['tax','sale'];
 
 export function hintAction(){

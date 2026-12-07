@@ -4,6 +4,7 @@ import { PREF } from '../data/prefectures';
 import { siteCost, heritageBonus } from './sites';
 import { industryCost, industryGrowth } from './industry';
 import { expertCost, discoveryBonus } from './experts';
+import { defenseBudget, stageCost, stageGrowth, stageSatBonus, bojRateAdj, inflNow } from './stages';
 import { localTotal, localSatBonus, localGrowth, maxLevel } from './detail';
 import { eventCost, projectCost, eventGrowth, projectGrowth, projectBonus } from './plans';
 
@@ -52,7 +53,7 @@ export function focusBonus(){
   const tot=PREF.reduce((a,p)=>a+p.pop,0),f=focusOf();
   return 2.5*PREF.reduce((a,p)=>a+(f[p.id]||0)*p.pop/tot,0);
 }
-export function fixedAnnual(){return localTotal()+C.fixed.defense+S.other+focusCost()+siteCost()+industryCost()+expertCost()+eventCost()+projectCost();}
+export function fixedAnnual(){return localTotal()+defenseBudget()+stageCost()+S.other+focusCost()+siteCost()+industryCost()+expertCost()+eventCost()+projectCost();}
 export function changeTax(dpp){
   const nr=clamp(Math.round((S.taxRate+dpp/100)*1000)/1000,0.06,0.20),d=(nr-S.taxRate)*100;
   if(Math.abs(d)<1e-9)return;
@@ -63,7 +64,7 @@ export function changeTax(dpp){
 export function changeAlloc(k,d){const [lo,hi]=limits(k);S.alloc[k]=Math.round(clamp(S.alloc[k]+d*0.5,lo,hi)*2)/2;}
 export function changeFocus(id,d){const f=focusOf(),v=clamp((f[id]||0)+d,0,maxLevel());if(v)f[id]=v;else delete f[id];}
 export function ratio(){return S.debt/S.gdp;}
-export function rateOf(r){return Math.min(0.08,0.010+0.0080*r+Math.max(0,r-2.2)*0.012);}
+export function rateOf(r){const adj=bojRateAdj();return Math.min(0.08,Math.max(0.001,0.010+0.0080*r+Math.max(0,r-2.2)*0.012+adj));}
 export function ratioStatus(r){
   if(r<1.6)return {l:0,label:'落ち着いている'};
   if(r<2.0)return {l:1,label:'高い水準'};
@@ -74,14 +75,14 @@ export function ratioStatus(r){
 export function growthWith(a){
   const pr=a.public/C.base.public-1;
   const drag=Math.min(1.5,Math.max(0,ratio()-2.3)*1.5);
-  return S.potG+C.infl+pr*0.6+(S.stim.left>0?S.stim.pp:0)+(S.shock.left>0?S.shock.pp:0)+(S.easy?0.3:0)-drag-(S.taxRate-C.taxRate0)*10+industryGrowth()+eventGrowth()+projectGrowth()+localGrowth();
+  return S.potG+inflNow(C.infl)+pr*0.6+(S.stim.left>0?S.stim.pp:0)+(S.shock.left>0?S.shock.pp:0)+(S.easy?0.3:0)-drag-(S.taxRate-C.taxRate0)*10+industryGrowth()+eventGrowth()+projectGrowth()+localGrowth()+stageGrowth();
 }
 export function targets(a){
   const need=socialNeed();
   const ro=a.social/need-1,pr=a.public/C.base.public-1,er=a.edu/C.base.edu-1,cr=a.child/C.base.child-1;
   const worry=Math.max(0,ratio()-1.8)*2;
   const gE=growthWith(a)-1.0;
-  const mk=(base,parts)=>{const sum=parts.reduce((s,p)=>s+p.v,0);return {t:clamp(base+sum+(S.easy?4:0)+focusBonus()+heritageBonus()+discoveryBonus()+projectBonus()+localSatBonus(),8,92),parts};};
+  const mk=(base,parts)=>{const sum=parts.reduce((s,p)=>s+p.v,0);return {t:clamp(base+sum+(S.easy?4:0)+focusBonus()+heritageBonus()+discoveryBonus()+projectBonus()+localSatBonus()+stageSatBonus(),8,92),parts};};
   return {
     old:mk(60,[{k:'social',l:'社会保障の手当て',v:220*ro},{k:'public',l:'公共投資',v:8*pr},{k:'growth',l:'景気',v:3*gE},{k:'worry',l:'財政への不安',v:-3*worry}]),
     work:mk(52,[{k:'public',l:'公共投資',v:12*pr},{k:'edu',l:'教育への投資',v:8*er},{k:'child',l:'子育て支援',v:6*cr},{k:'social',l:'社会保障の安心感',v:8*ro},{k:'growth',l:'景気',v:6*gE},{k:'worry',l:'財政への不安',v:-8*worry}]),

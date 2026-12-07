@@ -1,7 +1,7 @@
 // @ts-nocheck
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { C, GENS, S, ratio, targets } from '../../game/core';
-import { MAIN_ACTIONS, EMERG_ACTIONS, hintAction } from '../../game/actions';
+import { ACTIONS, MAIN_ACTIONS, EMERG_ACTIONS, hintAction } from '../../game/actions';
 import { voice } from '../../game/voice';
 import { yearReport, YEAR_TIPS } from '../../game/turn';
 import { app, $, fmt, pct, topBar } from '../../ui/core';
@@ -9,7 +9,7 @@ import { actRow } from '../../ui/screens/month';
 
 export function renderActions(){
   const hint=hintAction();
-  let h=MAIN_ACTIONS.map(k=>actRow(k,hint)).join('');
+  let h=MAIN_ACTIONS.filter(k=>!ACTIONS[k].show||ACTIONS[k].show()).map(k=>actRow(k,hint)).join('');
   h+='<h4 class="emh">緊急措置</h4>';
   h+=ratio()>=2.0?EMERG_ACTIONS.map(k=>actRow(k,hint)).join(''):'<p class="locked">借金がGDPの2倍(200%)に達すると、増税や資産売却などの緊急措置が使えるようになります。</p>';
   $('#actions').innerHTML=h;

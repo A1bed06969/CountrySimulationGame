@@ -1,69 +1,69 @@
-=== 放置(様子見のみ・配分据え置き) easy gov=12 minAp=31 maxRatio=471%
+=== 放置(様子見のみ・配分据え置き) easy gov=9 minAp=31 maxRatio=374%
 y1: ap=63 sat=57/63/67 ratio=186% gdp=614 potG=1.13 debt=1139 rate=2.49%
 y4: ap=55 sat=55/59/50 ratio=193% gdp=652 potG=0.91 debt=1256 rate=2.54%
-y7: ap=48 sat=53/58/35 ratio=198% gdp=691 potG=0.70 debt=1370 rate=2.59%
-y10: ap=45 sat=48/55/33 ratio=206% gdp=724 potG=0.48 debt=1492 rate=2.65%
-y13: ap=43 sat=46/54/30 ratio=214% gdp=760 potG=0.26 debt=1625 rate=2.71%
-y16: ap=40 sat=41/50/29 ratio=225% gdp=788 potG=0.05 debt=1775 rate=2.87%
-y19: ap=37 sat=34/47/29 ratio=240% gdp=814 potG=-0.17 debt=1956 rate=3.17%
-y22: ap=36 sat=21/38/43 ratio=267% gdp=823 potG=-0.43 debt=2198 rate=3.70%
-y25: ap=48 sat=46/46/51 ratio=312% gdp=812 potG=-0.50 debt=2536 rate=4.61%
-y28: ap=38 sat=32/32/47 ratio=391% gdp=781 potG=-0.50 debt=3056 rate=6.18%
-y30: ap=33 sat=32/32/33 ratio=471% gdp=761 potG=-0.50 debt=3588 rate=7.79%
-=== 放置 ふつう gov=26 minAp=30 maxRatio=629%
-y1: ap=58 sat=51/56/64 ratio=186% gdp=613 potG=1.13 debt=1139 rate=2.49%
-y4: ap=48 sat=48/52/44 ratio=196% gdp=643 potG=0.91 debt=1258 rate=2.56%
-y7: ap=40 sat=45/50/29 ratio=204% gdp=675 potG=0.70 debt=1378 rate=2.63%
-y10: ap=38 sat=40/48/27 ratio=213% gdp=707 potG=0.48 debt=1508 rate=2.71%
-y13: ap=37 sat=40/46/25 ratio=229% gdp=726 potG=0.30 debt=1661 rate=2.93%
-y16: ap=42 sat=41/47/38 ratio=247% gdp=750 potG=0.16 debt=1850 rate=3.30%
-y19: ap=43 sat=36/42/47 ratio=276% gdp=762 potG=0.01 debt=2100 rate=3.87%
-y22: ap=34 sat=26/35/38 ratio=323% gdp=760 potG=-0.22 debt=2456 rate=4.82%
-y25: ap=37 sat=32/39/38 ratio=397% gdp=749 potG=-0.39 debt=2976 rate=6.30%
-y28: ap=43 sat=40/41/45 ratio=517% gdp=738 potG=-0.50 debt=3819 rate=8.00%
-y30: ap=33 sat=31/33/33 ratio=629% gdp=727 potG=-0.50 debt=4577 rate=8.00%
-=== ヒント通り easy gov=13 minAp=30 maxRatio=460%
-y1: ap=62 sat=55/60/66 ratio=186% gdp=612 potG=1.13 debt=1140 rate=2.49%
+y7: ap=48 sat=54/59/35 ratio=197% gdp=693 potG=0.70 debt=1366 rate=2.48%
+y10: ap=41 sat=44/52/28 ratio=204% gdp=726 potG=0.48 debt=1481 rate=2.53%
+y13: ap=43 sat=47/55/30 ratio=210% gdp=766 potG=0.26 debt=1606 rate=2.58%
+y16: ap=41 sat=43/52/30 ratio=219% gdp=797 potG=0.05 debt=1744 rate=2.65%
+y19: ap=40 sat=39/50/30 ratio=229% gdp=829 potG=-0.17 debt=1903 rate=2.85%
+y22: ap=35 sat=33/45/27 ratio=245% gdp=855 potG=-0.38 debt=2094 rate=3.16%
+y25: ap=34 sat=20/36/41 ratio=273% gdp=865 potG=-0.50 debt=2359 rate=3.72%
+y28: ap=44 sat=42/43/45 ratio=321% gdp=846 potG=-0.50 debt=2718 rate=4.69%
+y30: ap=38 sat=36/37/40 ratio=374% gdp=823 potG=-0.47 debt=3076 rate=5.74%
+=== 放置 ふつう gov=24 minAp=29 maxRatio=613%
+y1: ap=58 sat=51/57/62 ratio=186% gdp=612 potG=1.13 debt=1140 rate=2.49%
+y4: ap=47 sat=46/52/43 ratio=197% gdp=640 potG=0.91 debt=1259 rate=2.57%
+y7: ap=39 sat=43/49/29 ratio=204% gdp=673 potG=0.70 debt=1376 rate=2.54%
+y10: ap=36 sat=39/46/24 ratio=213% gdp=706 potG=0.48 debt=1502 rate=2.60%
+y13: ap=36 sat=37/46/25 ratio=224% gdp=735 potG=0.26 debt=1643 rate=2.73%
+y16: ap=37 sat=28/39/41 ratio=242% gdp=754 potG=0.04 debt=1821 rate=3.09%
+y19: ap=45 sat=37/42/52 ratio=270% gdp=761 potG=-0.27 debt=2057 rate=3.66%
+y22: ap=51 sat=46/46/57 ratio=315% gdp=757 potG=-0.50 debt=2386 rate=4.57%
+y25: ap=39 sat=32/36/47 ratio=387% gdp=742 potG=-0.50 debt=2873 rate=6.00%
+y28: ap=46 sat=46/46/46 ratio=505% gdp=723 potG=-0.50 debt=3654 rate=8.00%
+y30: ap=29 sat=29/28/29 ratio=613% gdp=711 potG=-0.50 debt=4362 rate=8.00%
+=== ヒント通り easy gov=7 minAp=28 maxRatio=425%
+y1: ap=62 sat=55/61/66 ratio=186% gdp=612 potG=1.13 debt=1139 rate=2.49%
 y4: ap=55 sat=54/60/51 ratio=193% gdp=650 potG=0.91 debt=1257 rate=2.55%
-y7: ap=51 sat=53/58/42 ratio=202% gdp=687 potG=0.70 debt=1387 rate=2.61%
-y10: ap=49 sat=48/57/42 ratio=213% gdp=723 potG=0.48 debt=1540 rate=2.70%
-y13: ap=44 sat=42/51/38 ratio=226% gdp=752 potG=0.26 debt=1702 rate=2.89%
-y16: ap=43 sat=38/42/46 ratio=240% gdp=780 potG=0.13 debt=1874 rate=3.16%
-y19: ap=36 sat=23/40/40 ratio=257% gdp=794 potG=0.00 debt=2039 rate=3.50%
-y22: ap=34 sat=20/40/36 ratio=282% gdp=804 potG=-0.28 debt=2262 rate=3.99%
-y25: ap=35 sat=23/30/45 ratio=327% gdp=794 potG=-0.34 debt=2592 rate=4.89%
-y28: ap=42 sat=39/43/42 ratio=396% gdp=779 potG=-0.50 debt=3083 rate=6.27%
-y30: ap=38 sat=36/38/40 ratio=460% gdp=774 potG=-0.50 debt=3562 rate=7.56%
-=== ヒント通り ふつう gov=24 minAp=29 maxRatio=677%
-y1: ap=58 sat=51/58/63 ratio=187% gdp=611 potG=1.13 debt=1142 rate=2.49%
-y4: ap=50 sat=48/55/46 ratio=195% gdp=646 potG=0.91 debt=1261 rate=2.56%
-y7: ap=43 sat=45/51/34 ratio=207% gdp=678 potG=0.70 debt=1406 rate=2.66%
-y10: ap=41 sat=39/50/33 ratio=220% gdp=707 potG=0.48 debt=1558 rate=2.77%
-y13: ap=39 sat=29/36/46 ratio=239% gdp=729 potG=0.35 debt=1738 rate=3.13%
-y16: ap=39 sat=19/34/54 ratio=262% gdp=734 potG=0.31 debt=1921 rate=3.60%
-y19: ap=43 sat=38/42/47 ratio=293% gdp=739 potG=0.24 debt=2168 rate=4.23%
-y22: ap=49 sat=46/46/52 ratio=342% gdp=734 potG=0.04 debt=2511 rate=5.21%
-y25: ap=38 sat=33/34/44 ratio=421% gdp=720 potG=-0.34 debt=3036 rate=6.79%
-y28: ap=36 sat=33/34/40 ratio=559% gdp=701 potG=-0.50 debt=3916 rate=8.00%
-y30: ap=46 sat=46/46/46 ratio=677% gdp=689 potG=-0.50 debt=4659 rate=8.00%
-=== 教育・子育て厚め+社会保障は必要額 ふつう gov=1 minAp=34 maxRatio=462%
-y1: ap=60 sat=56/60/63 ratio=186% gdp=613 potG=1.14 debt=1141 rate=2.49%
-y4: ap=63 sat=67/62/62 ratio=196% gdp=649 potG=1.06 debt=1274 rate=2.57%
-y7: ap=66 sat=77/64/62 ratio=209% gdp=686 potG=1.11 debt=1430 rate=2.67%
-y10: ap=68 sat=80/68/61 ratio=220% gdp=730 potG=1.21 debt=1606 rate=2.76%
-y13: ap=66 sat=78/66/60 ratio=234% gdp=773 potG=1.31 debt=1807 rate=3.04%
-y16: ap=63 sat=71/62/59 ratio=249% gdp=820 potG=1.39 debt=2042 rate=3.34%
-y19: ap=57 sat=62/56/56 ratio=269% gdp=864 potG=1.46 debt=2322 rate=3.74%
-y22: ap=53 sat=54/50/54 ratio=297% gdp=902 potG=1.51 debt=2674 rate=4.29%
-y25: ap=44 sat=40/41/51 ratio=339% gdp=927 potG=1.54 debt=3141 rate=5.14%
-y28: ap=47 sat=36/42/58 ratio=402% gdp=947 potG=1.57 debt=3806 rate=6.40%
-y30: ap=37 sat=10/24/63 ratio=462% gdp=963 potG=1.58 debt=4451 rate=7.60%
-=== 全部削る ふつう gov=43 minAp=28 maxRatio=415%
-y1: ap=40 sat=32/39/46 ratio=184% gdp=608 potG=0.99 debt=1121 rate=2.47%
-y4: ap=38 sat=37/39/39 ratio=191% gdp=621 potG=0.20 debt=1186 rate=2.53%
-y7: ap=38 sat=36/37/41 ratio=206% gdp=618 potG=-0.50 debt=1273 rate=2.65%
-y10: ap=40 sat=35/36/45 ratio=227% gdp=611 potG=-0.50 debt=1384 rate=2.89%
-y13: ap=36 sat=36/36/37 ratio=254% gdp=604 potG=-0.50 debt=1532 rate=3.43%
-y16: ap=32 sat=26/26/40 ratio=301% gdp=584 potG=-0.50 debt=1760 rate=4.38%
-y19: ap=32 sat=33/32/32 ratio=379% gdp=557 potG=-0.50 debt=2111 rate=5.94%
-y20: ap=46 sat=46/46/46 ratio=415% gdp=547 potG=-0.50 debt=2270 rate=6.65%
+y7: ap=50 sat=52/58/42 ratio=200% gdp=690 potG=0.70 debt=1380 rate=2.50%
+y10: ap=44 sat=46/53/36 ratio=210% gdp=725 potG=0.48 debt=1527 rate=2.58%
+y13: ap=42 sat=39/49/36 ratio=222% gdp=755 potG=0.26 debt=1680 rate=2.71%
+y16: ap=36 sat=30/41/34 ratio=235% gdp=788 potG=0.05 debt=1852 rate=2.96%
+y19: ap=46 sat=46/46/46 ratio=250% gdp=800 potG=-0.13 debt=1998 rate=3.26%
+y22: ap=44 sat=36/43/49 ratio=270% gdp=817 potG=-0.23 debt=2202 rate=3.65%
+y25: ap=43 sat=33/38/52 ratio=302% gdp=820 potG=-0.24 debt=2480 rate=4.31%
+y28: ap=36 sat=19/18/62 ratio=366% gdp=800 potG=-0.26 debt=2929 rate=5.59%
+y30: ap=35 sat=30/30/43 ratio=425% gdp=789 potG=-0.33 debt=3356 rate=6.76%
+=== ヒント通り ふつう gov=26 minAp=30 maxRatio=551%
+y1: ap=59 sat=52/59/63 ratio=187% gdp=611 potG=1.13 debt=1142 rate=2.49%
+y4: ap=49 sat=47/54/46 ratio=195% gdp=646 potG=0.91 debt=1261 rate=2.56%
+y7: ap=44 sat=45/53/34 ratio=206% gdp=680 potG=0.70 debt=1401 rate=2.55%
+y10: ap=35 sat=35/44/27 ratio=218% gdp=709 potG=0.48 debt=1547 rate=2.65%
+y13: ap=41 sat=39/46/36 ratio=234% gdp=735 potG=0.27 debt=1721 rate=2.94%
+y16: ap=37 sat=36/41/32 ratio=249% gdp=751 potG=0.06 debt=1871 rate=3.25%
+y19: ap=38 sat=34/41/37 ratio=271% gdp=762 potG=-0.17 debt=2062 rate=3.68%
+y22: ap=38 sat=25/35/47 ratio=303% gdp=766 potG=-0.37 debt=2321 rate=4.32%
+y25: ap=41 sat=41/41/41 ratio=363% gdp=751 potG=-0.50 debt=2721 rate=5.51%
+y28: ap=42 sat=38/35/52 ratio=456% gdp=734 potG=-0.47 debt=3347 rate=7.37%
+y30: ap=41 sat=40/37/45 ratio=551% gdp=724 potG=-0.48 debt=3989 rate=8.00%
+=== 教育・子育て厚め+社会保障は必要額 ふつう gov=0 minAp=41 maxRatio=375%
+y1: ap=57 sat=52/55/61 ratio=187% gdp=610 potG=1.14 debt=1141 rate=2.50%
+y4: ap=62 sat=66/61/61 ratio=197% gdp=647 potG=1.06 debt=1276 rate=2.58%
+y7: ap=67 sat=79/65/62 ratio=208% gdp=685 potG=1.11 debt=1428 rate=2.57%
+y10: ap=63 sat=76/64/56 ratio=219% gdp=730 potG=1.21 debt=1598 rate=2.65%
+y13: ap=67 sat=80/67/61 ratio=231% gdp=776 potG=1.31 debt=1791 rate=2.88%
+y16: ap=65 sat=76/64/60 ratio=243% gdp=829 potG=1.39 debt=2011 rate=3.11%
+y19: ap=62 sat=70/61/58 ratio=257% gdp=882 potG=1.46 debt=2266 rate=3.40%
+y22: ap=59 sat=64/57/57 ratio=275% gdp=934 potG=1.51 debt=2570 rate=3.76%
+y25: ap=53 sat=54/51/54 ratio=300% gdp=981 potG=1.54 debt=2944 rate=4.26%
+y28: ap=43 sat=37/38/50 ratio=340% gdp=1011 potG=1.57 debt=3435 rate=5.05%
+y30: ap=41 sat=32/38/49 ratio=375% gdp=1032 potG=1.59 debt=3869 rate=5.76%
+=== 全部削る ふつう gov=40 minAp=28 maxRatio=415%
+y1: ap=36 sat=32/38/37 ratio=184% gdp=608 potG=0.99 debt=1119 rate=2.47%
+y4: ap=45 sat=36/40/55 ratio=192% gdp=621 potG=0.20 debt=1193 rate=2.54%
+y7: ap=40 sat=32/36/47 ratio=207% gdp=619 potG=-0.50 debt=1282 rate=2.56%
+y10: ap=35 sat=35/35/35 ratio=229% gdp=608 potG=-0.50 debt=1395 rate=2.85%
+y13: ap=32 sat=32/32/33 ratio=258% gdp=602 potG=-0.50 debt=1553 rate=3.42%
+y16: ap=29 sat=29/29/29 ratio=304% gdp=583 potG=-0.50 debt=1773 rate=4.34%
+y19: ap=28 sat=28/28/29 ratio=380% gdp=559 potG=-0.50 debt=2125 rate=5.87%
+y20: ap=41 sat=41/40/41 ratio=415% gdp=550 potG=-0.50 debt=2282 rate=6.55%
