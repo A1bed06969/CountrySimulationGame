@@ -89,22 +89,41 @@ export function settingsHTML(){
   <p class="setsum">いまの設定だと、年間で<b>${B.deficit>=0?'赤字':'黒字'} ${fmt(Math.abs(B.deficit))}兆円</b>、1年後の借金/GDPは<b>${pct(B.endRatio)}%</b>の見込みです。</p></details>`;
 }
 export function refreshMonth(){const keep=window.scrollY;renderMonth();window.scrollTo(0,keep);save();}
+
+/* ---------- スマホ用のタブ(幅700px以下で1項目ずつ表示) ---------- */
+export const MONTH_TABS=[['map','地図'],['people','国民'],['money','財政'],['set','設定'],['act','一手'],['more','その他']];
+let monthTab='map',tabKey='';
+export function setMonthTab(t){if(MONTH_TABS.some(([k])=>k===t))monthTab=t;}
+function tabBarHTML(){
+  return `<nav class="tabbar" aria-label="画面の切り替え">${MONTH_TABS.map(([k,n])=>`<button data-tab="${k}" class="${k==='act'?'go':''}" ${monthTab===k?'aria-current="page"':''}>${n}</button>`).join('')}</nav>`;
+}
+const nextTab=(k,label)=>`<div class="tabnext"><button class="primary" data-tab="${k}">${label} →</button></div>`;
+function moreToolsHTML(){
+  return `<div class="tabtools">${['gloss:用語','book:図鑑','jobs:職業','plans:計画','news:ニュース','experts:専門家','hist:年表'].map(x=>{const [k,n]=x.split(':');return `<button class="tbtn" data-nav="${k}">${n}</button>`;}).join('')}</div>`;
+}
 export function renderMonth(){
   S.screen='month';
+  const key=`${S.year}-${S.month}`;if(key!==tabKey){tabKey=key;monthTab='map';}
   const m=S.month,[season,cls]=seasonOf(m),T=targets(S.alloc);
   const banners=S.notices.map(n=>`<div class="banner bad">${n}</div>`).join('');
-  app.innerHTML=`${topBar()}
-  <div id="mapcard">${mapCardHTML(m)}</div><div class="datehead"><div><span class="yr">${S.year}年目</span><span class="mo tabular">${m}月</span></div><span class="season ${cls}">${season}</span></div>
-  <p class="flavor">${FLAVOR[m]}</p>${banners}${conditionsHTML()}
-  <section><h3>国民の様子</h3>${approvalBlock()}<div style="margin-top:12px">${genRows()}<p class="sub">満足度${ti('satisfaction')} と 影響力${ti('influence')}</p></div>
-    <div class="voices">${GENS.slice().reverse().map(k=>`<div class="voice"><b>${C.gen[k]}の声</b>「${voice(k,T)}」</div>`).join('')}</div></section>
-  <section><h3>国の財政</h3>${financeStats()}</section>
+  app.innerHTML=`<div class="mview t-${monthTab}">${topBar()}
+  <div class="datehead"><div><span class="yr">${S.year}年目</span><span class="mo tabular">${m}月</span></div><span class="season ${cls}">${season}</span></div>
+  ${banners}
+  <div data-tab="map"><div id="mapcard">${mapCardHTML(m)}</div>
+  <p class="flavor">${FLAVOR[m]}</p>${conditionsHTML()}${nextTab('people','国民の様子を見る')}</div>
+  <section data-tab="people"><h3>国民の様子</h3>${approvalBlock()}<div style="margin-top:12px">${genRows()}<p class="sub">満足度${ti('satisfaction')} と 影響力${ti('influence')}</p></div>
+    <div class="voices">${GENS.slice().reverse().map(k=>`<div class="voice"><b>${C.gen[k]}の声</b>「${voice(k,T)}」</div>`).join('')}</div>${nextTab('money','国の財政を見る')}</section>
+  <section data-tab="money"><h3>国の財政</h3>${financeStats()}${nextTab('set','今月の設定へ')}</section>
+  <div data-tab="more">
+  <section class="mob-only"><h3>図鑑と資料</h3>${moreToolsHTML()}</section>
   ${plansSummaryHTML()}
   ${newsSectionHTML()}
   ${briefingHTML()}
-  <section>${settingsHTML()}</section>
-  <section><h3>今月の一手</h3><p class="sub" style="margin-bottom:6px">設定のあとに、1か月に1つだけ「一手」を打てます。選ぶと詳しい内容が出ます。</p><div id="actions"></div></section>
-  <p class="note">※ゲーム内は簡略化したモデルです。数字は規模感の目安で、現実とは異なる部分があります。(版: 地図あり 12/6)</p>`;
+  </div>
+  <section data-tab="set">${settingsHTML()}${nextTab('act','今月の一手を選ぶ')}</section>
+  <section data-tab="act"><h3>今月の一手</h3><p class="sub" style="margin-bottom:6px">設定のあとに、1か月に1つだけ「一手」を打てます。選ぶと詳しい内容が出ます。</p><div id="actions"></div></section>
+  <p class="note" data-tab="more">※ゲーム内は簡略化したモデルです。数字は規模感の目安で、現実とは異なる部分があります。</p>
+  ${tabBarHTML()}</div>`;
   renderActions();
 }
 export function actRow(k,hint){

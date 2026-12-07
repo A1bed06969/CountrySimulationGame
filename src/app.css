@@ -266,3 +266,26 @@ button.small{min-height:36px;padding:4px 14px;font-size:14px}
 .stgh{margin-top:14px}
 .stg{border:1px solid var(--rule);border-radius:8px;padding:6px 10px;margin:8px 0;background:var(--card)}
 .stg h4{margin:4px 0}
+
+/* スマホ: 月の画面を下のタブで1項目ずつ表示する */
+.tabbar,.mob-only,.tabnext{display:none}
+@media (max-width:700px){
+  #app:has(.mview){padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .mview [data-tab]:not(button){display:none}
+  .mview.t-map [data-tab="map"],.mview.t-people [data-tab="people"],.mview.t-money [data-tab="money"],
+  .mview.t-set [data-tab="set"],.mview.t-act [data-tab="act"],.mview.t-more [data-tab="more"]{display:block}
+  .mview section[data-tab]{margin-top:14px}
+  .mview:not(.t-map) .datehead{align-items:center;margin:10px 0 0}
+  .mview:not(.t-map) .yr{display:inline;margin-right:8px}
+  .mview:not(.t-map) .mo{font-size:28px}
+  .mview .bar-top .tools .tbtn:not([data-nav="hint"]){display:none}
+  .mob-only{display:block}
+  .tabnext{display:flex;justify-content:flex-end;margin-top:18px}
+  .tabtools{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .tabtools .tbtn{min-height:44px;font-size:14px}
+  .tabbar{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:10;
+    background:var(--card);border-top:1px solid var(--rule);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabbar button{min-height:48px;border:0;background:none;border-radius:8px;font-size:14px;font-weight:700;color:var(--muted);cursor:pointer;padding:0}
+  .tabbar button[aria-current]{color:var(--indigo);background:var(--soft)}
+  .tabbar button.go{color:var(--indigo)}
+}

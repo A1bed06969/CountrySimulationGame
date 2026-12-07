@@ -5,7 +5,7 @@ import { takeAction, nextStep, newYear } from '../game/turn';
 import { app, sheet, $, fmt, save, loadSave, closeSheet, showTerm, showGloss, showHist, openSheet } from '../ui/core';
 import { renderStart } from '../ui/screens/start';
 import { renderBudget, updateBudget } from '../ui/screens/budget';
-import { refreshMonth, renderMonth } from '../ui/screens/month';
+import { refreshMonth, renderMonth, setMonthTab } from '../ui/screens/month';
 import { refreshMap } from '../ui/map';
 import { renderActions, renderResult, renderYearEnd } from '../ui/screens/result';
 import { LANDMARKS, setProtected } from '../game/sites';
@@ -52,6 +52,7 @@ app.addEventListener('click',ev=>{
   if(d.ltot){changeLocalTotal(Number(d.ltot));refreshMonth();return;}
   if(d.lpol){setLocalPolicy(d.lpol);refreshMonth();return;}
   if(d.fpick){S.focusSel=Number(d.fpick);refreshMonth();return;}
+  if(d.tab){setMonthTab(d.tab);renderMonth();window.scrollTo(0,0);return;}
   if(d.view){S.view=d.view;refreshMap();return;}
   if(d.mode){S.mapMode=d.mode;refreshMap();return;}
   if(d.term){showTerm(d.term);return;}
