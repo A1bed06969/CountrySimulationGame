@@ -29,8 +29,8 @@ export function cultureHTML(prefId: number): string {
        <p class="sub">国(経済産業大臣)が指定した伝統的工芸品です。</p>${sources(cr.map((c) => c.source))}`
     : '<p class="sub">国指定の伝統的工芸品はありません。</p>';
   const evBody = ev.length
-    ? `<ul class="clist">${ev.map((e) => `<li>${esc(e.name)}<span class="sub">${months(e.months)}ごろ</span>${e.heritage ? '<span class="tag">無形文化遺産</span>' : ''}${badge(e.status)}</li>`).join('')}</ul>
-       <p class="sub">開催月は例年の目安で、まだ確認していません。</p>${sources(ev.map((e) => e.source))}`
+    ? `<ul class="clist">${ev.map((e) => `<li>${esc(e.name)}<span class="sub">${months(e.months)}${e.monthStatus === 'draft' ? 'ごろ' : ''}</span>${e.heritage ? '<span class="tag">無形文化遺産</span>' : ''}${badge(e.status === 'verified' && e.monthStatus === 'draft' ? 'draft' : e.status)}</li>`).join('')}</ul>
+       <p class="sub">開催日は年によって変わることがあります。</p>${sources(ev.flatMap((e) => (e.status === 'verified' ? [e.source] : []).concat(e.monthSource ? [e.monthSource] : [])))}`
     : '<p class="sub">まだ登録されていません。</p>';
   const hiBody = hi.length
     ? `<ul class="clist">${hi.map((h) => `<li><b>${esc(h.title)}</b> ${esc(h.summary)}${badge(h.status)}</li>`).join('')}</ul>`

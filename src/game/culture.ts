@@ -9,7 +9,7 @@ export interface Source { title: string; url: string; asOf: string }
 interface Fact { id: string; prefId: number; name?: string; source: Source; status: Status }
 export interface Specialty extends Fact { name: string; kind: 'food' | 'agri'; gi: number | null; season: [number, number] | null; seasonStatus?: Status }
 export interface Craft extends Fact { name: string; alsoPrefIds: number[]; designated: 'national'; designatedOn: string | null }
-export interface CultureEvent extends Fact { name: string; kind: string; months: number[]; monthStatus: Status; heritage: string | null; aka?: string[]; createdBy: 'builtin' | 'player' }
+export interface CultureEvent extends Fact { name: string; kind: string; months: number[]; monthStatus: Status; monthSource?: Source; heritage: string | null; aka?: string[]; createdBy: 'builtin' | 'player' }
 export interface HistoryItem extends Fact { era: string; title: string; summary: string }
 
 export const SPECIALTIES = specialtiesJson as Specialty[];

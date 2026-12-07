@@ -63,9 +63,10 @@ for pid, t in topics.items():
 # 行事: 山・鉾・屋台行事(名称と県は確認済み、月は未確認) + 試作版の行事(下書き)
 events = []
 for i, l in enumerate(lines('yamahoko.txt')):
-    name, pref, m = l.split('|')
+    name, pref, m, msrc = l.split('|')
+    mt, mu, ma = msrc.split(';')
     events.append({'id': f'yhy-{i+1:02d}', 'prefId': byname[pref], 'name': name, 'kind': 'festival', 'months': [int(x) for x in m.split(',')],
-                   'monthStatus': 'draft', 'heritage': 'unesco-intangible', 'createdBy': 'builtin',
+                   'monthStatus': 'verified', 'monthSource': {'title': mt, 'url': mu, 'asOf': ma}, 'heritage': 'unesco-intangible', 'createdBy': 'builtin',
                    'source': SRC_BUNKA, 'status': 'verified'})
 KEY = lambda s: re.sub(r'(の山鉾行事|の曳山行事|の屋台行事|の山車行事|行事|まつり|祭り|祭)$', '', s)
 for pid, t in topics.items():

@@ -27,9 +27,9 @@
 - 県の文化データ(フェーズ1): `src/data/` の specialties / crafts / events / history は `python3 tools/build-culture.py` で `tools/data-src/` から作る。JSONを直接書き換えず、data-src を直してから作り直す。
   - crafts: 経済産業大臣指定の伝統的工芸品244品目(すべて verified)。
   - specialties: 農林水産省の地理的表示(GI)登録産品(verified)と、試作版の旬の特産品(draft)。
-  - events: ユネスコ無形文化遺産「山・鉾・屋台行事」37件(名称と県は verified、開催月は monthStatus: draft)と、試作版の行事(draft)。
+  - events: ユネスコ無形文化遺産「山・鉾・屋台行事」37件(名称・県・開催月とも verified。月の出典は monthSource)と、試作版の行事(draft)。
   - history: 旧国名(draft)。
-  - 画面では draft に「確認中」の印を付けて表示している(表示するかどうかはユーザーと相談中)。
+  - 画面では draft に「確認中」の印を付けて表示する(2026-12-07 ユーザー決定)。出典を確認したものから verified にしていく。
 - `src/game/culture.ts` が文化データを引く関数。毎月のトピック(`src/game/topics.ts`)もここから作る。
 - `src/ui/`: 画面。いまは試作版の描画関数(HTML文字列)をそのまま使い、`App.svelte` から呼んでいる。画面ごとに Svelte 部品へ置き換えていく。
 - 分けたファイルの多くに `// @ts-nocheck` が付いている。触るファイルから型を付けて外していく。
