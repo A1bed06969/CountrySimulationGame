@@ -1,0 +1,4114 @@
+[
+ {
+  "id": "gi-001",
+  "prefId": 2,
+  "name": "あおもりカシス",
+  "kind": "food",
+  "gi": 1,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-002",
+  "prefId": 28,
+  "name": "但馬牛",
+  "kind": "food",
+  "gi": 2,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-003",
+  "prefId": 28,
+  "name": "神戸ビーフ",
+  "kind": "food",
+  "gi": 3,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-004",
+  "prefId": 1,
+  "name": "夕張メロン",
+  "kind": "food",
+  "gi": 4,
+  "season": [
+   5,
+   8
+  ],
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified",
+  "seasonStatus": "draft"
+ },
+ {
+  "id": "gi-005",
+  "prefId": 40,
+  "name": "八女伝統本玉露",
+  "kind": "food",
+  "gi": 5,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-006",
+  "prefId": 8,
+  "name": "江戸崎かぼちゃ",
+  "kind": "food",
+  "gi": 6,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-007",
+  "prefId": 46,
+  "name": "鹿児島の壺造り黒酢",
+  "kind": "food",
+  "gi": 7,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-008",
+  "prefId": 43,
+  "name": "くまもと県産い草",
+  "kind": "agri",
+  "gi": 8,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-009",
+  "prefId": 43,
+  "name": "くまもと県産い草畳表",
+  "kind": "agri",
+  "gi": 9,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-010",
+  "prefId": 38,
+  "name": "伊予生糸",
+  "kind": "agri",
+  "gi": 10,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-011",
+  "prefId": 31,
+  "name": "鳥取砂丘らっきょう",
+  "kind": "food",
+  "gi": 11,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-012",
+  "prefId": 29,
+  "name": "三輪素麺",
+  "kind": "food",
+  "gi": 12,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-013",
+  "prefId": 20,
+  "name": "市田柿",
+  "kind": "food",
+  "gi": 13,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-014",
+  "prefId": 18,
+  "name": "吉川ナス",
+  "kind": "food",
+  "gi": 14,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-016",
+  "prefId": 18,
+  "name": "山内かぶら",
+  "kind": "food",
+  "gi": 16,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-017",
+  "prefId": 17,
+  "name": "加賀丸いも",
+  "kind": "food",
+  "gi": 17,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-018",
+  "prefId": 22,
+  "name": "三島馬鈴薯",
+  "kind": "food",
+  "gi": 18,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-019",
+  "prefId": 35,
+  "name": "下関ふく",
+  "kind": "food",
+  "gi": 19,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-020",
+  "prefId": 17,
+  "name": "能登志賀ころ柿",
+  "kind": "food",
+  "gi": 20,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-021",
+  "prefId": 1,
+  "name": "十勝川西長いも",
+  "kind": "food",
+  "gi": 21,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-022",
+  "prefId": 44,
+  "name": "くにさき七島藺表",
+  "kind": "agri",
+  "gi": 22,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-023",
+  "prefId": 2,
+  "name": "十三湖産大和しじみ",
+  "kind": "food",
+  "gi": 23,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-024",
+  "prefId": 33,
+  "name": "連島ごぼう",
+  "kind": "food",
+  "gi": 24,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-025",
+  "prefId": 24,
+  "name": "特産松阪牛",
+  "kind": "food",
+  "gi": 25,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-026",
+  "prefId": 6,
+  "name": "米沢牛",
+  "kind": "food",
+  "gi": 26,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-028",
+  "prefId": 3,
+  "name": "前沢牛",
+  "kind": "food",
+  "gi": 28,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-029",
+  "prefId": 15,
+  "name": "くろさき茶豆",
+  "kind": "food",
+  "gi": 29,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-030",
+  "prefId": 6,
+  "name": "東根さくらんぼ",
+  "kind": "food",
+  "gi": 30,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-031",
+  "prefId": 4,
+  "name": "みやぎサーモン",
+  "kind": "food",
+  "gi": 31,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-032",
+  "prefId": 5,
+  "name": "大館とんぶり",
+  "kind": "food",
+  "gi": 32,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-034",
+  "prefId": 20,
+  "name": "すんき",
+  "kind": "food",
+  "gi": 34,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-035",
+  "prefId": 9,
+  "name": "新里ねぎ",
+  "kind": "food",
+  "gi": 35,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-036",
+  "prefId": 22,
+  "name": "田子の浦しらす",
+  "kind": "food",
+  "gi": 36,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-037",
+  "prefId": 26,
+  "name": "万願寺甘とう",
+  "kind": "food",
+  "gi": 37,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-038",
+  "prefId": 8,
+  "name": "飯沼栗",
+  "kind": "food",
+  "gi": 38,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-039",
+  "prefId": 30,
+  "name": "紀州金山寺味噌",
+  "kind": "food",
+  "gi": 39,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-040",
+  "prefId": 35,
+  "name": "美東ごぼう",
+  "kind": "food",
+  "gi": 40,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-042",
+  "prefId": 36,
+  "name": "木頭ゆず",
+  "kind": "food",
+  "gi": 42,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-043",
+  "prefId": 18,
+  "name": "上庄さといも",
+  "kind": "food",
+  "gi": 43,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-044",
+  "prefId": 47,
+  "name": "琉球もろみ酢",
+  "kind": "food",
+  "gi": 44,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-045",
+  "prefId": 18,
+  "name": "若狭小浜小鯛ささ漬",
+  "kind": "food",
+  "gi": 45,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-046",
+  "prefId": 46,
+  "name": "桜島小みかん",
+  "kind": "food",
+  "gi": 46,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-047",
+  "prefId": 3,
+  "name": "岩手野田村荒海ホタテ",
+  "kind": "food",
+  "gi": 47,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-048",
+  "prefId": 21,
+  "name": "奥飛騨山之村寒干し大根",
+  "kind": "food",
+  "gi": 48,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-049",
+  "prefId": 23,
+  "name": "八丁味噌",
+  "kind": "food",
+  "gi": 49,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-050",
+  "prefId": 21,
+  "name": "堂上蜂屋柿",
+  "kind": "food",
+  "gi": 50,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-051",
+  "prefId": 5,
+  "name": "ひばり野オクラ",
+  "kind": "food",
+  "gi": 51,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-052",
+  "prefId": 2,
+  "name": "小川原湖産大和しじみ",
+  "kind": "food",
+  "gi": 52,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-053",
+  "prefId": 16,
+  "name": "入善ジャンボ西瓜",
+  "kind": "food",
+  "gi": 53,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-054",
+  "prefId": 37,
+  "name": "香川小原紅早生みかん",
+  "kind": "food",
+  "gi": 54,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-055",
+  "prefId": 45,
+  "name": "宮崎牛",
+  "kind": "food",
+  "gi": 55,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-056",
+  "prefId": 25,
+  "name": "近江牛",
+  "kind": "food",
+  "gi": 56,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-057",
+  "prefId": 46,
+  "name": "辺塚だいだい",
+  "kind": "food",
+  "gi": 57,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-058",
+  "prefId": 46,
+  "name": "鹿児島黒牛",
+  "kind": "food",
+  "gi": 58,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-059",
+  "prefId": 8,
+  "name": "水戸の柔甘ねぎ",
+  "kind": "food",
+  "gi": 59,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-060",
+  "prefId": 5,
+  "name": "松館しぼり大根",
+  "kind": "food",
+  "gi": 60,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-061",
+  "prefId": 42,
+  "name": "対州そば",
+  "kind": "food",
+  "gi": 61,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-062",
+  "prefId": 6,
+  "name": "山形セルリー",
+  "kind": "food",
+  "gi": 62,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-063",
+  "prefId": 7,
+  "name": "南郷トマト",
+  "kind": "food",
+  "gi": 63,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-064",
+  "prefId": 45,
+  "name": "ヤマダイかんしょ",
+  "kind": "food",
+  "gi": 64,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-065",
+  "prefId": 4,
+  "name": "岩出山凍り豆腐",
+  "kind": "food",
+  "gi": 65,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-066",
+  "prefId": 3,
+  "name": "岩手木炭",
+  "kind": "agri",
+  "gi": 66,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-067",
+  "prefId": 43,
+  "name": "くまもとあか牛",
+  "kind": "food",
+  "gi": 67,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-068",
+  "prefId": 3,
+  "name": "二子さといも",
+  "kind": "food",
+  "gi": 68,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-069",
+  "prefId": 18,
+  "name": "越前がに",
+  "kind": "food",
+  "gi": 69,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified",
+  "seasonStatus": "draft"
+ },
+ {
+  "id": "gi-070",
+  "prefId": 31,
+  "name": "大山ブロッコリー",
+  "kind": "food",
+  "gi": 70,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-071",
+  "prefId": 8,
+  "name": "奥久慈しゃも",
+  "kind": "food",
+  "gi": 71,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-072",
+  "prefId": 31,
+  "name": "こおげ花御所柿",
+  "kind": "food",
+  "gi": 72,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-073",
+  "prefId": 3,
+  "name": "浄法寺漆",
+  "kind": "agri",
+  "gi": 73,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-074",
+  "prefId": 43,
+  "name": "菊池水田ごぼう",
+  "kind": "food",
+  "gi": 74,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-075",
+  "prefId": 2,
+  "name": "つるたスチューベン",
+  "kind": "food",
+  "gi": 75,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-076",
+  "prefId": 6,
+  "name": "小笹うるい",
+  "kind": "food",
+  "gi": 76,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-077",
+  "prefId": 13,
+  "name": "東京しゃも",
+  "kind": "food",
+  "gi": 77,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-078",
+  "prefId": 28,
+  "name": "佐用もち大豆",
+  "kind": "food",
+  "gi": 78,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-079",
+  "prefId": 5,
+  "name": "いぶりがっこ",
+  "kind": "food",
+  "gi": 79,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-080",
+  "prefId": 31,
+  "name": "大栄西瓜",
+  "kind": "food",
+  "gi": 80,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-081",
+  "prefId": 15,
+  "name": "津南の雪下にんじん",
+  "kind": "food",
+  "gi": 81,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-082",
+  "prefId": 37,
+  "name": "善通寺産四角スイカ",
+  "kind": "food",
+  "gi": 82,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-083",
+  "prefId": 34,
+  "name": "比婆牛",
+  "kind": "food",
+  "gi": 83,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-084",
+  "prefId": 34,
+  "name": "豊島タチウオ",
+  "kind": "food",
+  "gi": 84,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-085",
+  "prefId": 25,
+  "name": "伊吹そば",
+  "kind": "food",
+  "gi": 85,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-086",
+  "prefId": 1,
+  "name": "今金男しゃく",
+  "kind": "food",
+  "gi": 86,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-087",
+  "prefId": 32,
+  "name": "東出雲のまる畑ほし柿",
+  "kind": "food",
+  "gi": 87,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-088",
+  "prefId": 43,
+  "name": "田浦銀太刀",
+  "kind": "food",
+  "gi": 88,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-089",
+  "prefId": 34,
+  "name": "大野あさり",
+  "kind": "food",
+  "gi": 89,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-090",
+  "prefId": 2,
+  "name": "大鰐温泉もやし",
+  "kind": "food",
+  "gi": 90,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-091",
+  "prefId": 32,
+  "name": "三瓶そば",
+  "kind": "food",
+  "gi": 91,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-092",
+  "prefId": 1,
+  "name": "檜山海参",
+  "kind": "food",
+  "gi": 92,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-093",
+  "prefId": 5,
+  "name": "大竹いちじく",
+  "kind": "food",
+  "gi": 93,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-094",
+  "prefId": 43,
+  "name": "八代特産晩白柚",
+  "kind": "food",
+  "gi": 94,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-095",
+  "prefId": 43,
+  "name": "八代生姜",
+  "kind": "food",
+  "gi": 95,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-096",
+  "prefId": 39,
+  "name": "物部ゆず",
+  "kind": "food",
+  "gi": 96,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-097",
+  "prefId": 34,
+  "name": "福山のくわい",
+  "kind": "food",
+  "gi": 97,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-098",
+  "prefId": 16,
+  "name": "富山干柿",
+  "kind": "food",
+  "gi": 98,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-099",
+  "prefId": 6,
+  "name": "山形ラ・フランス",
+  "kind": "food",
+  "gi": 99,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-100",
+  "prefId": 35,
+  "name": "徳地やまのいも",
+  "kind": "food",
+  "gi": 100,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-101",
+  "prefId": 1,
+  "name": "網走湖産しじみ貝",
+  "kind": "food",
+  "gi": 101,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-102",
+  "prefId": 46,
+  "name": "えらぶゆり",
+  "kind": "agri",
+  "gi": 102,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-103",
+  "prefId": 22,
+  "name": "西浦みかん寿太郎",
+  "kind": "food",
+  "gi": 103,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-104",
+  "prefId": 4,
+  "name": "河北せり",
+  "kind": "food",
+  "gi": 104,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-105",
+  "prefId": 2,
+  "name": "清水森ナンバ",
+  "kind": "food",
+  "gi": 105,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-106",
+  "prefId": 3,
+  "name": "甲子柿",
+  "kind": "food",
+  "gi": 106,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-108",
+  "prefId": 30,
+  "name": "わかやま布引だいこん",
+  "kind": "food",
+  "gi": 108,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-109",
+  "prefId": 15,
+  "name": "大口れんこん",
+  "kind": "food",
+  "gi": 109,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-111",
+  "prefId": 43,
+  "name": "くまもと塩トマト",
+  "kind": "food",
+  "gi": 111,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-112",
+  "prefId": 16,
+  "name": "氷見稲積梅",
+  "kind": "food",
+  "gi": 112,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-113",
+  "prefId": 7,
+  "name": "阿久津曲がりねぎ",
+  "kind": "food",
+  "gi": 113,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-114",
+  "prefId": 3,
+  "name": "広田湾産イシカゲ貝",
+  "kind": "food",
+  "gi": 114,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-115",
+  "prefId": 46,
+  "name": "種子島安納いも",
+  "kind": "food",
+  "gi": 115,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-116",
+  "prefId": 23,
+  "name": "豊橋なんぶとうがん",
+  "kind": "food",
+  "gi": 116,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-117",
+  "prefId": 40,
+  "name": "はかた地どり",
+  "kind": "food",
+  "gi": 117,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-118",
+  "prefId": 7,
+  "name": "川俣シャモ",
+  "kind": "food",
+  "gi": 118,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-119",
+  "prefId": 19,
+  "name": "あけぼの大豆",
+  "kind": "food",
+  "gi": 119,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-120",
+  "prefId": 1,
+  "name": "ところピンクにんにく",
+  "kind": "food",
+  "gi": 120,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-121",
+  "prefId": 41,
+  "name": "女山大根",
+  "kind": "food",
+  "gi": 121,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-122",
+  "prefId": 25,
+  "name": "近江日野産日野菜",
+  "kind": "food",
+  "gi": 122,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-123",
+  "prefId": 7,
+  "name": "伊達のあんぽ柿",
+  "kind": "food",
+  "gi": 123,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-124",
+  "prefId": 37,
+  "name": "サヌキ白みそ",
+  "kind": "food",
+  "gi": 124,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-125",
+  "prefId": 7,
+  "name": "たむらのエゴマ油",
+  "kind": "food",
+  "gi": 125,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-126",
+  "prefId": 21,
+  "name": "飛騨牛",
+  "kind": "food",
+  "gi": 126,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-127",
+  "prefId": 36,
+  "name": "阿波尾鶏",
+  "kind": "food",
+  "gi": 127,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-128",
+  "prefId": 1,
+  "name": "十勝ラクレット",
+  "kind": "food",
+  "gi": 128,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-129",
+  "prefId": 36,
+  "name": "徳島すだち",
+  "kind": "food",
+  "gi": 129,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-130",
+  "prefId": 22,
+  "name": "深蒸し菊川茶",
+  "kind": "food",
+  "gi": 130,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-131",
+  "prefId": 8,
+  "name": "行方かんしょ",
+  "kind": "food",
+  "gi": 131,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-132",
+  "prefId": 42,
+  "name": "長崎からすみ",
+  "kind": "food",
+  "gi": 132,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-133",
+  "prefId": 30,
+  "name": "あら川の桃",
+  "kind": "food",
+  "gi": 133,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-134",
+  "prefId": 7,
+  "name": "昭和かすみ草",
+  "kind": "agri",
+  "gi": 134,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-135",
+  "prefId": 1,
+  "name": "浜中養殖うに",
+  "kind": "food",
+  "gi": 135,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-136",
+  "prefId": 9,
+  "name": "鹿沼在来そば",
+  "kind": "food",
+  "gi": 136,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-137",
+  "prefId": 27,
+  "name": "富田林の海老芋",
+  "kind": "food",
+  "gi": 137,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-140",
+  "prefId": 47,
+  "name": "ぐしちゃんピーマン",
+  "kind": "food",
+  "gi": 140,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-141",
+  "prefId": 37,
+  "name": "大野豆",
+  "kind": "food",
+  "gi": 141,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-142",
+  "prefId": 2,
+  "name": "青森の黒にんにく",
+  "kind": "food",
+  "gi": 142,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-143",
+  "prefId": 33,
+  "name": "備前黒皮かぼちゃ",
+  "kind": "food",
+  "gi": 143,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-144",
+  "prefId": 28,
+  "name": "淡路島3年とらふぐ",
+  "kind": "food",
+  "gi": 144,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-145",
+  "prefId": 3,
+  "name": "西わらび",
+  "kind": "food",
+  "gi": 145,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-146",
+  "prefId": 17,
+  "name": "いしり",
+  "kind": "food",
+  "gi": 146,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-147",
+  "prefId": 47,
+  "name": "中城島にんじん",
+  "kind": "food",
+  "gi": 147,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-148",
+  "prefId": 46,
+  "name": "種子島レザーリーフファン",
+  "kind": "agri",
+  "gi": 148,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-149",
+  "prefId": 4,
+  "name": "仙台せり",
+  "kind": "food",
+  "gi": 149,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-150",
+  "prefId": 25,
+  "name": "水口かんぴょう",
+  "kind": "food",
+  "gi": 150,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-151",
+  "prefId": 43,
+  "name": "やまえ栗",
+  "kind": "food",
+  "gi": 151,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-152",
+  "prefId": 35,
+  "name": "長州黒かしわ",
+  "kind": "food",
+  "gi": 152,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-153",
+  "prefId": 31,
+  "name": "伯州美人",
+  "kind": "food",
+  "gi": 153,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-154",
+  "prefId": 28,
+  "name": "揖保乃糸",
+  "kind": "food",
+  "gi": 154,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-155",
+  "prefId": 47,
+  "name": "ちんすこう",
+  "kind": "food",
+  "gi": 155,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-157",
+  "prefId": 5,
+  "name": "かづの牛",
+  "kind": "food",
+  "gi": 157,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-158",
+  "prefId": 43,
+  "name": "くまもと踊る丹頂",
+  "kind": "agri",
+  "gi": 158,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-159",
+  "prefId": 23,
+  "name": "豊橋花穂",
+  "kind": "agri",
+  "gi": 159,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-160",
+  "prefId": 3,
+  "name": "川井赤しそ",
+  "kind": "food",
+  "gi": 160,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-161",
+  "prefId": 27,
+  "name": "泉州水なす",
+  "kind": "food",
+  "gi": 161,
+  "season": [
+   5,
+   9
+  ],
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified",
+  "seasonStatus": "draft"
+ },
+ {
+  "id": "gi-162",
+  "prefId": 32,
+  "name": "益田アムスメロン",
+  "kind": "food",
+  "gi": 162,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-163",
+  "prefId": 10,
+  "name": "高山きゅうり",
+  "kind": "food",
+  "gi": 163,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-164",
+  "prefId": 1,
+  "name": "十勝若牛",
+  "kind": "food",
+  "gi": 164,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-165",
+  "prefId": 26,
+  "name": "京賀茂なす",
+  "kind": "food",
+  "gi": 165,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-166",
+  "prefId": 7,
+  "name": "会津地鶏",
+  "kind": "food",
+  "gi": 166,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-167",
+  "prefId": 36,
+  "name": "御膳みそ",
+  "kind": "food",
+  "gi": 167,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-168",
+  "prefId": 46,
+  "name": "枕崎鰹節",
+  "kind": "food",
+  "gi": 168,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-169",
+  "prefId": 46,
+  "name": "指宿鰹節",
+  "kind": "food",
+  "gi": 169,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-170",
+  "prefId": 1,
+  "name": "しりうちにら北の華",
+  "kind": "food",
+  "gi": 170,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-171",
+  "prefId": 32,
+  "name": "宍道湖産ヤマトシジミ",
+  "kind": "food",
+  "gi": 171,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-172",
+  "prefId": 47,
+  "name": "沖縄黒糖",
+  "kind": "food",
+  "gi": 172,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-173",
+  "prefId": 45,
+  "name": "米良糸巻大根",
+  "kind": "food",
+  "gi": 173,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-174",
+  "prefId": 43,
+  "name": "南関素麺",
+  "kind": "food",
+  "gi": 174,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-175",
+  "prefId": 1,
+  "name": "北海道米",
+  "kind": "food",
+  "gi": 175,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-176",
+  "prefId": 28,
+  "name": "淡路島手延べそうめん",
+  "kind": "food",
+  "gi": 176,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-177",
+  "prefId": 22,
+  "name": "浜名湖うなぎ",
+  "kind": "food",
+  "gi": 177,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "gi-178",
+  "prefId": 17,
+  "name": "加賀れんこん",
+  "kind": "food",
+  "gi": 178,
+  "season": null,
+  "source": {
+   "title": "農林水産省 地理的表示(GI)登録産品一覧",
+   "url": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html",
+   "asOf": "2026-07-10"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "sp-01-1",
+  "prefId": 1,
+  "name": "鮭",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-01-3",
+  "prefId": 1,
+  "name": "とうもろこし",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-02-1",
+  "prefId": 2,
+  "name": "りんご",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-02-2",
+  "prefId": 2,
+  "name": "大間のマグロ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-03-1",
+  "prefId": 3,
+  "name": "三陸のワカメ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-03-2",
+  "prefId": 3,
+  "name": "ホヤ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-04-1",
+  "prefId": 4,
+  "name": "牡蠣",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-04-2",
+  "prefId": 4,
+  "name": "ホヤ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-05-1",
+  "prefId": 5,
+  "name": "きりたんぽ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-05-2",
+  "prefId": 5,
+  "name": "新米(あきたこまち)",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-06-1",
+  "prefId": 6,
+  "name": "さくらんぼ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   7
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-06-2",
+  "prefId": 6,
+  "name": "芋煮",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-06-3",
+  "prefId": 6,
+  "name": "ラ・フランス",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-07-1",
+  "prefId": 7,
+  "name": "桃",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-07-2",
+  "prefId": 7,
+  "name": "会津の新そば",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-08-1",
+  "prefId": 8,
+  "name": "干し芋",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   12,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-08-2",
+  "prefId": 8,
+  "name": "レンコン",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-08-3",
+  "prefId": 8,
+  "name": "常陸秋そば",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-09-1",
+  "prefId": 9,
+  "name": "いちご",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   12,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-09-2",
+  "prefId": 9,
+  "name": "かんぴょう",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-10-1",
+  "prefId": 10,
+  "name": "下仁田ねぎ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-10-2",
+  "prefId": 10,
+  "name": "嬬恋キャベツ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-11-1",
+  "prefId": 11,
+  "name": "深谷ねぎ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-11-2",
+  "prefId": 11,
+  "name": "狭山茶の新茶",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-12-1",
+  "prefId": 12,
+  "name": "南房総の菜の花",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   1,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-12-2",
+  "prefId": 12,
+  "name": "梨",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   8,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-12-3",
+  "prefId": 12,
+  "name": "落花生",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-13-1",
+  "prefId": 13,
+  "name": "江戸前の穴子",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-13-2",
+  "prefId": 13,
+  "name": "小松菜",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-14-1",
+  "prefId": 14,
+  "name": "湘南のしらす",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-14-2",
+  "prefId": 14,
+  "name": "三浦大根",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   1
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-15-1",
+  "prefId": 15,
+  "name": "魚沼産コシヒカリの新米",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-15-2",
+  "prefId": 15,
+  "name": "笹団子",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-16-1",
+  "prefId": 16,
+  "name": "ホタルイカ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-16-2",
+  "prefId": 16,
+  "name": "寒ブリ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-16-3",
+  "prefId": 16,
+  "name": "白えび",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-17-1",
+  "prefId": 17,
+  "name": "加能ガニ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-17-2",
+  "prefId": 17,
+  "name": "能登の牡蠣",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-18-2",
+  "prefId": 18,
+  "name": "梅",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-19-1",
+  "prefId": 19,
+  "name": "桃",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-19-2",
+  "prefId": 19,
+  "name": "ぶどう",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   8,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-20-1",
+  "prefId": 20,
+  "name": "高原野菜",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-20-2",
+  "prefId": 20,
+  "name": "新そば",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-20-3",
+  "prefId": 20,
+  "name": "りんご",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-21-1",
+  "prefId": 21,
+  "name": "鮎",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-21-2",
+  "prefId": 21,
+  "name": "栗きんとん",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   1
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-22-1",
+  "prefId": 22,
+  "name": "新茶",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-22-2",
+  "prefId": 22,
+  "name": "桜えび(春漁)",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-22-3",
+  "prefId": 22,
+  "name": "みかん",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-23-1",
+  "prefId": 23,
+  "name": "キャベツ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-23-2",
+  "prefId": 23,
+  "name": "三河湾のあさり",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-24-1",
+  "prefId": 24,
+  "name": "伊勢海老",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   4
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-24-2",
+  "prefId": 24,
+  "name": "伊勢茶の新茶",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-25-1",
+  "prefId": 25,
+  "name": "近江米の新米",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-25-2",
+  "prefId": 25,
+  "name": "鮎",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-26-1",
+  "prefId": 26,
+  "name": "京たけのこ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-26-2",
+  "prefId": 26,
+  "name": "賀茂なす",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-26-3",
+  "prefId": 26,
+  "name": "九条ねぎ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-27-2",
+  "prefId": 27,
+  "name": "ぶどう",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-28-1",
+  "prefId": 28,
+  "name": "明石のタコ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-28-2",
+  "prefId": 28,
+  "name": "丹波黒豆",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-28-3",
+  "prefId": 28,
+  "name": "松葉ガニ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-29-1",
+  "prefId": 29,
+  "name": "大和茶の新茶",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-29-2",
+  "prefId": 29,
+  "name": "柿",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-30-1",
+  "prefId": 30,
+  "name": "南高梅",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-30-2",
+  "prefId": 30,
+  "name": "柿",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-30-3",
+  "prefId": 30,
+  "name": "みかん",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   1
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-31-1",
+  "prefId": 31,
+  "name": "二十世紀梨",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   8,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-31-2",
+  "prefId": 31,
+  "name": "松葉ガニ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-32-1",
+  "prefId": 32,
+  "name": "隠岐の岩ガキ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-32-2",
+  "prefId": 32,
+  "name": "出雲そばの新そば",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-32-3",
+  "prefId": 32,
+  "name": "宍道湖のしじみ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   12,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-33-1",
+  "prefId": 33,
+  "name": "白桃",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   7,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-33-2",
+  "prefId": 33,
+  "name": "マスカット",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   8,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-34-1",
+  "prefId": 34,
+  "name": "牡蠣",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-34-2",
+  "prefId": 34,
+  "name": "瀬戸田のレモン",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-35-1",
+  "prefId": 35,
+  "name": "ふぐ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-35-2",
+  "prefId": 35,
+  "name": "萩のウニ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-36-1",
+  "prefId": 36,
+  "name": "鳴門わかめ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   2,
+   4
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-36-2",
+  "prefId": 36,
+  "name": "すだち",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   8,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-36-3",
+  "prefId": 36,
+  "name": "鳴門金時",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-37-1",
+  "prefId": 37,
+  "name": "オリーブ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-38-1",
+  "prefId": 38,
+  "name": "みかん",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   1
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-38-2",
+  "prefId": 38,
+  "name": "伊予柑",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   1,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-39-1",
+  "prefId": 39,
+  "name": "初ガツオ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-39-2",
+  "prefId": 39,
+  "name": "戻りガツオ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   9,
+   11
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-39-3",
+  "prefId": 39,
+  "name": "ゆず",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-39-4",
+  "prefId": 39,
+  "name": "土佐文旦",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   2,
+   4
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-40-1",
+  "prefId": 40,
+  "name": "あまおう",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   12,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-41-1",
+  "prefId": 41,
+  "name": "有明海苔",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   11,
+   3
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-42-1",
+  "prefId": 42,
+  "name": "茂木びわ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-43-1",
+  "prefId": 43,
+  "name": "スイカ",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   7
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-43-2",
+  "prefId": 43,
+  "name": "デコポン",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   2,
+   4
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-44-1",
+  "prefId": 44,
+  "name": "かぼす",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   8,
+   10
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-45-1",
+  "prefId": 45,
+  "name": "日向夏",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-45-2",
+  "prefId": 45,
+  "name": "マンゴー",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-46-1",
+  "prefId": 46,
+  "name": "知覧茶の新茶",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   4,
+   5
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-46-2",
+  "prefId": 46,
+  "name": "さつまいも",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   10,
+   12
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-46-3",
+  "prefId": 46,
+  "name": "桜島大根",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   12,
+   2
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-47-1",
+  "prefId": 47,
+  "name": "もずく",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   3,
+   6
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-47-2",
+  "prefId": 47,
+  "name": "ゴーヤー",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   5,
+   9
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ },
+ {
+  "id": "sp-47-3",
+  "prefId": 47,
+  "name": "マンゴー",
+  "kind": "food",
+  "gi": null,
+  "season": [
+   6,
+   8
+  ],
+  "source": {
+   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
+   "url": "",
+   "asOf": "2026-12-06"
+  },
+  "status": "draft"
+ }
+]

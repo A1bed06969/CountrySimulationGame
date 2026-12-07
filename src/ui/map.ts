@@ -7,6 +7,7 @@ import { sceneHTML } from '../ui/scene';
 import { fmt, save } from '../ui/core';
 import { prefTopics, monthFests } from '../game/topics';
 import { TAGN, RURAL, ECOS } from '../data/traits';
+import { cultureHTML } from './culture';
 
 export function prefMix(p){const o=p.aged/100,y=Math.max(.14,Math.min(.27,.20+(.287-o)*.5));return {old:o,young:y,work:1-o-y};}
 export function prefSats(){
@@ -61,9 +62,10 @@ export function prefPanel(sats){
   return `<div class="pfpanel"><h4>${p.n}</h4><p class="sub">${REGION[p.r]}地方 ・ ${TAGN[p.tag]}</p>
     <p><span class="sat tabular">${v}</span> <span class="sub">満足度(全国の平均は${Math.round(approval())}%)</span></p>
     <div class="topics"><h5>${S.month}月のトピック</h5>${prefTopics(p,S.month).map(x=>`<div class="tp"><span class="tk">${x.k}</span><span>${x.t}</span></div>`).join('')}</div>
+    ${cultureHTML(p.id)}
     <dl><dt>人口</dt><dd class="tabular">${fmt(p.pop/1e4,0)}万人</dd><dt>高齢化率</dt><dd class="tabular">${p.aged}%</dd><dt>財政力指数</dt><dd class="tabular">${p.fis.toFixed(2)}</dd><dt>主な産業</dt><dd>${p.ind}</dd></dl>
     <ul>${why.map(w=>`<li>${w}</li>`).join('')}</ul>
-    <p class="note" style="margin-top:8px">行事の時期と旬は例年の目安で、年によって変わります。出典の確認はこれからです。人口・高齢化率は2020年国勢調査、財政力指数は2019年度の値です。満足度は、各県の年齢構成と産業の特徴から計算した目安で、県ごとの違いを見やすくしてあります。</p></div>`;
+    <p class="note" style="margin-top:8px">人口・高齢化率は2020年国勢調査、財政力指数は2019年度の値です。満足度は、各県の年齢構成と産業の特徴から計算した目安で、県ごとの違いを見やすくしてあります。</p></div>`;
 }
 export function mapCardHTML(m){
   if(typeof MAP==="undefined")return `<p class="sub">地図データを読み込めませんでした。</p>`;

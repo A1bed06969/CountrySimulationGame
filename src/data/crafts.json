@@ -1,0 +1,3430 @@
+[
+ {
+  "id": "craft-001",
+  "prefId": 1,
+  "alsoPrefIds": [],
+  "name": "二風谷イタ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-002",
+  "prefId": 1,
+  "alsoPrefIds": [],
+  "name": "二風谷アットゥシ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-003",
+  "prefId": 2,
+  "alsoPrefIds": [],
+  "name": "津軽塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-004",
+  "prefId": 3,
+  "alsoPrefIds": [],
+  "name": "南部鉄器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-005",
+  "prefId": 3,
+  "alsoPrefIds": [],
+  "name": "岩谷堂箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-006",
+  "prefId": 3,
+  "alsoPrefIds": [],
+  "name": "秀衡塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-007",
+  "prefId": 3,
+  "alsoPrefIds": [],
+  "name": "浄法寺塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-008",
+  "prefId": 4,
+  "alsoPrefIds": [],
+  "name": "宮城伝統こけし",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-009",
+  "prefId": 4,
+  "alsoPrefIds": [],
+  "name": "雄勝硯",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-010",
+  "prefId": 4,
+  "alsoPrefIds": [],
+  "name": "鳴子漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-011",
+  "prefId": 4,
+  "alsoPrefIds": [],
+  "name": "仙台箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-012",
+  "prefId": 5,
+  "alsoPrefIds": [],
+  "name": "樺細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-013",
+  "prefId": 5,
+  "alsoPrefIds": [],
+  "name": "川連漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-014",
+  "prefId": 5,
+  "alsoPrefIds": [],
+  "name": "大館曲げわっぱ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-015",
+  "prefId": 5,
+  "alsoPrefIds": [],
+  "name": "秋田杉桶樽",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-016",
+  "prefId": 6,
+  "alsoPrefIds": [],
+  "name": "山形鋳物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-017",
+  "prefId": 6,
+  "alsoPrefIds": [],
+  "name": "置賜紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-018",
+  "prefId": 6,
+  "alsoPrefIds": [],
+  "name": "山形仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-019",
+  "prefId": 6,
+  "alsoPrefIds": [],
+  "name": "天童将棋駒",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-020",
+  "prefId": 6,
+  "alsoPrefIds": [
+   15
+  ],
+  "name": "羽越しな布",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-021",
+  "prefId": 7,
+  "alsoPrefIds": [],
+  "name": "会津塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-022",
+  "prefId": 7,
+  "alsoPrefIds": [],
+  "name": "大堀相馬焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-023",
+  "prefId": 7,
+  "alsoPrefIds": [],
+  "name": "会津本郷焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-024",
+  "prefId": 7,
+  "alsoPrefIds": [],
+  "name": "奥会津編み組細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-025",
+  "prefId": 7,
+  "alsoPrefIds": [],
+  "name": "奥会津昭和からむし織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-026",
+  "prefId": 8,
+  "alsoPrefIds": [
+   9
+  ],
+  "name": "結城紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-027",
+  "prefId": 8,
+  "alsoPrefIds": [],
+  "name": "笠間焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-028",
+  "prefId": 8,
+  "alsoPrefIds": [],
+  "name": "真壁石燈籠",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-029",
+  "prefId": 9,
+  "alsoPrefIds": [],
+  "name": "益子焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-030",
+  "prefId": 10,
+  "alsoPrefIds": [],
+  "name": "伊勢崎絣",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-031",
+  "prefId": 10,
+  "alsoPrefIds": [],
+  "name": "桐生織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-032",
+  "prefId": 11,
+  "alsoPrefIds": [
+   13
+  ],
+  "name": "江戸木目込人形",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-033",
+  "prefId": 11,
+  "alsoPrefIds": [],
+  "name": "春日部桐箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-034",
+  "prefId": 11,
+  "alsoPrefIds": [],
+  "name": "岩槻人形",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-035",
+  "prefId": 11,
+  "alsoPrefIds": [],
+  "name": "秩父銘仙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-036",
+  "prefId": 11,
+  "alsoPrefIds": [],
+  "name": "行田足袋",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-037",
+  "prefId": 12,
+  "alsoPrefIds": [],
+  "name": "房州うちわ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-038",
+  "prefId": 12,
+  "alsoPrefIds": [],
+  "name": "千葉工匠具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-039",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "村山大島紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-040",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京染小紋",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-041",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "本場黄八丈",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-042",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京銀器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-043",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京手描友禅",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-044",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "多摩織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-045",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸和竿",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-046",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸指物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-047",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸からかみ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-048",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸切子",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-049",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸節句人形",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-050",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸木版画",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-051",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸硝子",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-052",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸べっ甲",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-053",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京アンチモニー工芸品",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-054",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京無地染",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-055",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸押絵",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-056",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京三味線",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-057",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京琴",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-058",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "江戸表具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-059",
+  "prefId": 14,
+  "alsoPrefIds": [],
+  "name": "鎌倉彫",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-060",
+  "prefId": 14,
+  "alsoPrefIds": [],
+  "name": "箱根寄木細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-061",
+  "prefId": 14,
+  "alsoPrefIds": [],
+  "name": "小田原漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-062",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "塩沢紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-063",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "小千谷縮",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-064",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "小千谷紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-065",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "村上木彫堆朱",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-066",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "本塩沢",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-067",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "加茂桐箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-068",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "新潟・白根仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-069",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "長岡仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-070",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "三条仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-071",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "燕鎚起銅器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-072",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "十日町絣",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-073",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "十日町明石ちぢみ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-074",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "越後与板打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-075",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "新潟漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-076",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "越後三条打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-077",
+  "prefId": 16,
+  "alsoPrefIds": [],
+  "name": "高岡銅器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-078",
+  "prefId": 16,
+  "alsoPrefIds": [],
+  "name": "井波彫刻",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-079",
+  "prefId": 16,
+  "alsoPrefIds": [],
+  "name": "高岡漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-080",
+  "prefId": 16,
+  "alsoPrefIds": [],
+  "name": "越中和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-081",
+  "prefId": 16,
+  "alsoPrefIds": [],
+  "name": "庄川挽物木地",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-082",
+  "prefId": 16,
+  "alsoPrefIds": [],
+  "name": "越中福岡の菅笠",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-083",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "加賀友禅",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-084",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "九谷焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-085",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "輪島塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-086",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "山中漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-087",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "金沢仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-088",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "七尾仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-089",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "金沢漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-090",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "牛首紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-091",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "加賀繍",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-092",
+  "prefId": 17,
+  "alsoPrefIds": [],
+  "name": "金沢箔",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-093",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "越前漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-094",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "越前和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-095",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "若狭めのう細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-096",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "若狭塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-097",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "越前打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-098",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "越前焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-099",
+  "prefId": 18,
+  "alsoPrefIds": [],
+  "name": "越前箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-100",
+  "prefId": 19,
+  "alsoPrefIds": [],
+  "name": "甲州水晶貴石細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-101",
+  "prefId": 19,
+  "alsoPrefIds": [],
+  "name": "甲州印伝",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-102",
+  "prefId": 19,
+  "alsoPrefIds": [],
+  "name": "甲州手彫印章",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-103",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "信州紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-104",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "木曽漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-105",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "飯山仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-106",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "松本家具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-107",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "内山紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-108",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "南木曽ろくろ細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-109",
+  "prefId": 20,
+  "alsoPrefIds": [],
+  "name": "信州打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-110",
+  "prefId": 21,
+  "alsoPrefIds": [],
+  "name": "飛騨春慶",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-111",
+  "prefId": 21,
+  "alsoPrefIds": [],
+  "name": "一位一刀彫",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-112",
+  "prefId": 21,
+  "alsoPrefIds": [],
+  "name": "美濃焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-113",
+  "prefId": 21,
+  "alsoPrefIds": [],
+  "name": "美濃和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-114",
+  "prefId": 21,
+  "alsoPrefIds": [],
+  "name": "岐阜提灯",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-115",
+  "prefId": 21,
+  "alsoPrefIds": [],
+  "name": "岐阜和傘",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-116",
+  "prefId": 22,
+  "alsoPrefIds": [],
+  "name": "駿河竹千筋細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-117",
+  "prefId": 22,
+  "alsoPrefIds": [],
+  "name": "駿河雛具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-118",
+  "prefId": 22,
+  "alsoPrefIds": [],
+  "name": "駿河雛人形",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-119",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "有松・鳴海絞",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-120",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "常滑焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-121",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "名古屋仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-122",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "三河仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-123",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "尾張仏具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-124",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "豊橋筆",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-125",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "赤津焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-126",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "岡崎石工品",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-127",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "名古屋桐箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-128",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "名古屋友禅",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-129",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "名古屋黒紋付染",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-130",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "尾張七宝",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-131",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "瀬戸染付焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-132",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "三州鬼瓦工芸品",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-133",
+  "prefId": 23,
+  "alsoPrefIds": [],
+  "name": "名古屋節句飾",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-134",
+  "prefId": 24,
+  "alsoPrefIds": [],
+  "name": "伊賀くみひも",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-135",
+  "prefId": 24,
+  "alsoPrefIds": [],
+  "name": "四日市萬古焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-136",
+  "prefId": 24,
+  "alsoPrefIds": [],
+  "name": "鈴鹿墨",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-137",
+  "prefId": 24,
+  "alsoPrefIds": [],
+  "name": "伊賀焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-138",
+  "prefId": 24,
+  "alsoPrefIds": [],
+  "name": "伊勢形紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-139",
+  "prefId": 25,
+  "alsoPrefIds": [],
+  "name": "彦根仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-140",
+  "prefId": 25,
+  "alsoPrefIds": [],
+  "name": "信楽焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-141",
+  "prefId": 25,
+  "alsoPrefIds": [],
+  "name": "近江上布",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-142",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "西陣織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-143",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京鹿の子絞",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-144",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-145",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京仏具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-146",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-147",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京友禅",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-148",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京小紋",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-149",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京指物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-150",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京繍",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-151",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京くみひも",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-152",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京焼・清水焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-153",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京扇子",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-154",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京うちわ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-155",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京黒紋付染",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-156",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京石工芸品",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-157",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京人形",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-158",
+  "prefId": 26,
+  "alsoPrefIds": [],
+  "name": "京表具",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-159",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "大阪欄間",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-160",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "大阪唐木指物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-161",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "堺打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-162",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "大阪仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-163",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "大阪浪華錫器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-164",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "大阪泉州桐箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-165",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "大阪金剛簾",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-166",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "浪華本染め",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-167",
+  "prefId": 28,
+  "alsoPrefIds": [],
+  "name": "播州そろばん",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-168",
+  "prefId": 28,
+  "alsoPrefIds": [],
+  "name": "丹波立杭焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-169",
+  "prefId": 28,
+  "alsoPrefIds": [],
+  "name": "出石焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-170",
+  "prefId": 28,
+  "alsoPrefIds": [],
+  "name": "播州毛鉤",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-171",
+  "prefId": 28,
+  "alsoPrefIds": [],
+  "name": "豊岡杞柳細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-172",
+  "prefId": 28,
+  "alsoPrefIds": [],
+  "name": "播州三木打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-173",
+  "prefId": 29,
+  "alsoPrefIds": [],
+  "name": "高山茶筌",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-174",
+  "prefId": 29,
+  "alsoPrefIds": [],
+  "name": "奈良筆",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-175",
+  "prefId": 29,
+  "alsoPrefIds": [],
+  "name": "奈良墨",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-176",
+  "prefId": 30,
+  "alsoPrefIds": [],
+  "name": "紀州漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-177",
+  "prefId": 30,
+  "alsoPrefIds": [],
+  "name": "紀州箪笥",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-178",
+  "prefId": 30,
+  "alsoPrefIds": [],
+  "name": "紀州へら竿",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-179",
+  "prefId": 31,
+  "alsoPrefIds": [],
+  "name": "因州和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-180",
+  "prefId": 31,
+  "alsoPrefIds": [],
+  "name": "弓浜絣",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-181",
+  "prefId": 31,
+  "alsoPrefIds": [
+   32
+  ],
+  "name": "出雲石燈ろう",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-182",
+  "prefId": 32,
+  "alsoPrefIds": [],
+  "name": "雲州そろばん",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-183",
+  "prefId": 32,
+  "alsoPrefIds": [],
+  "name": "石州和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-184",
+  "prefId": 32,
+  "alsoPrefIds": [],
+  "name": "石見焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-185",
+  "prefId": 33,
+  "alsoPrefIds": [],
+  "name": "勝山竹細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-186",
+  "prefId": 33,
+  "alsoPrefIds": [],
+  "name": "備前焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-187",
+  "prefId": 34,
+  "alsoPrefIds": [],
+  "name": "熊野筆",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-188",
+  "prefId": 34,
+  "alsoPrefIds": [],
+  "name": "広島仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-189",
+  "prefId": 34,
+  "alsoPrefIds": [],
+  "name": "宮島細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-190",
+  "prefId": 34,
+  "alsoPrefIds": [],
+  "name": "福山琴",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-191",
+  "prefId": 34,
+  "alsoPrefIds": [],
+  "name": "川尻筆",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-192",
+  "prefId": 35,
+  "alsoPrefIds": [],
+  "name": "赤間硯",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-193",
+  "prefId": 35,
+  "alsoPrefIds": [],
+  "name": "大内塗",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-194",
+  "prefId": 35,
+  "alsoPrefIds": [],
+  "name": "萩焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-195",
+  "prefId": 36,
+  "alsoPrefIds": [],
+  "name": "阿波和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-196",
+  "prefId": 36,
+  "alsoPrefIds": [],
+  "name": "阿波正藍しじら織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-197",
+  "prefId": 36,
+  "alsoPrefIds": [],
+  "name": "大谷焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-198",
+  "prefId": 37,
+  "alsoPrefIds": [],
+  "name": "香川漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-199",
+  "prefId": 37,
+  "alsoPrefIds": [],
+  "name": "丸亀うちわ",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-200",
+  "prefId": 38,
+  "alsoPrefIds": [],
+  "name": "砥部焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-201",
+  "prefId": 38,
+  "alsoPrefIds": [],
+  "name": "大洲和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-202",
+  "prefId": 39,
+  "alsoPrefIds": [],
+  "name": "土佐和紙",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-203",
+  "prefId": 39,
+  "alsoPrefIds": [],
+  "name": "土佐打刃物",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-204",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "小石原焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-205",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "博多人形",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-206",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "博多織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-207",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "久留米絣",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-208",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "八女福島仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-209",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "上野焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-210",
+  "prefId": 40,
+  "alsoPrefIds": [],
+  "name": "八女提灯",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-211",
+  "prefId": 41,
+  "alsoPrefIds": [],
+  "name": "伊万里・有田焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-212",
+  "prefId": 41,
+  "alsoPrefIds": [],
+  "name": "唐津焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-213",
+  "prefId": 42,
+  "alsoPrefIds": [],
+  "name": "三川内焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-214",
+  "prefId": 42,
+  "alsoPrefIds": [],
+  "name": "波佐見焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-215",
+  "prefId": 42,
+  "alsoPrefIds": [],
+  "name": "長崎べっ甲",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-216",
+  "prefId": 43,
+  "alsoPrefIds": [],
+  "name": "小代焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-217",
+  "prefId": 43,
+  "alsoPrefIds": [],
+  "name": "天草陶磁器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-218",
+  "prefId": 43,
+  "alsoPrefIds": [],
+  "name": "肥後象がん",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-219",
+  "prefId": 43,
+  "alsoPrefIds": [],
+  "name": "山鹿灯籠",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-220",
+  "prefId": 44,
+  "alsoPrefIds": [],
+  "name": "別府竹細工",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-221",
+  "prefId": 45,
+  "alsoPrefIds": [
+   46
+  ],
+  "name": "本場大島紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-222",
+  "prefId": 45,
+  "alsoPrefIds": [],
+  "name": "都城大弓",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-223",
+  "prefId": 46,
+  "alsoPrefIds": [],
+  "name": "川辺仏壇",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-224",
+  "prefId": 46,
+  "alsoPrefIds": [],
+  "name": "薩摩焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-225",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "久米島紬",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-226",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "宮古上布",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-227",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "読谷山花織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-228",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "読谷山ミンサー",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-229",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "壺屋焼",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-230",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "琉球絣",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-231",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "首里織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-232",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "琉球びんがた",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-233",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "琉球漆器",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-234",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "与那国織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-235",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "喜如嘉の芭蕉布",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-236",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "八重山ミンサー",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-237",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "八重山上布",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-238",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "知花花織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-239",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "南風原花織",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-240",
+  "prefId": 47,
+  "alsoPrefIds": [],
+  "name": "三線",
+  "designated": "national",
+  "designatedOn": null,
+  "source": {
+   "title": "経済産業省 伝統的工芸品の指定一覧(令和4年11月16日現在)および以降の指定の報道発表",
+   "url": "https://www.kanto.meti.go.jp/press/data/20221116densan_sankou.pdf",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-241",
+  "prefId": 13,
+  "alsoPrefIds": [],
+  "name": "東京本染注染",
+  "designated": "national",
+  "designatedOn": "2023-10-26",
+  "source": {
+   "title": "経済産業省 報道発表(2023-10-26 指定)",
+   "url": "https://www.meti.go.jp/press/2023/10/20231026001/20231026001.html",
+   "asOf": "2023-10-26"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-242",
+  "prefId": 15,
+  "alsoPrefIds": [],
+  "name": "佐渡無名異焼",
+  "designated": "national",
+  "designatedOn": "2024-10-17",
+  "source": {
+   "title": "経済産業省 報道発表(2024-10-17 指定)",
+   "url": "https://www.meti.go.jp/press/2024/10/20241017001/20241017001.html",
+   "asOf": "2024-10-17"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-243",
+  "prefId": 27,
+  "alsoPrefIds": [],
+  "name": "いずみガラス",
+  "designated": "national",
+  "designatedOn": "2024-10-17",
+  "source": {
+   "title": "経済産業省 報道発表(2024-10-17 指定)",
+   "url": "https://www.meti.go.jp/press/2024/10/20241017001/20241017001.html",
+   "asOf": "2024-10-17"
+  },
+  "status": "verified"
+ },
+ {
+  "id": "craft-244",
+  "prefId": 13,
+  "alsoPrefIds": [
+   14
+  ],
+  "name": "東京手彫り印章",
+  "designated": "national",
+  "designatedOn": "2025-10-27",
+  "source": {
+   "title": "経済産業省 報道発表(2025-10-27 指定)",
+   "url": "https://www.meti.go.jp/press/2025/10/20251027001/20251027001.html",
+   "asOf": "2025-10-27"
+  },
+  "status": "verified"
+ }
+]
