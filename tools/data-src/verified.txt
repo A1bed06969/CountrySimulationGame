@@ -249,3 +249,45 @@ spec|32|宍道湖のしじみ|1-2|島根県 東部農林水産振興センター
 # --- 33 岡山 ---
 spec|33|白桃|7-8|岡山県広報紙「晴れの国おかやま」2025年6月号(清水白桃 7月中旬から8月中旬、おかやま夢白桃 7月下旬から8月下旬);https://www.pref.okayama.jp/page/977659.html;2025-06
 spec|33|マスカット|5-10|岡山県広報紙「晴れの国おかやま」2025年6月号(マスカット・オブ・アレキサンドリア 5月中旬から10月下旬);https://www.pref.okayama.jp/page/977659.html;2025-06
+# --- 34 広島 ---
+spec|34|牡蠣|10-5|広島県「令和7年度広島かき生産出荷指針」(計画期間 10月〜翌年5月。むき身の出荷開始は10月);https://www.pref.hiroshima.lg.jp/uploaded/attachment/638685.pdf;2025-09-25
+spec|34|瀬戸田のレモン|10-5|広島県「日本一のレモン県!尾道市瀬戸田」(露地栽培レモンは10月から翌年5月ごろに収穫);https://www.pref.hiroshima.lg.jp/lab/topics/20230630/01/;2023-06-30
+# --- 35 山口 ---
+spec|35|ふぐ|9-3|農林水産省「うちの郷土料理」ふく刺し(天然のとらふぐは9〜3月と漁期が限定され、冬の味覚);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_16_yamaguchi.html;2026-12-07
+spec|35|萩のウニ|4-8|農林水産省「うちの郷土料理」うに飯(萩沿岸で特に春先から夏にかけて漁獲されるのはアカウニ);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_24_yamaguchi.html;2026-12-07
+# --- 36 徳島 ---
+spec|36|鳴門わかめ|1-4|徳島県「鳴門わかめ虎の巻」(収穫期 1月下旬〜4月下旬、最盛期は2〜3月);https://www.pref.tokushima.lg.jp/file/attachment/78826.pdf;2026-12-07
+spec|36|すだち|8-9|徳島県 徳島農業支援センター「主な農産物と産地」(すだち 露地物 8月上旬〜9月);https://www.pref.tokushima.lg.jp/shien/tokushima/5001667/;2026-12-07
+spec|36|鳴門金時|8-10|中国四国農政局「吉野川 特産物」(鳴門金時の収穫は7月中旬から、8月から10月にかけて最盛期);https://www.maff.go.jp/chushi/kj/yoshino/1/3.html;2026-12-07
+# --- 37 香川 ---
+spec|37|オリーブ|10-11|香川県「オリーブの栽培条件と管理」(新漬用果実はミッション種で10月上旬〜11月中旬が収穫期);https://www.pref.kagawa.lg.jp/noshishozu/noshi_olive/saibai.html;2026-12-07
+# --- 38 愛媛 ---
+spec|38|みかん|10-12|愛媛県 学習資料「愛媛のみかん」(愛媛みかんは10月から12月にかけてたくさん出回る);https://www.pref.ehime.jp/uploaded/attachment/74163.pdf;2026-12-07
+spec|38|伊予柑|1-3|愛媛県「かんきつ類情報シート 伊予柑」(出荷時期 1月上旬から3月下旬まで);https://www.pref.ehime.jp/uploaded/attachment/74343.pdf;2026-12-07
+# --- 39 高知 ---
+spec|39|初ガツオ|3-5|高知県「高知家の◯◯」カツオの旬(高知では3〜5月にかけて初鰹が出回る);https://www.kochike.pref.kochi.lg.jp/column/106537/;2021
+spec|39|戻りガツオ|9-11|高知県「高知家の◯◯」カツオの旬(二度目の旬を迎える9〜11月のカツオを戻り鰹と呼ぶ);https://www.kochike.pref.kochi.lg.jp/column/106537/;2021
+spec|39|ゆず|11-3|中国四国農政局「高知県の地産地消取組」(ゆずの出荷時期は11月〜3月);https://www.maff.go.jp/chushi/nousei/kochi/pdf/130318_39_toukeipunf.pdf;2013-03
+spec|39|土佐文旦|1-4|高知県 資料「2月13日は土佐文旦の日」(旬 1月〜4月 露地栽培。2月から旬を迎え出荷量が増える);https://www.pref.kochi.lg.jp/doc/2016020900068/file_contents/file_2016292111048_1.pdf;2016-02
+# --- 40 福岡 ---
+spec|40|あまおう|11-5|福岡県 野菜の作型(あまおう 収穫期 11月上旬〜5月中旬);https://www.pref.fukuoka.lg.jp/uploaded/life/761562_62425737_misc.pdf;2026-12-07
+# --- 42 長崎 ---
+spec|42|茂木びわ|5-6|長崎県「ながおし」びわ(3月ごろからハウス、5月ごろからは露地栽培のびわが収穫の最盛期);https://nagaoshi.pref.nagasaki.jp/uma/biwa/;2026
+# --- 43 熊本 ---
+spec|43|スイカ|3-6|熊本県地産・地消サイト「すいか」(出荷時期は3月上旬〜6月下旬、ピークは5月頃);http://cyber.pref.kumamoto.jp/Chisan/imgkiji/pub/detail.aspx?c_id=10&id=463&pg=6;2026-12-07
+spec|43|デコポン|2-5|熊本県地産・地消サイト「出荷・旬の情報 不知火(デコポン)」(露地物は2月中旬〜5月中旬);http://cyber.pref.kumamoto.jp/Chisan/kyusyoku/intro/pub/detail.aspx?c_id=78&redi=OFF&id=1670&pg=1&mst=231;2019
+# --- 44 大分 ---
+spec|44|かぼす|8-10|大分県「edit.oita かぼすとすだちの違い」(かぼすの旬は青い果実が出回る8〜10月);https://edit.pref.oita.jp/news-columns/1421/;2026
+# --- 41 佐賀 ---
+spec|41|有明海苔|11-3|農林水産省 aff 2021年4月号「佐賀海苔」(ノリの収穫は11月からはじまり3月頃まで);https://www.maff.go.jp/j/pr/aff/2104/producer02.html;2021-04
+# --- 45 宮崎 ---
+spec|45|日向夏|3-5|宮崎県グラフ誌「Jaja」(日向夏 出荷時期 3〜5月);https://www.pref.miyazaki.lg.jp/contents/org/shoko/appeal/jaja/25_19.html;2026-12-07
+spec|45|マンゴー|4-7|宮崎県グラフ誌「Jaja」(完熟マンゴー 太陽のタマゴ 出荷時期 4〜7月);https://www.pref.miyazaki.lg.jp/contents/org/shoko/appeal/jaja/25_19.html;2026-12-07
+# --- 46 鹿児島 ---
+spec|46|知覧茶の新茶|4-5|鹿児島県「南薩地域の季節を味わう観光情報(食べ物編)」(茶(新茶) 4月下旬〜5月上旬、主な場所は知覧・頴娃);https://www.pref.kagoshima.jp/al01/chiiki/nansatsu/chiiki/kisetsu-tabemono.html;2026-12-07
+spec|46|さつまいも|9-11|鹿児島県「南薩地域の季節を味わう観光情報(食べ物編)」(さつまいも 9月中旬〜11月);https://www.pref.kagoshima.jp/al01/chiiki/nansatsu/chiiki/kisetsu-tabemono.html;2026-12-07
+spec|46|桜島大根|1-2|鹿児島県「鹿児島のシンボル桜島の旬」(桜島大根は1月中旬頃から収穫の最盛期);http://www.pref.kagoshima.jp/ak01/shunsakurajima.html;2026-12-07
+# --- 47 沖縄 ---
+spec|47|もずく|3-5|沖縄県水産海洋技術センター ニュース(もずくの収穫時期は4月頃。網の沖だしは11月頃);https://www.pref.okinawa.jp/fish/kenkyu/kankobutu/suikennews-data/osnews8.pdf;2026-12-07
+spec|47|ゴーヤー|12-5|農林水産省 都道府県の概要 沖縄県(にがうり(ゴーヤー)は冬春期に全国に供給する主力野菜);https://www.maff.go.jp/j/kanbo/tiho/attach/pdf/todouhuken_gaiyou-42.pdf;2026-12-07
+spec|47|マンゴー|7-7|沖縄県 統計トピックス No.489(マンゴーの出荷最盛期である7月の15日を「マンゴーの日」と定めている);https://www.pref.okinawa.jp/toukeika/so/topics/topics489.pdf;2019-07

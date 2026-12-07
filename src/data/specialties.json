@@ -3717,14 +3717,15 @@
   "gi": null,
   "season": [
    10,
-   3
+   5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "広島県「令和7年度広島かき生産出荷指針」(計画期間 10月〜翌年5月。むき身の出荷開始は10月)",
+   "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/638685.pdf",
+   "asOf": "2025-09-25"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-34-2",
@@ -3737,11 +3738,12 @@
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "広島県「日本一のレモン県!尾道市瀬戸田」(露地栽培レモンは10月から翌年5月ごろに収穫)",
+   "url": "https://www.pref.hiroshima.lg.jp/lab/topics/20230630/01/",
+   "asOf": "2023-06-30"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-35-1",
@@ -3750,15 +3752,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   10,
+   9,
    3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」ふく刺し(天然のとらふぐは9〜3月と漁期が限定され、冬の味覚)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_16_yamaguchi.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-35-2",
@@ -3767,15 +3770,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   6,
+   4,
    8
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」うに飯(萩沿岸で特に春先から夏にかけて漁獲されるのはアカウニ)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_24_yamaguchi.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-36-1",
@@ -3784,15 +3788,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   2,
+   1,
    4
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "徳島県「鳴門わかめ虎の巻」(収穫期 1月下旬〜4月下旬、最盛期は2〜3月)",
+   "url": "https://www.pref.tokushima.lg.jp/file/attachment/78826.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-36-2",
@@ -3802,14 +3807,15 @@
   "gi": null,
   "season": [
    8,
-   10
+   9
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "徳島県 徳島農業支援センター「主な農産物と産地」(すだち 露地物 8月上旬〜9月)",
+   "url": "https://www.pref.tokushima.lg.jp/shien/tokushima/5001667/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-36-3",
@@ -3818,15 +3824,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   10,
-   12
+   8,
+   10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "中国四国農政局「吉野川 特産物」(鳴門金時の収穫は7月中旬から、8月から10月にかけて最盛期)",
+   "url": "https://www.maff.go.jp/chushi/kj/yoshino/1/3.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-37-1",
@@ -3839,11 +3846,12 @@
    11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "香川県「オリーブの栽培条件と管理」(新漬用果実はミッション種で10月上旬〜11月中旬が収穫期)",
+   "url": "https://www.pref.kagawa.lg.jp/noshishozu/noshi_olive/saibai.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-38-1",
@@ -3852,15 +3860,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   11,
-   1
+   10,
+   12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "愛媛県 学習資料「愛媛のみかん」(愛媛みかんは10月から12月にかけてたくさん出回る)",
+   "url": "https://www.pref.ehime.jp/uploaded/attachment/74163.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-38-2",
@@ -3873,11 +3882,12 @@
    3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "愛媛県「かんきつ類情報シート 伊予柑」(出荷時期 1月上旬から3月下旬まで)",
+   "url": "https://www.pref.ehime.jp/uploaded/attachment/74343.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-39-1",
@@ -3886,15 +3896,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   4,
-   6
+   3,
+   5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "高知県「高知家の◯◯」カツオの旬(高知では3〜5月にかけて初鰹が出回る)",
+   "url": "https://www.kochike.pref.kochi.lg.jp/column/106537/",
+   "asOf": "2021"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-39-2",
@@ -3907,11 +3918,12 @@
    11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "高知県「高知家の◯◯」カツオの旬(二度目の旬を迎える9〜11月のカツオを戻り鰹と呼ぶ)",
+   "url": "https://www.kochike.pref.kochi.lg.jp/column/106537/",
+   "asOf": "2021"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-39-3",
@@ -3921,14 +3933,15 @@
   "gi": null,
   "season": [
    11,
-   12
+   3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "中国四国農政局「高知県の地産地消取組」(ゆずの出荷時期は11月〜3月)",
+   "url": "https://www.maff.go.jp/chushi/nousei/kochi/pdf/130318_39_toukeipunf.pdf",
+   "asOf": "2013-03"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-39-4",
@@ -3937,15 +3950,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   2,
+   1,
    4
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "高知県 資料「2月13日は土佐文旦の日」(旬 1月〜4月 露地栽培。2月から旬を迎え出荷量が増える)",
+   "url": "https://www.pref.kochi.lg.jp/doc/2016020900068/file_contents/file_2016292111048_1.pdf",
+   "asOf": "2016-02"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-40-1",
@@ -3954,15 +3968,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   12,
+   11,
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福岡県 野菜の作型(あまおう 収穫期 11月上旬〜5月中旬)",
+   "url": "https://www.pref.fukuoka.lg.jp/uploaded/life/761562_62425737_misc.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-41-1",
@@ -3975,11 +3990,12 @@
    3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省 aff 2021年4月号「佐賀海苔」(ノリの収穫は11月からはじまり3月頃まで)",
+   "url": "https://www.maff.go.jp/j/pr/aff/2104/producer02.html",
+   "asOf": "2021-04"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-42-1",
@@ -3992,11 +4008,12 @@
    6
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "長崎県「ながおし」びわ(3月ごろからハウス、5月ごろからは露地栽培のびわが収穫の最盛期)",
+   "url": "https://nagaoshi.pref.nagasaki.jp/uma/biwa/",
+   "asOf": "2026"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-43-1",
@@ -4006,14 +4023,15 @@
   "gi": null,
   "season": [
    3,
-   7
+   6
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "熊本県地産・地消サイト「すいか」(出荷時期は3月上旬〜6月下旬、ピークは5月頃)",
+   "url": "http://cyber.pref.kumamoto.jp/Chisan/imgkiji/pub/detail.aspx?c_id=10&id=463&pg=6",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-43-2",
@@ -4023,14 +4041,15 @@
   "gi": null,
   "season": [
    2,
-   4
+   5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "熊本県地産・地消サイト「出荷・旬の情報 不知火(デコポン)」(露地物は2月中旬〜5月中旬)",
+   "url": "http://cyber.pref.kumamoto.jp/Chisan/kyusyoku/intro/pub/detail.aspx?c_id=78&redi=OFF&id=1670&pg=1&mst=231",
+   "asOf": "2019"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-44-1",
@@ -4043,11 +4062,12 @@
    10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "大分県「edit.oita かぼすとすだちの違い」(かぼすの旬は青い果実が出回る8〜10月)",
+   "url": "https://edit.pref.oita.jp/news-columns/1421/",
+   "asOf": "2026"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-45-1",
@@ -4060,11 +4080,12 @@
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "宮崎県グラフ誌「Jaja」(日向夏 出荷時期 3〜5月)",
+   "url": "https://www.pref.miyazaki.lg.jp/contents/org/shoko/appeal/jaja/25_19.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-45-2",
@@ -4074,14 +4095,15 @@
   "gi": null,
   "season": [
    4,
-   8
+   7
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "宮崎県グラフ誌「Jaja」(完熟マンゴー 太陽のタマゴ 出荷時期 4〜7月)",
+   "url": "https://www.pref.miyazaki.lg.jp/contents/org/shoko/appeal/jaja/25_19.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-46-1",
@@ -4094,11 +4116,12 @@
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "鹿児島県「南薩地域の季節を味わう観光情報(食べ物編)」(茶(新茶) 4月下旬〜5月上旬、主な場所は知覧・頴娃)",
+   "url": "https://www.pref.kagoshima.jp/al01/chiiki/nansatsu/chiiki/kisetsu-tabemono.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-46-2",
@@ -4107,15 +4130,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   10,
-   12
+   9,
+   11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "鹿児島県「南薩地域の季節を味わう観光情報(食べ物編)」(さつまいも 9月中旬〜11月)",
+   "url": "https://www.pref.kagoshima.jp/al01/chiiki/nansatsu/chiiki/kisetsu-tabemono.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-46-3",
@@ -4124,15 +4148,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   12,
+   1,
    2
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "鹿児島県「鹿児島のシンボル桜島の旬」(桜島大根は1月中旬頃から収穫の最盛期)",
+   "url": "http://www.pref.kagoshima.jp/ak01/shunsakurajima.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-47-1",
@@ -4142,14 +4167,15 @@
   "gi": null,
   "season": [
    3,
-   6
+   5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "沖縄県水産海洋技術センター ニュース(もずくの収穫時期は4月頃。網の沖だしは11月頃)",
+   "url": "https://www.pref.okinawa.jp/fish/kenkyu/kankobutu/suikennews-data/osnews8.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-47-2",
@@ -4158,15 +4184,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   5,
-   9
+   12,
+   5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省 都道府県の概要 沖縄県(にがうり(ゴーヤー)は冬春期に全国に供給する主力野菜)",
+   "url": "https://www.maff.go.jp/j/kanbo/tiho/attach/pdf/todouhuken_gaiyou-42.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-47-3",
@@ -4175,14 +4202,15 @@
   "kind": "food",
   "gi": null,
   "season": [
-   6,
-   8
+   7,
+   7
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "沖縄県 統計トピックス No.489(マンゴーの出荷最盛期である7月の15日を「マンゴーの日」と定めている)",
+   "url": "https://www.pref.okinawa.jp/toukeika/so/topics/topics489.pdf",
+   "asOf": "2019-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  }
 ]
