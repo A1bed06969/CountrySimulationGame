@@ -47,7 +47,7 @@ export function prefIndustryHTML(prefId: number): string {
   const [a, b, c] = pi.shares;
   return `<details class="cult"><summary>産業の構成<span class="cnt">${a}:${b}:${c}</span></summary>
     <div class="share3" role="img" aria-label="第1次${a}%、第2次${b}%、第3次${c}%"><span class="s1" style="width:${a}%"></span><span class="s2" style="width:${b}%"></span><span class="s3" style="width:${c}%"></span></div>
-    <p class="sub">第1次 ${a}% ・ 第2次 ${b}% ・ 第3次 ${c}%(働く人の割合)。主な産業: ${esc(pi.main)}${pi.status === 'draft' ? '<span class="draft">確認中</span>' : ''}</p>
+    <p class="sub">第1次 ${a}% ・ 第2次 ${b}% ・ 第3次 ${c}%(働く人の割合。2020年の国勢調査)。主な産業: ${esc(pi.main)}${pi.status === 'draft' ? '<span class="draft">確認中</span>' : ''}</p>
     ${pi.status === 'draft' ? '<p class="sub">いまの割合は県のタイプから出した目安です。国勢調査の数字に置き換える予定です。</p>' : ''}</details>`;
 }
 

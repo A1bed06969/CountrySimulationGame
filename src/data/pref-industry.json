@@ -3,752 +3,799 @@
   "id": "pi-01",
   "prefId": 1,
   "shares": [
-   10,
-   24,
-   66
+   6.3,
+   16.9,
+   76.8
   ],
   "main": "農業・水産・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-02",
   "prefId": 2,
   "shares": [
-   10,
-   24,
-   66
+   11.3,
+   20.0,
+   68.7
   ],
   "main": "りんごなどの農業・水産",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-03",
   "prefId": 3,
   "shares": [
-   10,
-   24,
-   66
+   9.6,
+   24.9,
+   65.5
   ],
   "main": "農業・水産・自動車部品",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-04",
   "prefId": 4,
   "shares": [
-   5,
-   26,
-   69
+   4.0,
+   22.3,
+   73.7
   ],
   "main": "仙台の都市機能・食品・水産",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-05",
   "prefId": 5,
   "shares": [
-   10,
-   24,
-   66
+   8.6,
+   23.9,
+   67.5
   ],
   "main": "米づくり・林業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-06",
   "prefId": 6,
   "shares": [
-   10,
-   24,
-   66
+   8.7,
+   28.5,
+   62.8
   ],
   "main": "果樹・米・精密機械",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-07",
   "prefId": 7,
   "shares": [
-   3,
-   33,
-   64
+   6.2,
+   29.6,
+   64.2
   ],
   "main": "農業・電機・復興関連",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-08",
   "prefId": 8,
   "shares": [
-   3,
-   33,
-   64
+   5.2,
+   29.0,
+   65.8
   ],
   "main": "製造業・研究学園都市・農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-09",
   "prefId": 9,
   "shares": [
-   3,
-   33,
-   64
+   5.2,
+   31.3,
+   63.5
   ],
   "main": "自動車・機械・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-10",
   "prefId": 10,
   "shares": [
-   3,
-   33,
-   64
+   4.5,
+   31.4,
+   64.1
   ],
   "main": "自動車・機械・農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-11",
   "prefId": 11,
   "shares": [
-   1,
-   18,
-   81
+   1.5,
+   23.0,
+   75.5
   ],
   "main": "首都圏のベッドタウン・製造業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-12",
   "prefId": 12,
   "shares": [
-   1,
-   18,
-   81
+   2.4,
+   19.1,
+   78.5
   ],
   "main": "空港・石油化学・近郊農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-13",
   "prefId": 13,
   "shares": [
-   1,
-   18,
-   81
+   0.4,
+   15.0,
+   84.6
   ],
   "main": "金融・情報・サービス業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-14",
   "prefId": 14,
   "shares": [
-   1,
-   18,
-   81
+   0.8,
+   20.2,
+   79.0
   ],
   "main": "臨海の工業・サービス業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-15",
   "prefId": 15,
   "shares": [
-   10,
-   24,
-   66
+   5.2,
+   28.4,
+   66.4
   ],
   "main": "米づくり・金属加工",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-16",
   "prefId": 16,
   "shares": [
-   3,
-   33,
-   64
+   3.0,
+   33.2,
+   63.8
   ],
   "main": "薬業・アルミ・機械",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-17",
   "prefId": 17,
   "shares": [
-   5,
-   26,
-   69
+   2.6,
+   27.8,
+   69.6
   ],
   "main": "伝統工芸・観光・機械",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-18",
   "prefId": 18,
   "shares": [
-   3,
-   33,
-   64
+   3.2,
+   31.7,
+   65.1
   ],
   "main": "眼鏡・繊維・原子力関連",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-19",
   "prefId": 19,
   "shares": [
-   6,
-   18,
-   76
+   6.7,
+   28.0,
+   65.3
   ],
   "main": "果樹・観光・精密機械",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-20",
   "prefId": 20,
   "shares": [
-   5,
-   26,
-   69
+   8.5,
+   28.7,
+   62.8
   ],
   "main": "精密機械・高原野菜・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-21",
   "prefId": 21,
   "shares": [
-   3,
-   33,
-   64
+   2.8,
+   32.8,
+   64.4
   ],
   "main": "航空機部品・刃物・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-22",
   "prefId": 22,
   "shares": [
-   3,
-   33,
-   64
+   3.5,
+   32.7,
+   63.8
   ],
   "main": "自動車・楽器・茶",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-23",
   "prefId": 23,
   "shares": [
-   3,
-   33,
-   64
+   1.9,
+   32.4,
+   65.7
   ],
   "main": "自動車産業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-24",
   "prefId": 24,
   "shares": [
-   3,
-   33,
-   64
+   3.2,
+   32.0,
+   64.8
   ],
   "main": "自動車・電子部品",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-25",
   "prefId": 25,
   "shares": [
-   3,
-   33,
-   64
+   2.4,
+   33.0,
+   64.6
   ],
   "main": "製造業・電機",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-26",
   "prefId": 26,
   "shares": [
-   6,
-   18,
-   76
+   1.9,
+   22.4,
+   75.7
   ],
   "main": "伝統産業・観光・大学",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-27",
   "prefId": 27,
   "shares": [
-   1,
-   18,
-   81
+   0.5,
+   22.5,
+   77.0
   ],
   "main": "商業・中小製造業・サービス業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-28",
   "prefId": 28,
   "shares": [
-   3,
-   33,
-   64
+   1.8,
+   24.8,
+   73.4
   ],
   "main": "重工業・神戸港",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-29",
   "prefId": 29,
   "shares": [
-   6,
-   18,
-   76
+   2.4,
+   22.1,
+   75.5
   ],
   "main": "観光・ベッドタウン",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-30",
   "prefId": 30,
   "shares": [
-   10,
-   24,
-   66
+   8.1,
+   22.3,
+   69.6
   ],
   "main": "果樹・観光・水産",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-31",
   "prefId": 31,
   "shares": [
-   10,
-   24,
-   66
+   7.8,
+   21.7,
+   70.5
   ],
   "main": "梨・水産・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-32",
   "prefId": 32,
   "shares": [
-   10,
-   24,
-   66
+   6.6,
+   23.5,
+   69.9
   ],
   "main": "米・水産・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-33",
   "prefId": 33,
   "shares": [
-   3,
-   33,
-   64
+   4.2,
+   26.9,
+   68.9
   ],
   "main": "化学・自動車・果樹",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-34",
   "prefId": 34,
   "shares": [
-   3,
-   33,
-   64
+   2.7,
+   26.1,
+   71.2
   ],
   "main": "自動車・造船・鉄鋼",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-35",
   "prefId": 35,
   "shares": [
-   3,
-   33,
-   64
+   4.1,
+   26.4,
+   69.5
   ],
   "main": "化学・鉄鋼",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-36",
   "prefId": 36,
   "shares": [
-   10,
-   24,
-   66
+   7.6,
+   23.5,
+   68.9
   ],
   "main": "医薬・LED・農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-37",
   "prefId": 37,
   "shares": [
-   5,
-   26,
-   69
+   4.8,
+   25.2,
+   70.0
   ],
   "main": "うどん・造船・オリーブ",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-38",
   "prefId": 38,
   "shares": [
-   10,
-   24,
-   66
+   6.7,
+   23.8,
+   69.5
   ],
   "main": "柑橘・造船・紙",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-39",
   "prefId": 39,
   "shares": [
-   10,
-   24,
-   66
+   10.1,
+   16.9,
+   73.0
   ],
   "main": "施設園芸・水産・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-40",
   "prefId": 40,
   "shares": [
-   1,
-   18,
-   81
+   2.4,
+   19.9,
+   77.7
   ],
   "main": "九州の中心・商業・自動車",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-41",
   "prefId": 41,
   "shares": [
-   10,
-   24,
-   66
+   7.5,
+   24.0,
+   68.5
   ],
   "main": "農業・半導体・陶磁器",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-42",
   "prefId": 42,
   "shares": [
-   6,
-   18,
-   76
+   6.7,
+   19.3,
+   74.0
   ],
   "main": "水産・造船・観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-43",
   "prefId": 43,
   "shares": [
-   5,
-   26,
-   69
+   8.6,
+   21.2,
+   70.2
   ],
   "main": "半導体・農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-44",
   "prefId": 44,
   "shares": [
-   6,
-   18,
-   76
+   6.1,
+   23.2,
+   70.7
   ],
   "main": "鉄鋼・温泉観光",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-45",
   "prefId": 45,
   "shares": [
-   10,
-   24,
-   66
+   9.8,
+   20.7,
+   69.5
   ],
   "main": "畜産・農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-46",
   "prefId": 46,
   "shares": [
-   10,
-   24,
-   66
+   8.3,
+   19.2,
+   72.5
   ],
   "main": "畜産・農業",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "pi-47",
   "prefId": 47,
   "shares": [
-   6,
-   18,
-   76
+   3.9,
+   14.4,
+   81.7
   ],
   "main": "観光・米軍基地関連",
   "source": {
-   "title": "ゲーム上の目安(県タイプから推定。令和2年国勢調査「産業3部門別就業者割合」に置き換える予定)",
-   "url": "",
-   "asOf": "2026-12-07"
+   "title": "令和2年国勢調査 産業3部門別就業者割合(不詳補完値)。第3次は国立社会保障・人口問題研究所「人口統計資料集」表12-55、第1次は厚生労働省 雇用政策研究会 資料3(総務省「国勢調査」により作成)。第2次は残り",
+   "url": "https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2023RE/T12-55.files/sheet003.htm",
+   "url2": "https://www.mhlw.go.jp/content/11601000/001203300.pdf",
+   "asOf": "2020-10-01"
   },
-  "status": "draft"
+  "status": "verified"
  }
 ]

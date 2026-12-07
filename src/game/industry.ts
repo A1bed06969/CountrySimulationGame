@@ -12,7 +12,7 @@ export interface PrefIndustry { id: string; prefId: number; shares: [number, num
 
 export const INDUSTRIES = data.industries as Industry[];
 export const JOBS = data.jobs as Job[];
-export const PREF_INDUSTRY = prefIndJson as PrefIndustry[];
+export const PREF_INDUSTRY = prefIndJson as unknown as PrefIndustry[];
 export const GROUP_NAME: Record<number, string> = { 1: '第1次産業', 2: '第2次産業', 3: '第3次産業', 4: '先端産業' };
 
 /** 発展度の基準(はじめはすべてこの値) */
