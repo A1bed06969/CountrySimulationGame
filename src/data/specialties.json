@@ -2946,11 +2946,12 @@
    10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "新潟県 南魚沼農業普及指導センター(9月、南魚沼の魚沼産コシヒカリが収穫時期)・新潟県「10月の旬 コシヒカリ」",
+   "url": "https://www.pref.niigata.lg.jp/site/minamiuonumafukyuusennta-/260911uonumasannkosihikarisyuukaku.html",
+   "asOf": "2026-09-11"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-15-2",
@@ -2959,15 +2960,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   4,
+   5,
    6
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」笹団子(5月5日の端午の節句にたくさんつくった。初夏の笹がきれいな時期)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/sasa_dango_niigata.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-16-1",
@@ -2980,11 +2982,12 @@
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "富山県 資料「世界で最も美しい富山湾」(ホタルイカ 旬 3月-5月)",
+   "url": "https://www.pref.toyama.jp/documents/28615/a.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-16-2",
@@ -2997,11 +3000,12 @@
    2
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "氷見市立図書館「氷見の記事」(ひみ寒ぶりの漁開始宣言は11月、出荷期終了宣言は2月。2012年の新聞記事索引)",
+   "url": "http://library.city.himi.toyama.jp/news/Himi_kiji2012/kiji201211.html",
+   "asOf": "2012"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-16-3",
@@ -3014,11 +3018,12 @@
    11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」白えびのかき揚げ(シロエビの漁期は4〜11月)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_9_toyama.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-17-1",
@@ -3028,14 +3033,15 @@
   "gi": null,
   "season": [
    11,
-   12
+   3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "水産庁 日本海西部 ずわいがにの広域資源管理(石川県 雄ガニの採捕 11/6〜3/20)",
+   "url": "https://www.jfa.maff.go.jp/j/suisin/s_kouiki/nihonkai/attach/pdf/index-299.pdf",
+   "asOf": "2023"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-17-2",
@@ -3044,15 +3050,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   11,
-   3
+   1,
+   2
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "石川県 広報「能登かき」インタビュー(1〜2月は出荷の最盛期)",
+   "url": "https://www.pref.ishikawa.lg.jp/kouhou/hot/motto-2024spring/interview1-2024spring.html",
+   "asOf": "2024"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-18-2",
@@ -3065,11 +3072,12 @@
    6
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福井県「ふくい四季のしあわせ綴り」福井梅 初出荷(6月10日ごろから6月末まで収穫・出荷)",
+   "url": "https://info.pref.fukui.lg.jp/furusato/shiawase/event/?page=6",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-19-1",
@@ -3082,11 +3090,12 @@
    8
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "山梨県「天に選ばれし、名水の地。山梨。農産物」(ももの食べ頃は7月〜8月)",
+   "url": "https://www.pref.yamanashi.jp/water/megumi/ippin/nosanbutsu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-19-2",
@@ -3099,11 +3108,12 @@
    10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "山梨県「天に選ばれし、名水の地。山梨。農産物」(ぶどうの食べ頃は8月〜10月)",
+   "url": "https://www.pref.yamanashi.jp/water/megumi/ippin/nosanbutsu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-20-1",
@@ -3112,15 +3122,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   7,
-   9
+   6,
+   10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "長野県「知ってる?信州農産物」(レタス類は夏秋レタス 6〜10月)",
+   "url": "https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-20-2",
@@ -3133,11 +3144,12 @@
    11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "長野県「知ってる?信州農産物」(本県では10月下旬から11月頃が「新そば」のおいしい時期)",
+   "url": "https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-20-3",
@@ -3147,14 +3159,15 @@
   "gi": null,
   "season": [
    10,
-   12
+   11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "長野県「知ってる?信州農産物」(10月から収穫される信州生まれのりんご、ふじが中心)",
+   "url": "https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-21-1",
@@ -3164,14 +3177,15 @@
   "gi": null,
   "season": [
    6,
-   9
+   10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」鮎の塩焼(毎年6月頃から10月頃にかけて各地で鮎漁が盛ん)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/38_30_gifu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-21-2",
@@ -3181,14 +3195,15 @@
   "gi": null,
   "season": [
    9,
-   1
+   12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」栗きんとん(毎年9月から冬にかけて栗のおいしい季節)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/38_17_gifu.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-22-1",
@@ -3201,11 +3216,12 @@
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "静岡県 しずおか女子会議「新茶の時期だからこそ」(静岡県内では一番茶 4〜5月)",
+   "url": "https://fmc.pref.shizuoka.jp/article_post/4659/",
+   "asOf": "2023-05"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-22-2",
@@ -3218,11 +3234,12 @@
    6
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "静岡県水産・海洋技術研究所「サクラエビ」(漁期 春漁 3月〜6月)",
+   "url": "https://fish-exp.pref.shizuoka.jp/02fishery/2-5/12_sakuraebi.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-22-3",
@@ -3252,11 +3269,12 @@
    3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "愛知県 報道発表(11月から3月に出荷される「冬キャベツ」の生産が盛ん)",
+   "url": "https://www.pref.aichi.jp/press-release/2025kyabetsu-pr.html",
+   "asOf": "2025"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-23-2",
@@ -3265,15 +3283,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   3,
-   5
+   2,
+   3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "愛知県「新たなブランド・愛知県産養殖あさりをPRしました」(2〜3月は養殖あさりの出荷最盛期)",
+   "url": "https://www.pref.aichi.jp/soshiki/suisan/chijimeishi-asari-2025-report.html",
+   "asOf": "2026-02"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-24-1",

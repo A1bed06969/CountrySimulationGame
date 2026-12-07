@@ -50,6 +50,7 @@ event|15|十日町雪まつり|2|新潟県観光協会「十日町雪まつり�
 event|15|長岡まつり大花火大会|8|新潟県観光協会「長岡まつり大花火大会」(8月2日・3日);https://niigata-kankou.or.jp/event/2441;2026-12-07
 # --- 16 富山 ---
 event|16|おわら風の盆|9|日本政府観光局(JNTO)「おわら風の盆」(毎年9月1日〜3日);https://www.japan.travel/hk/spot/246/;2026-12-07
+spec|16|寒ブリ|11-2|氷見市立図書館「氷見の記事」(ひみ寒ぶりの漁開始宣言は11月、出荷期終了宣言は2月。2012年の新聞記事索引);http://library.city.himi.toyama.jp/news/Himi_kiji2012/kiji201211.html;2012
 # --- 17 石川 ---
 event|17|金沢百万石まつり|6|国土交通省 観光庁 多言語解説文DB「金沢百万石まつり」(6月の第1週の週末);https://www.mlit.go.jp/tagengo-db/common/001539569.docx;2026-12-07
 event|17|能登のあばれ祭|7|nippon.com「荒神輿」(宇出津あばれ祭 7月第1金・土曜日);https://www.nippon.com/ja/guide-to-japan/gu019016/;2026-12-07
@@ -187,3 +188,30 @@ spec|13|小松菜|12-2|江戸川区「小松菜のルーツを知ろう!」(元�
 # --- 14 神奈川 ---
 spec|14|湘南のしらす|3-12|農林水産省「うちの郷土料理」生しらす丼(漁期は3月11日〜12月31日。1月1日〜3月10日は禁漁期);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/35_3_kanagawa.html;2026-12-07
 spec|14|三浦大根|12-3|神奈川県 三浦半島地区事務所「ダイコン」(三浦ダイコンは契約栽培や直売などで12月から3月上旬まで販売);https://www.pref.kanagawa.jp/docs/kn3/cnt/f450003/p872830.html;2026-12-07
+# --- 15 新潟 ---
+spec|15|魚沼産コシヒカリの新米|9-10|新潟県 南魚沼農業普及指導センター(9月、南魚沼の魚沼産コシヒカリが収穫時期)・新潟県「10月の旬 コシヒカリ」;https://www.pref.niigata.lg.jp/site/minamiuonumafukyuusennta-/260911uonumasannkosihikarisyuukaku.html;2026-09-11
+spec|15|笹団子|5-6|農林水産省「うちの郷土料理」笹団子(5月5日の端午の節句にたくさんつくった。初夏の笹がきれいな時期);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/sasa_dango_niigata.html;2026-12-07
+# --- 16 富山 ---
+spec|16|ホタルイカ|3-5|富山県 資料「世界で最も美しい富山湾」(ホタルイカ 旬 3月-5月);https://www.pref.toyama.jp/documents/28615/a.pdf;2026-12-07
+spec|16|白えび|4-11|農林水産省「うちの郷土料理」白えびのかき揚げ(シロエビの漁期は4〜11月);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_9_toyama.html;2026-12-07
+# --- 17 石川 ---
+spec|17|加能ガニ|11-3|水産庁 日本海西部 ずわいがにの広域資源管理(石川県 雄ガニの採捕 11/6〜3/20);https://www.jfa.maff.go.jp/j/suisin/s_kouiki/nihonkai/attach/pdf/index-299.pdf;2023
+spec|17|能登の牡蠣|1-2|石川県 広報「能登かき」インタビュー(1〜2月は出荷の最盛期);https://www.pref.ishikawa.lg.jp/kouhou/hot/motto-2024spring/interview1-2024spring.html;2024
+# --- 18 福井 ---
+spec|18|梅|6-6|福井県「ふくい四季のしあわせ綴り」福井梅 初出荷(6月10日ごろから6月末まで収穫・出荷);https://info.pref.fukui.lg.jp/furusato/shiawase/event/?page=6;2026-12-07
+# --- 19 山梨 ---
+spec|19|桃|7-8|山梨県「天に選ばれし、名水の地。山梨。農産物」(ももの食べ頃は7月〜8月);https://www.pref.yamanashi.jp/water/megumi/ippin/nosanbutsu.html;2026-12-07
+spec|19|ぶどう|8-10|山梨県「天に選ばれし、名水の地。山梨。農産物」(ぶどうの食べ頃は8月〜10月);https://www.pref.yamanashi.jp/water/megumi/ippin/nosanbutsu.html;2026-12-07
+# --- 20 長野 ---
+spec|20|高原野菜|6-10|長野県「知ってる?信州農産物」(レタス類は夏秋レタス 6〜10月);https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html;2026-12-07
+spec|20|新そば|10-11|長野県「知ってる?信州農産物」(本県では10月下旬から11月頃が「新そば」のおいしい時期);https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html;2026-12-07
+spec|20|りんご|10-11|長野県「知ってる?信州農産物」(10月から収穫される信州生まれのりんご、ふじが中心);https://www.pref.nagano.lg.jp/nosei/sangyo/nogyo/shinshu/nosanbutsu.html;2026-12-07
+# --- 21 岐阜 ---
+spec|21|鮎|6-10|農林水産省「うちの郷土料理」鮎の塩焼(毎年6月頃から10月頃にかけて各地で鮎漁が盛ん);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/38_30_gifu.html;2026-12-07
+spec|21|栗きんとん|9-12|農林水産省「うちの郷土料理」栗きんとん(毎年9月から冬にかけて栗のおいしい季節);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/38_17_gifu.html;2026-12-07
+# --- 22 静岡 ---
+spec|22|新茶|4-5|静岡県 しずおか女子会議「新茶の時期だからこそ」(静岡県内では一番茶 4〜5月);https://fmc.pref.shizuoka.jp/article_post/4659/;2023-05
+spec|22|桜えび(春漁)|3-6|静岡県水産・海洋技術研究所「サクラエビ」(漁期 春漁 3月〜6月);https://fish-exp.pref.shizuoka.jp/02fishery/2-5/12_sakuraebi.pdf;2026-12-07
+# --- 23 愛知 ---
+spec|23|キャベツ|11-3|愛知県 報道発表(11月から3月に出荷される「冬キャベツ」の生産が盛ん);https://www.pref.aichi.jp/press-release/2025kyabetsu-pr.html;2025
+spec|23|三河湾のあさり|2-3|愛知県「新たなブランド・愛知県産養殖あさりをPRしました」(2〜3月は養殖あさりの出荷最盛期);https://www.pref.aichi.jp/soshiki/suisan/chijimeishi-asari-2025-report.html;2026-02
