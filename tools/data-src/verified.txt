@@ -93,3 +93,16 @@ event|29|なら燈花会|8|日本旅行 おでかけイベント情報「なら�
 # --- 30 和歌山 ---
 event|30|熊野本宮大社 例大祭|4|和歌山県「熊野本宮大社」(湯登神事 4月13日、例祭 15日);https://www.pref.wakayama.lg.jp/prefg/081300/d00214505.html;2026-12-07
 event|30|那智の火祭り|7|国土交通省 観光庁 多言語解説文DB「那智の扇祭り」(毎年7月14日);https://www.mlit.go.jp/tagengo-db/R2-00216.html;2026-12-07
+# --- 31 鳥取 ---
+event|31|鳥取しゃんしゃん祭|8|るるぶ&more.(鳥取しゃんしゃん祭振興会提供)「第62回鳥取しゃんしゃん祭」(2026年8月13日〜15日);https://rurubu.jp/andmore/spot/20003000;2026-12-07
+# --- 32 島根 ---
+event|32|松江水郷祭|8|ウェザーニュース「2026松江水郷祭 湖上花火大会」(2026年8月1日・2日);https://weathernews.jp/hanabi/spot/4101021/;2026-12-07
+event|32|出雲大社 神在祭|11,12|国土交通省 観光庁 多言語解説文DB「神在祭」(旧暦10月。新暦では年により11〜12月。試作版の11月だけから修正);https://www.mlit.go.jp/tagengo-db/R3-00191.html;2026-12-07
+# --- 33 岡山 ---
+event|33|西大寺会陽(裸祭)|2|岡山市公式観光情報 OKAYAMA KANKO.net「西大寺会陽」(毎年2月の第3土曜日);https://www.okayama-kanko.jp/event/detail_12845.html;2026-12-07
+event|33|岡山うらじゃ|8|岡山市公式観光情報 OKAYAMA KANKO.net「第31回うらじゃ」(2026年8月22日・23日);https://www.okayama-kanko.jp/event/detail_12447.html;2026-12-07
+# --- 34 広島 ---
+event|34|とうかさん|6|広島市「とうかさん、ゆかたできん祭について」(毎年6月の第1金曜日からの3日間);https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028191/1006396.html;2026-04-08
+# --- 35 山口 ---
+event|35|下関海峡まつり|5|山口県観光連盟 おいでませ山口へ「しものせき海峡まつり」(毎年5月2日〜4日);https://yamaguchi-tourism.jp/event/detail_10440.html;2026-12-07
+event|35|山口七夕ちょうちんまつり|8|山口県観光連盟 おいでませ山口へ「山口七夕ちょうちんまつり」(毎年8月6日・7日);https://yamaguchi-tourism.jp/blog/detail_453.html;2026-12-07

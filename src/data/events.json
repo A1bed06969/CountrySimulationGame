@@ -2025,15 +2025,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "るるぶ&more.(鳥取しゃんしゃん祭振興会提供)「第62回鳥取しゃんしゃん祭」(2026年8月13日〜15日)",
+   "url": "https://rurubu.jp/andmore/spot/20003000",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-32-1",
@@ -2043,15 +2043,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ウェザーニュース「2026松江水郷祭 湖上花火大会」(2026年8月1日・2日)",
+   "url": "https://weathernews.jp/hanabi/spot/4101021/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-32-2",
@@ -2059,17 +2059,18 @@
   "name": "出雲大社 神在祭",
   "kind": "festival",
   "months": [
-   11
+   11,
+   12
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「神在祭」(旧暦10月。新暦では年により11〜12月。試作版の11月だけから修正)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R3-00191.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-33-1",
@@ -2079,15 +2080,15 @@
   "months": [
    2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岡山市公式観光情報 OKAYAMA KANKO.net「西大寺会陽」(毎年2月の第3土曜日)",
+   "url": "https://www.okayama-kanko.jp/event/detail_12845.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-33-2",
@@ -2097,15 +2098,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岡山市公式観光情報 OKAYAMA KANKO.net「第31回うらじゃ」(2026年8月22日・23日)",
+   "url": "https://www.okayama-kanko.jp/event/detail_12447.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-34-1",
@@ -2115,15 +2116,15 @@
   "months": [
    6
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "広島市「とうかさん、ゆかたできん祭について」(毎年6月の第1金曜日からの3日間)",
+   "url": "https://www.city.hiroshima.lg.jp/faq/tourism-culture/1001621/1028191/1006396.html",
+   "asOf": "2026-04-08"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-34-2",
@@ -2151,15 +2152,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "山口県観光連盟 おいでませ山口へ「しものせき海峡まつり」(毎年5月2日〜4日)",
+   "url": "https://yamaguchi-tourism.jp/event/detail_10440.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-35-2",
@@ -2169,15 +2170,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "山口県観光連盟 おいでませ山口へ「山口七夕ちょうちんまつり」(毎年8月6日・7日)",
+   "url": "https://yamaguchi-tourism.jp/blog/detail_453.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-36-1",
