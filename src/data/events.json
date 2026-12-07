@@ -890,7 +890,10 @@
    "url": "https://online.bunka.go.jp/index.php/special_content/ilink1",
    "asOf": "2026-12-07"
   },
-  "status": "verified"
+  "status": "verified",
+  "aka": [
+   "日田祇園祭"
+  ]
  },
  {
   "id": "ev-01-1",
@@ -2188,15 +2191,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「阿波おどり」(毎年8月12日〜15日)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001557901.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-37-1",
@@ -2206,15 +2209,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "るるぶ&more.(高松まつり振興会)「第59回さぬき高松まつり」(2026年8月12日〜14日)",
+   "url": "https://rurubu.jp/andmore/spot/20002940",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-37-2",
@@ -2224,15 +2227,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本旅行 おでかけイベント情報「金刀比羅宮 例大祭」(2026年10月9日〜11日)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10643513.htm",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-38-1",
@@ -2242,15 +2245,15 @@
   "months": [
    7
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本政府観光局(JNTO)「うわじま牛鬼まつり」(7月22日〜24日)",
+   "url": "https://www.japan.travel/spot/813",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-38-2",
@@ -2260,15 +2263,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "新居浜市「令和7年 太鼓台の主な運行予定」(10月15日〜18日)",
+   "url": "https://www.city.niihama.lg.jp/uploaded/life/116839_715834_misc.pdf",
+   "asOf": "2025-09-09"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-39-1",
@@ -2278,15 +2281,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "政府広報オンライン「よさこい祭り」(8月9日の前夜祭から4日間)",
+   "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202307/202307_05_jp.html",
+   "asOf": "2023-07-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-40-1",
@@ -2296,15 +2299,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福岡市 市政だより「博多どんたく港まつり」(5月3日・4日)",
+   "url": "https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/0501/0201.html",
+   "asOf": "2026-05-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-40-3",
@@ -2314,15 +2317,15 @@
   "months": [
    9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福岡県観光連盟 クロスロードふくおか「筥崎宮 放生会」(毎年9月12日〜18日)",
+   "url": "https://www.crossroadfukuoka.jp/event/12617",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-41-1",
@@ -2330,17 +2333,18 @@
   "name": "有田陶器市",
   "kind": "festival",
   "months": [
-   4
+   4,
+   5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本政府観光局(JNTO)「有田陶器市」(毎年4月29日〜5月5日。試作版の4月だけから修正)",
+   "url": "https://www.japan.travel/hk/spot/317/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-41-2",
@@ -2348,17 +2352,18 @@
   "name": "佐賀インターナショナルバルーンフェスタ",
   "kind": "festival",
   "months": [
+   10,
    11
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本旅行 おでかけイベント情報「2026佐賀インターナショナルバルーンフェスタ」(10月30日〜11月3日。試作版の11月だけから修正)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10639268.htm",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-42-1",
@@ -2368,15 +2373,15 @@
   "months": [
    2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "近畿日本ツーリスト「長崎ランタンフェスティバル」(2027年は2月5日〜21日。旧正月に合わせる)",
+   "url": "https://www.knt.co.jp/meito/sp/nagasaki_lantern_festival/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-42-2",
@@ -2386,15 +2391,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本旅行 おでかけイベント情報「精霊流し」(毎年8月15日)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10630509.htm",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-42-3",
@@ -2404,15 +2409,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "長崎市「長崎くんちってどんな祭りなの?」(毎年10月7日〜9日)",
+   "url": "https://www.city.nagasaki.lg.jp/site/kodomo/66343.html",
+   "asOf": "2025-10-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-43-1",
@@ -2420,17 +2425,18 @@
   "name": "阿蘇の野焼き",
   "kind": "festival",
   "months": [
+   2,
    3
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "環境省 阿蘇くじゅう国立公園「草原と人々のいとなみ」(野焼きは2月から3月。試作版の3月だけから修正)",
+   "url": "https://www.env.go.jp/park/aso/data/mtasovc/coexisting-with-glasslands.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-43-2",
@@ -2440,15 +2446,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「山鹿灯籠まつり」(8月15日・16日)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R5-00350.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-43-3",
@@ -2458,15 +2464,15 @@
   "months": [
    9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "熊本日日新聞「藤崎宮例大祭『飾り馬奉納』に60団体が参加」(9月13日〜17日)",
+   "url": "https://www.kumanichi.com/articles/1499361",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-44-1",
@@ -2476,33 +2482,15 @@
   "months": [
    4
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "たびら(旅と観光の情報)「第112回別府八湯温泉まつり」(毎年4月1日の温泉感謝の日を中心に)",
+   "url": "https://tabi-mag.jp/beppuhattou-fes/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
- },
- {
-  "id": "ev-44-2",
-  "prefId": 44,
-  "name": "日田祇園祭",
-  "kind": "festival",
-  "months": [
-   7
-  ],
-  "monthStatus": "draft",
-  "heritage": null,
-  "createdBy": "builtin",
-  "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
-  },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-45-1",
@@ -2512,15 +2500,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "宮崎市「宮崎神宮大祭 特別イベント等について」(10月下旬の土・日に御神幸行列)",
+   "url": "https://www.city.miyazaki.miyazaki.jp/fs/7/0/8/4/8/_/siryou2.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-45-2",
@@ -2528,17 +2516,20 @@
   "name": "高千穂の夜神楽",
   "kind": "festival",
   "months": [
-   11
+   11,
+   12,
+   1,
+   2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「高千穂夜神楽:概要」(11月中旬から2月上旬。試作版の11月だけから修正)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001554050.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-46-1",
@@ -2548,15 +2539,15 @@
   "months": [
    9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "鹿児島県「川内大綱引」(毎年秋分の日の前日)",
+   "url": "https://www.pref.kagoshima.jp/ba08/documents/110862_20240119142432-1.pdf",
+   "asOf": "2024-01-19"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-46-2",
@@ -2566,15 +2557,15 @@
   "months": [
    11
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "鹿児島市「第75回おはら祭 運行ルート一部変更のお知らせ」(11月2日夜まつり・3日本まつり)",
+   "url": "https://www.city.kagoshima.lg.jp/kanshin/event/documents/rutohennkoutirashi.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-47-1",
@@ -2584,15 +2575,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "那覇市 記者発表資料「那覇ハーリー」(5月3日〜5日)",
+   "url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/011/789/20260428-1_haifusiryou.pdf",
+   "asOf": "2026-04-28"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-47-2",
@@ -2600,17 +2591,18 @@
   "name": "沖縄全島エイサーまつり",
   "kind": "festival",
   "months": [
+   8,
    9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "星野リゾート ご当地ガイド「沖縄全島エイサーまつり」(旧盆明けの最初の週末。年により8〜9月)",
+   "url": "https://hoshinoresorts.com/jp/guide/area/kyushuokinawa/okinawa/okinawa-island/zentoeisa",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-47-3",
@@ -2620,15 +2612,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "那覇市「那覇大綱挽まつり 実施計画」(10月)",
+   "url": "https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/008/790/1001_siryou01.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-47-4",
@@ -2638,14 +2630,14 @@
   "months": [
    11
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "琉球新報(沖縄美ら島財団)「首里城復興祭」(11月1日〜3日。いまは首里城復興祭として開催)",
+   "url": "https://ryukyushimpo.jp/prtimes/entry-4602770.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  }
 ]

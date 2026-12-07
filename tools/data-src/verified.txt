@@ -106,3 +106,41 @@ event|34|とうかさん|6|広島市「とうかさん、ゆかたできん祭�
 # --- 35 山口 ---
 event|35|下関海峡まつり|5|山口県観光連盟 おいでませ山口へ「しものせき海峡まつり」(毎年5月2日〜4日);https://yamaguchi-tourism.jp/event/detail_10440.html;2026-12-07
 event|35|山口七夕ちょうちんまつり|8|山口県観光連盟 おいでませ山口へ「山口七夕ちょうちんまつり」(毎年8月6日・7日);https://yamaguchi-tourism.jp/blog/detail_453.html;2026-12-07
+# --- 36 徳島 ---
+event|36|阿波おどり|8|国土交通省 観光庁 多言語解説文DB「阿波おどり」(毎年8月12日〜15日);https://www.mlit.go.jp/tagengo-db/common/001557901.pdf;2026-12-07
+# --- 37 香川 ---
+event|37|高松まつり|8|るるぶ&more.(高松まつり振興会)「第59回さぬき高松まつり」(2026年8月12日〜14日);https://rurubu.jp/andmore/spot/20002940;2026-12-07
+event|37|金刀比羅宮 例大祭|10|日本旅行 おでかけイベント情報「金刀比羅宮 例大祭」(2026年10月9日〜11日);https://www.nta.co.jp/kokunai/special/eventinfo/10643513.htm;2026-12-07
+# --- 38 愛媛 ---
+event|38|宇和島 牛鬼まつり|7|日本政府観光局(JNTO)「うわじま牛鬼まつり」(7月22日〜24日);https://www.japan.travel/spot/813;2026-12-07
+event|38|新居浜太鼓祭り|10|新居浜市「令和7年 太鼓台の主な運行予定」(10月15日〜18日);https://www.city.niihama.lg.jp/uploaded/life/116839_715834_misc.pdf;2025-09-09
+# --- 39 高知 ---
+event|39|よさこい祭り|8|政府広報オンライン「よさこい祭り」(8月9日の前夜祭から4日間);https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202307/202307_05_jp.html;2023-07-01
+# --- 40 福岡 ---
+event|40|博多どんたく港まつり|5|福岡市 市政だより「博多どんたく港まつり」(5月3日・4日);https://www.city.fukuoka.lg.jp/shicho/koho/fsdweb/reiwa8_dayori/0501/0201.html;2026-05-01
+event|40|筥崎宮 放生会|9|福岡県観光連盟 クロスロードふくおか「筥崎宮 放生会」(毎年9月12日〜18日);https://www.crossroadfukuoka.jp/event/12617;2026-12-07
+# --- 41 佐賀 ---
+event|41|有田陶器市|4,5|日本政府観光局(JNTO)「有田陶器市」(毎年4月29日〜5月5日。試作版の4月だけから修正);https://www.japan.travel/hk/spot/317/;2026-12-07
+event|41|佐賀インターナショナルバルーンフェスタ|10,11|日本旅行 おでかけイベント情報「2026佐賀インターナショナルバルーンフェスタ」(10月30日〜11月3日。試作版の11月だけから修正);https://www.nta.co.jp/kokunai/special/eventinfo/10639268.htm;2026-12-07
+# --- 42 長崎 ---
+event|42|長崎ランタンフェスティバル|2|近畿日本ツーリスト「長崎ランタンフェスティバル」(2027年は2月5日〜21日。旧正月に合わせる);https://www.knt.co.jp/meito/sp/nagasaki_lantern_festival/;2026-12-07
+event|42|精霊流し|8|日本旅行 おでかけイベント情報「精霊流し」(毎年8月15日);https://www.nta.co.jp/kokunai/special/eventinfo/10630509.htm;2026-12-07
+event|42|長崎くんち|10|長崎市「長崎くんちってどんな祭りなの?」(毎年10月7日〜9日);https://www.city.nagasaki.lg.jp/site/kodomo/66343.html;2025-10-07
+# --- 43 熊本 ---
+event|43|阿蘇の野焼き|2,3|環境省 阿蘇くじゅう国立公園「草原と人々のいとなみ」(野焼きは2月から3月。試作版の3月だけから修正);https://www.env.go.jp/park/aso/data/mtasovc/coexisting-with-glasslands.html;2026-12-07
+event|43|山鹿灯籠まつり|8|国土交通省 観光庁 多言語解説文DB「山鹿灯籠まつり」(8月15日・16日);https://www.mlit.go.jp/tagengo-db/R5-00350.html;2026-12-07
+event|43|藤崎八旛宮 秋季例大祭|9|熊本日日新聞「藤崎宮例大祭『飾り馬奉納』に60団体が参加」(9月13日〜17日);https://www.kumanichi.com/articles/1499361;2026-12-07
+# --- 44 大分 ---
+event|44|別府八湯温泉まつり|4|たびら(旅と観光の情報)「第112回別府八湯温泉まつり」(毎年4月1日の温泉感謝の日を中心に);https://tabi-mag.jp/beppuhattou-fes/;2026-12-07
+alias|44|日田祇園祭|日田祗園の曳山行事|
+# --- 45 宮崎 ---
+event|45|宮崎神宮大祭(神武さま)|10|宮崎市「宮崎神宮大祭 特別イベント等について」(10月下旬の土・日に御神幸行列);https://www.city.miyazaki.miyazaki.jp/fs/7/0/8/4/8/_/siryou2.pdf;2026-12-07
+event|45|高千穂の夜神楽|11,12,1,2|国土交通省 観光庁 多言語解説文DB「高千穂夜神楽:概要」(11月中旬から2月上旬。試作版の11月だけから修正);https://www.mlit.go.jp/tagengo-db/common/001554050.pdf;2026-12-07
+# --- 46 鹿児島 ---
+event|46|川内大綱引|9|鹿児島県「川内大綱引」(毎年秋分の日の前日);https://www.pref.kagoshima.jp/ba08/documents/110862_20240119142432-1.pdf;2024-01-19
+event|46|おはら祭|11|鹿児島市「第75回おはら祭 運行ルート一部変更のお知らせ」(11月2日夜まつり・3日本まつり);https://www.city.kagoshima.lg.jp/kanshin/event/documents/rutohennkoutirashi.pdf;2026-12-07
+# --- 47 沖縄 ---
+event|47|那覇ハーリー|5|那覇市 記者発表資料「那覇ハーリー」(5月3日〜5日);https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/011/789/20260428-1_haifusiryou.pdf;2026-04-28
+event|47|沖縄全島エイサーまつり|8,9|星野リゾート ご当地ガイド「沖縄全島エイサーまつり」(旧盆明けの最初の週末。年により8〜9月);https://hoshinoresorts.com/jp/guide/area/kyushuokinawa/okinawa/okinawa-island/zentoeisa;2026-12-07
+event|47|那覇大綱挽|10|那覇市「那覇大綱挽まつり 実施計画」(10月);https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/008/790/1001_siryou01.pdf;2026-12-07
+event|47|首里城祭|11|琉球新報(沖縄美ら島財団)「首里城復興祭」(11月1日〜3日。いまは首里城復興祭として開催);https://ryukyushimpo.jp/prtimes/entry-4602770.html;2026-12-07
