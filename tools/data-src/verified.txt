@@ -69,3 +69,27 @@ event|22|清水みなと祭|8|静岡新聞 アットエス(主催者提供)「�
 # --- 23 愛知 ---
 event|23|豊橋鬼祭|2|愛知県公式観光サイト Aichi Now「豊橋鬼祭」(毎年2月10・11日);https://aichinow.pref.aichi.jp/events/detail/152/;2026-12-07
 event|23|名古屋まつり|10|名古屋市 報道発表「第72回名古屋まつりの実施について」(2026年10月17日・18日);https://www.city.nagoya.jp/houdou/3003942/3003948/3005243.html;2026-09-07
+# --- 24 三重 ---
+event|24|伊勢神宮 神嘗祭|10|式年遷宮記念 伊勢のごせんぐう「神嘗祭」(外宮10月15日・16日、内宮16日・17日);https://www.isesengu.jp/img/prpaper/pdf/14_ura.pdf;2026-12-07
+# --- 25 滋賀 ---
+event|25|近江八幡の左義長まつり|3|国土交通省 観光庁 多言語解説文DB「左義長まつり」(3月15日に近い週末の2日間);https://www.mlit.go.jp/tagengo-db/common/001653779.pdf;2026-12-07
+event|25|びわ湖大花火大会|8|ウェザーニュース「2026びわ湖大花火大会」(2026年8月6日);https://weathernews.jp/hanabi/spot/3401011/;2026-12-07
+# --- 26 京都 ---
+event|26|葵祭|5|京都観光Navi(京都市観光協会)「京都四大行事」(葵祭 5月15日);https://ja.kyoto.travel/event/major/;2026-12-07
+event|26|五山送り火|8|京都観光Navi(京都市観光協会)「京都五山送り火」(8月16日);https://ja.kyoto.travel/event/major/okuribi/;2026-12-07
+event|26|時代祭|10|京都観光Navi(京都市観光協会)「京都四大行事」(時代祭 10月22日);https://ja.kyoto.travel/event/major/;2026-12-07
+# --- 27 大阪 ---
+event|27|十日戎|1|大阪観光局 OSAKA-INFO「今宮戎神社 十日戎」(1月9日〜11日);https://osaka-info.jp/event/imamiyaebisu-tokaebisu/;2026-12-07
+event|27|天神祭|7|大阪観光局 OSAKA-INFO「大阪天満宮 天神祭」(7月24日宵宮・25日本宮);https://osaka-info.jp/event/osakatenmangu-tenjinsai/;2026-12-07
+event|27|岸和田だんじり祭|9|日本旅行 おでかけイベント情報「岸和田だんじり祭(9月祭礼)」(2026年9月19日・20日);https://www.nta.co.jp/kokunai/special/eventinfo/10626919.htm;2026-12-07
+# --- 28 兵庫 ---
+event|28|西宮神社の福男選び|1|西宮市「西宮神社 えべっさん 開門神事福男選び」(1月10日早朝);https://www.nishi.or.jp/bunka/rekishitobunkazai/mukashiphoto/fukuotoko.html;2025-04-01
+event|28|灘のけんか祭り|10|兵庫県 県民だより「昔も今も人、人、人!灘のけんか祭り」(毎年10月14日・15日);https://web.pref.hyogo.lg.jp/kk03/dayori2610/archives.html;2026-09-30
+event|28|神戸ルミナリエ|1,2|神戸市 記者発表「第32回神戸ルミナリエ」(2027年1月29日〜2月7日。2023年度から12月→1〜2月に移ったため修正);https://www.city.kobe.lg.jp/a64051/284690987078.html;2026-05-29
+# --- 29 奈良 ---
+event|29|若草山焼き|1|るるぶ&more.(若草山焼き行事実行委員会提供)「若草山焼き行事」(毎年1月第4土曜日);https://rurubu.jp/andmore/spot/20000936;2026-12-07
+event|29|東大寺 修二会(お水取り)|3|文化庁 広報誌ぶんかる「特別陳列 お水取り」(修二会は3月1日〜14日);https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_130.html;2025-02-28
+event|29|なら燈花会|8|日本旅行 おでかけイベント情報「なら燈花会」(2026年8月5日〜14日);https://www.nta.co.jp/kokunai/special/eventinfo/10632384.htm;2026-12-07
+# --- 30 和歌山 ---
+event|30|熊野本宮大社 例大祭|4|和歌山県「熊野本宮大社」(湯登神事 4月13日、例祭 15日);https://www.pref.wakayama.lg.jp/prefg/081300/d00214505.html;2026-12-07
+event|30|那智の火祭り|7|国土交通省 観光庁 多言語解説文DB「那智の扇祭り」(毎年7月14日);https://www.mlit.go.jp/tagengo-db/R2-00216.html;2026-12-07

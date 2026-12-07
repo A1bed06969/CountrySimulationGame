@@ -1718,15 +1718,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "式年遷宮記念 伊勢のごせんぐう「神嘗祭」(外宮10月15日・16日、内宮16日・17日)",
+   "url": "https://www.isesengu.jp/img/prpaper/pdf/14_ura.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-25-1",
@@ -1736,15 +1736,15 @@
   "months": [
    3
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「左義長まつり」(3月15日に近い週末の2日間)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001653779.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-25-3",
@@ -1754,15 +1754,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ウェザーニュース「2026びわ湖大花火大会」(2026年8月6日)",
+   "url": "https://weathernews.jp/hanabi/spot/3401011/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-26-1",
@@ -1772,15 +1772,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "京都観光Navi(京都市観光協会)「京都四大行事」(葵祭 5月15日)",
+   "url": "https://ja.kyoto.travel/event/major/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-26-3",
@@ -1790,15 +1790,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "京都観光Navi(京都市観光協会)「京都五山送り火」(8月16日)",
+   "url": "https://ja.kyoto.travel/event/major/okuribi/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-26-4",
@@ -1808,15 +1808,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "京都観光Navi(京都市観光協会)「京都四大行事」(時代祭 10月22日)",
+   "url": "https://ja.kyoto.travel/event/major/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-27-1",
@@ -1826,15 +1826,15 @@
   "months": [
    1
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "大阪観光局 OSAKA-INFO「今宮戎神社 十日戎」(1月9日〜11日)",
+   "url": "https://osaka-info.jp/event/imamiyaebisu-tokaebisu/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-27-2",
@@ -1844,15 +1844,15 @@
   "months": [
    7
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "大阪観光局 OSAKA-INFO「大阪天満宮 天神祭」(7月24日宵宮・25日本宮)",
+   "url": "https://osaka-info.jp/event/osakatenmangu-tenjinsai/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-27-3",
@@ -1862,15 +1862,15 @@
   "months": [
    9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本旅行 おでかけイベント情報「岸和田だんじり祭(9月祭礼)」(2026年9月19日・20日)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10626919.htm",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-28-1",
@@ -1880,15 +1880,15 @@
   "months": [
    1
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "西宮市「西宮神社 えべっさん 開門神事福男選び」(1月10日早朝)",
+   "url": "https://www.nishi.or.jp/bunka/rekishitobunkazai/mukashiphoto/fukuotoko.html",
+   "asOf": "2025-04-01"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-28-2",
@@ -1898,15 +1898,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "兵庫県 県民だより「昔も今も人、人、人!灘のけんか祭り」(毎年10月14日・15日)",
+   "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2610/archives.html",
+   "asOf": "2026-09-30"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-28-3",
@@ -1914,17 +1914,18 @@
   "name": "神戸ルミナリエ",
   "kind": "festival",
   "months": [
-   12
+   1,
+   2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "神戸市 記者発表「第32回神戸ルミナリエ」(2027年1月29日〜2月7日。2023年度から12月→1〜2月に移ったため修正)",
+   "url": "https://www.city.kobe.lg.jp/a64051/284690987078.html",
+   "asOf": "2026-05-29"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-29-1",
@@ -1934,15 +1935,15 @@
   "months": [
    1
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "るるぶ&more.(若草山焼き行事実行委員会提供)「若草山焼き行事」(毎年1月第4土曜日)",
+   "url": "https://rurubu.jp/andmore/spot/20000936",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-29-2",
@@ -1952,15 +1953,15 @@
   "months": [
    3
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "文化庁 広報誌ぶんかる「特別陳列 お水取り」(修二会は3月1日〜14日)",
+   "url": "https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_130.html",
+   "asOf": "2025-02-28"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-29-3",
@@ -1970,15 +1971,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本旅行 おでかけイベント情報「なら燈花会」(2026年8月5日〜14日)",
+   "url": "https://www.nta.co.jp/kokunai/special/eventinfo/10632384.htm",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-30-1",
@@ -1988,15 +1989,15 @@
   "months": [
    4
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "和歌山県「熊野本宮大社」(湯登神事 4月13日、例祭 15日)",
+   "url": "https://www.pref.wakayama.lg.jp/prefg/081300/d00214505.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-30-2",
@@ -2006,15 +2007,15 @@
   "months": [
    7
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「那智の扇祭り」(毎年7月14日)",
+   "url": "https://www.mlit.go.jp/tagengo-db/R2-00216.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-31-1",
