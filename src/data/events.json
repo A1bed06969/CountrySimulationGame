@@ -1423,15 +1423,15 @@
   "months": [
    2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "新潟県観光協会「十日町雪まつり」(2月の金・土・日の3日間)",
+   "url": "https://niigata-kankou.or.jp/event/3599",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-15-2",
@@ -1441,15 +1441,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "新潟県観光協会「長岡まつり大花火大会」(8月2日・3日)",
+   "url": "https://niigata-kankou.or.jp/event/2441",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-16-2",
@@ -1459,15 +1459,15 @@
   "months": [
    9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本政府観光局(JNTO)「おわら風の盆」(毎年9月1日〜3日)",
+   "url": "https://www.japan.travel/hk/spot/246/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-17-1",
@@ -1477,15 +1477,15 @@
   "months": [
    6
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「金沢百万石まつり」(6月の第1週の週末)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001539569.docx",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-17-2",
@@ -1495,15 +1495,15 @@
   "months": [
    7
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "nippon.com「荒神輿」(宇出津あばれ祭 7月第1金・土曜日)",
+   "url": "https://www.nippon.com/ja/guide-to-japan/gu019016/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-18-1",
@@ -1513,15 +1513,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福井県観光連盟 ふくいドットコム「三国祭」(2026年5月19日〜21日)",
+   "url": "https://fuku-iro.jp/event/detail_11055.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-19-1",
@@ -1531,15 +1531,15 @@
   "months": [
    4
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "やまなし観光推進機構「第52回信玄公祭り」(2026年4月4日)",
+   "url": "https://www.yamanashi-kankou.jp/shingen/topix/paid-bleachers.html",
+   "asOf": "2026-02-20"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-19-2",
@@ -1549,15 +1549,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「吉田の火祭りとすすき祭り」(8月26日・27日)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001538294.docx",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-20-1",
@@ -1567,15 +1567,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "Japan Travel Guide(施設の公式確認済み)「松本ぼんぼん」(毎年8月の第1土曜日)",
+   "url": "https://www.gltjp.com/ja/directory/item/14170/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-20-2",
@@ -1585,15 +1585,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ウェザーニュース(諏訪湖祭実行委員会提供)「第78回諏訪湖祭湖上花火大会」(2026年8月15日)",
+   "url": "https://weathernews.jp/hanabi/spot/2901005/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-21-2",
@@ -1601,17 +1601,22 @@
   "name": "長良川鵜飼",
   "kind": "festival",
   "months": [
-   7
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岐阜県観光連盟「ぎふ長良川の鵜飼」(毎年5月11日〜10月15日。試作版の7月だけから修正)",
+   "url": "https://www.kankou-gifu.jp/event/detail_914.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-21-3",
@@ -1619,17 +1624,19 @@
   "name": "郡上おどり",
   "kind": "festival",
   "months": [
-   8
+   7,
+   8,
+   9
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岐阜県観光連盟「郡上おどり」(7月11日〜9月5日)",
+   "url": "https://www.kankou-gifu.jp/event/detail_1157.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-22-1",
@@ -1639,15 +1646,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "静岡新聞 アットエス(主催者提供)「浜松まつり」(毎年5月3〜5日)",
+   "url": "https://www.at-s.com/event/article/120388",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-22-2",
@@ -1655,17 +1662,17 @@
   "name": "清水みなと祭",
   "kind": "festival",
   "months": [
-   7
+   8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "静岡新聞 アットエス(主催者提供)「清水みなと祭り」(2026年は7月31日〜8月2日。花火は8月のため8月に修正)",
+   "url": "https://www.at-s.com/event/article/121809",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-23-1",
@@ -1675,15 +1682,15 @@
   "months": [
    2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "愛知県公式観光サイト Aichi Now「豊橋鬼祭」(毎年2月10・11日)",
+   "url": "https://aichinow.pref.aichi.jp/events/detail/152/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-23-4",
@@ -1693,15 +1700,15 @@
   "months": [
    10
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "名古屋市 報道発表「第72回名古屋まつりの実施について」(2026年10月17日・18日)",
+   "url": "https://www.city.nagoya.jp/houdou/3003942/3003948/3005243.html",
+   "asOf": "2026-09-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-24-2",

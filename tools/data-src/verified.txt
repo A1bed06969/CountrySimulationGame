@@ -44,3 +44,28 @@ event|13|浅草の羽子板市|12|東京都公式観光サイト GO TOKYO「浅�
 event|14|鎌倉まつり|4|神奈川県観光協会「第68回鎌倉まつり」(4月第2日曜〜第3日曜);https://kanagawa-kankou.or.jp/event/7699;2026-12-07
 event|14|横浜開港祭|6|横浜市「広報よこはま」2026年5月号(6月1日・2日);https://www.city.yokohama.lg.jp/city-info/koho-kocho/koho/insatsubutsu/koyoko/shiban/2026/202605.files/0026_20260428.pdf;2026-04-28
 event|14|小田原北条五代祭り|5|神奈川県観光協会「第62回小田原北條五代祭り」(毎年5月3日);https://kanagawa-kankou.or.jp/event/1983;2026-12-07
+# --- 15 新潟 ---
+event|15|十日町雪まつり|2|新潟県観光協会「十日町雪まつり」(2月の金・土・日の3日間);https://niigata-kankou.or.jp/event/3599;2026-12-07
+event|15|長岡まつり大花火大会|8|新潟県観光協会「長岡まつり大花火大会」(8月2日・3日);https://niigata-kankou.or.jp/event/2441;2026-12-07
+# --- 16 富山 ---
+event|16|おわら風の盆|9|日本政府観光局(JNTO)「おわら風の盆」(毎年9月1日〜3日);https://www.japan.travel/hk/spot/246/;2026-12-07
+# --- 17 石川 ---
+event|17|金沢百万石まつり|6|国土交通省 観光庁 多言語解説文DB「金沢百万石まつり」(6月の第1週の週末);https://www.mlit.go.jp/tagengo-db/common/001539569.docx;2026-12-07
+event|17|能登のあばれ祭|7|nippon.com「荒神輿」(宇出津あばれ祭 7月第1金・土曜日);https://www.nippon.com/ja/guide-to-japan/gu019016/;2026-12-07
+# --- 18 福井 ---
+event|18|三国祭|5|福井県観光連盟 ふくいドットコム「三国祭」(2026年5月19日〜21日);https://fuku-iro.jp/event/detail_11055.html;2026-12-07
+# --- 19 山梨 ---
+event|19|信玄公祭り|4|やまなし観光推進機構「第52回信玄公祭り」(2026年4月4日);https://www.yamanashi-kankou.jp/shingen/topix/paid-bleachers.html;2026-02-20
+event|19|吉田の火祭り|8|国土交通省 観光庁 多言語解説文DB「吉田の火祭りとすすき祭り」(8月26日・27日);https://www.mlit.go.jp/tagengo-db/common/001538294.docx;2026-12-07
+# --- 20 長野 ---
+event|20|松本ぼんぼん|8|Japan Travel Guide(施設の公式確認済み)「松本ぼんぼん」(毎年8月の第1土曜日);https://www.gltjp.com/ja/directory/item/14170/;2026-12-07
+event|20|諏訪湖祭湖上花火大会|8|ウェザーニュース(諏訪湖祭実行委員会提供)「第78回諏訪湖祭湖上花火大会」(2026年8月15日);https://weathernews.jp/hanabi/spot/2901005/;2026-12-07
+# --- 21 岐阜 ---
+event|21|長良川鵜飼|5,6,7,8,9,10|岐阜県観光連盟「ぎふ長良川の鵜飼」(毎年5月11日〜10月15日。試作版の7月だけから修正);https://www.kankou-gifu.jp/event/detail_914.html;2026-12-07
+event|21|郡上おどり|7,8,9|岐阜県観光連盟「郡上おどり」(7月11日〜9月5日);https://www.kankou-gifu.jp/event/detail_1157.html;2026-12-07
+# --- 22 静岡 ---
+event|22|浜松まつり|5|静岡新聞 アットエス(主催者提供)「浜松まつり」(毎年5月3〜5日);https://www.at-s.com/event/article/120388;2026-12-07
+event|22|清水みなと祭|8|静岡新聞 アットエス(主催者提供)「清水みなと祭り」(2026年は7月31日〜8月2日。花火は8月のため8月に修正);https://www.at-s.com/event/article/121809;2026-12-07
+# --- 23 愛知 ---
+event|23|豊橋鬼祭|2|愛知県公式観光サイト Aichi Now「豊橋鬼祭」(毎年2月10・11日);https://aichinow.pref.aichi.jp/events/detail/152/;2026-12-07
+event|23|名古屋まつり|10|名古屋市 報道発表「第72回名古屋まつりの実施について」(2026年10月17日・18日);https://www.city.nagoya.jp/houdou/3003942/3003948/3005243.html;2026-09-07
