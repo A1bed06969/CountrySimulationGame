@@ -2388,11 +2388,12 @@
    11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "北海道立総合研究機構 網走水試「ABミニレター」No.43(秋 9〜11月にサケの漁獲が多い)",
+   "url": "https://www.hro.or.jp/upload/34161/ABminiletter43.pdf",
+   "asOf": "2015-10-02"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-01-3",
@@ -2405,11 +2406,12 @@
    9
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ホクレン GREENWEB(7月から9月が旬の北海道産スイートコーン)",
+   "url": "https://www.hokuren.or.jp/_greenweb_/?post_type=photo&p=7144",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-02-1",
@@ -2419,14 +2421,15 @@
   "gi": null,
   "season": [
    10,
-   12
+   11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "青森県 りんご生産情報 第13号・第14号(ふじは10月下旬から、遅くとも11月15日までに収穫)",
+   "url": "https://www.pref.aomori.lg.jp/release/files/2026/81643.pdf",
+   "asOf": "2026-10-23"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-02-2",
@@ -2435,15 +2438,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   10,
+   9,
    12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "青森県産業技術センター 水産総合研究所 報告(大間では9月以降安定して漁獲)",
+   "url": "https://www.aomori-itc.or.jp/_files/00237574/15_kanri.pdf",
+   "asOf": "2023"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-03-1",
@@ -2453,14 +2457,15 @@
   "gi": null,
   "season": [
    3,
-   5
+   4
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岩手県水産技術センター 年報(岩手のワカメ養殖は3月から4月に限定して収穫)/岩手県「いわてお国自慢 わかめ」",
+   "url": "https://www2.suigi.pref.iwate.jp/works/20201009worksreport",
+   "asOf": "2020"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-03-2",
@@ -2470,14 +2475,15 @@
   "gi": null,
   "season": [
    6,
-   8
+   7
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "岩手県水産技術センター「ミニ知識/マボヤ」(最も身の厚くなる6〜7月が旬)",
+   "url": "https://www2.suigi.pref.iwate.jp/others/tips_ascidian",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-04-1",
@@ -2486,15 +2492,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   11,
-   3
+   10,
+   5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "宮城県「食材王国ぷれ宮夢みやぎ」(宮城県産カキは9月下旬から翌年5月までが主な出荷時期)",
+   "url": "https://premiya.pref.miyagi.jp/eat/index.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-04-2",
@@ -2503,15 +2510,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   6,
-   8
+   5,
+   9
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "宮城県 気仙沼地方振興事務所 水産漁港部だより(ホヤの生産は5月から9月、旬は初夏)",
+   "url": "https://www.pref.miyagi.jp/documents/16731/r6_july_seasquirt.pdf",
+   "asOf": "2024-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-05-1",
@@ -2521,14 +2529,15 @@
   "gi": null,
   "season": [
    10,
-   2
+   11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」きりたんぽ鍋(新米の収穫が終わると囲む。季節検索「秋」)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_6_akita.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-05-2",
@@ -2541,11 +2550,12 @@
    10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "秋田県 稲作指導指針(あきたこまちは成熟期が9月11日頃の早生品種)",
+   "url": "https://www.pref.akita.lg.jp/uploads/public/archive_0000010695_00/R3%E5%B9%B4%E5%BA%A6%E7%89%88%E7%A8%B2%E4%BD%9C%E6%8C%87%E9%87%9D.pdf",
+   "asOf": "2021-03"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-06-1",
@@ -2558,11 +2568,12 @@
    7
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "山形県「さくらんぼの話のタネ」(露地栽培の出荷は6月中下旬がピーク、県内では5月から7月中旬ごろまで)",
+   "url": "https://www.pref.yamagata.jp/140032/sangyo/nourinsuisangyou/nogyo/nousambutsu/sakurambo/tane.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-06-2",
@@ -2572,14 +2583,15 @@
   "gi": null,
   "season": [
    9,
-   11
+   12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「にっぽん伝統食図鑑」芋煮(秋から冬にかけてよく食べられる。毎年9月に日本一の芋煮会フェスティバル)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/imoni.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-06-3",
@@ -2592,11 +2604,12 @@
    12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "山形県 県政広報(JAてんどう ラ・フランスセンター、出荷時期は10月から12月)",
+   "url": "https://www.pref.yamagata.jp/documents/50003/ayumi202601_p01-16.pdf",
+   "asOf": "2026-01"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-07-1",
@@ -2606,14 +2619,15 @@
   "gi": null,
   "season": [
    7,
-   8
+   9
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福島県「ふくしまの園芸人 ふくしま産もも」(収穫・出荷時期 7月〜9月)",
+   "url": "https://www.pref.fukushima.lg.jp/w4/engeijin/peach/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-07-2",
@@ -2622,15 +2636,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   11,
-   12
+   10,
+   11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "会津若松観光ナビ「新そばまつり」(10月〜11月に会津各地で新そばまつり)",
+   "url": "https://www.aizukanko.com/feature/sobafes2024/sobafes2024",
+   "asOf": "2026"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-08-1",
@@ -2639,15 +2654,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   12,
-   2
+   11,
+   3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「にっぽん伝統食図鑑」干し芋(主な出荷時期は11〜3月中旬)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hosiimo.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-08-2",
@@ -2657,14 +2673,15 @@
   "gi": null,
   "season": [
    10,
-   2
+   12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "茨城県「いばらきの“野菜”特集!2025」(れんこん 出荷ピーク10月〜12月)",
+   "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/syun/20250825.html",
+   "asOf": "2025-08-25"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-08-3",
@@ -2677,11 +2694,12 @@
    12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "茨城県「秋 常陸秋そば」(茨城県で秋そばが一般に出回るのは11月頃から)",
+   "url": "https://www.pref.ibaraki.jp/bugai/koho/kenmin/shizenkeikanaki.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-09-1",
@@ -2690,15 +2708,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   12,
-   5
+   11,
+   6
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "栃木県 県民だより(とちおとめ 収穫時期 11月〜6月)",
+   "url": "https://www.pref.tochigi.lg.jp/c01/documents/kenmin350.pdf",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-09-2",
@@ -2711,11 +2730,12 @@
    8
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "栃木県「とちぎの園芸・農産・特産2024」(かんぴょうの収穫期は7〜8月頃)",
+   "url": "https://www.pref.tochigi.lg.jp/g05/documents/2024enngeinousan.pdf",
+   "asOf": "2024"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-10-1",
@@ -2725,14 +2745,15 @@
   "gi": null,
   "season": [
    11,
-   2
+   1
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "ぐんまアグリネット「ぐんま食材辞典 下仁田ねぎ」(出荷時期 11〜1月)",
+   "url": "https://aic.pref.gunma.jp/dictionary/%E4%B8%8B%E4%BB%81%E7%94%B0%E3%81%AD%E3%81%8E%EF%BC%88%E3%81%90%E3%82%93%E3%81%BE%E9%A3%9F%E6%9D%90%E8%BE%9E%E5%85%B8%EF%BC%89",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-10-2",
@@ -2741,15 +2762,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   6,
+   7,
    10
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "群馬県「群馬県の野菜生産について」(高品質な夏秋キャベツ 7〜10月出荷)",
+   "url": "https://www.pref.gunma.jp/06/f2210167.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-11-1",
@@ -2762,11 +2784,12 @@
    2
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "深谷市「深谷ねぎらいの日」(11月23日から2月下旬までを、深谷ねぎの一番おいしくなる時期「深谷ねぎ旬間」とする)",
+   "url": "https://www.city.fukaya.saitama.jp/soshiki/kyoudou/kyoudou/tanto/citypromotion/1542277784968.html",
+   "asOf": "2025"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-11-2",
@@ -2779,11 +2802,12 @@
    5
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "埼玉県 よくある質問(狭山茶の一番茶は5月、二番茶は7月)",
+   "url": "https://www.pref.saitama.lg.jp/a0904/yokuarusitumon.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-12-1",
@@ -2793,14 +2817,15 @@
   "gi": null,
   "season": [
    1,
-   3
+   2
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省 都道府県の概要 千葉県(なばなは南房総市・鋸南町・館山市などが主産地で1月から2月が旬)",
+   "url": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/todouhuken_gaiyou2025-12.pdf",
+   "asOf": "2025-12"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-12-2",
@@ -2810,14 +2835,15 @@
   "gi": null,
   "season": [
    8,
-   10
+   9
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "千葉県「旬鮮図鑑 日本一の千葉の梨」(千葉の梨は8月から9月が旬)",
+   "url": "https://www.pref.chiba.lg.jp/ryuhan/pbmgm/zukan/kajitsu/nashi.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-12-3",
@@ -2830,11 +2856,12 @@
    11
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」ゆで落花生(品種により9月〜11月下旬にかけて収穫)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/yude_rakkasei_chiba.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-13-1",
@@ -2843,15 +2870,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   6,
+   5,
    8
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」穴子寿司(晩春から夏が旬とされるあなごは東京湾でとれる魚)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_18_tokyo.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-13-2",
@@ -2860,15 +2888,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   11,
+   12,
    2
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "江戸川区「小松菜のルーツを知ろう!」(元々は冬場の野菜で「冬菜」とも呼ばれ、旬は冬場)",
+   "url": "https://www.city.edogawa.tokyo.jp/e032/shigotosangyo/jigyosha_oen/nogyo_suisan/hana_calendar/k/k_02.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-14-1",
@@ -2877,15 +2906,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   4,
+   3,
    12
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "農林水産省「うちの郷土料理」生しらす丼(漁期は3月11日〜12月31日。1月1日〜3月10日は禁漁期)",
+   "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/35_3_kanagawa.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-14-2",
@@ -2894,15 +2924,16 @@
   "kind": "food",
   "gi": null,
   "season": [
-   11,
-   1
+   12,
+   3
   ],
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "神奈川県 三浦半島地区事務所「ダイコン」(三浦ダイコンは契約栽培や直売などで12月から3月上旬まで販売)",
+   "url": "https://www.pref.kanagawa.jp/docs/kn3/cnt/f450003/p872830.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified",
+  "seasonStatus": "verified"
  },
  {
   "id": "sp-15-1",

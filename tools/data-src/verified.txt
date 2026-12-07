@@ -3,6 +3,7 @@
 # --- 1 北海道 ---
 event|1|さっぽろ雪まつり|2|北海道観光振興機構「さっぽろ雪まつり」(2026年2月4日〜11日);https://www.visit-hokkaido.jp/event/detail_11001.html;2026-02
 event|1|YOSAKOIソーラン祭り|6|YOSAKOIソーラン祭り公式サイト(第35回 6月10日〜14日);https://www.yosakoi-soran.jp/?p=5755;2026-01-13
+spec|1|とうもろこし|7-9|ホクレン GREENWEB(7月から9月が旬の北海道産スイートコーン);https://www.hokuren.or.jp/_greenweb_/?post_type=photo&p=7144;2026-12-07
 # --- 2 青森 ---
 event|2|弘前さくらまつり|4|JR東日本 note「弘前さくらまつり」(2026年は4月10日〜5月5日、弘前市提供);https://media.jreast.co.jp/articles/5510;2026-03-30
 event|2|青森ねぶた祭|8|国土交通省 観光庁 多言語解説文DB「青森ねぶた祭 概要」(毎年8月2日〜7日);https://www.mlit.go.jp/tagengo-db/common/001539188.docx;2026-12-07
@@ -144,3 +145,45 @@ event|47|那覇ハーリー|5|那覇市 記者発表資料「那覇ハーリー�
 event|47|沖縄全島エイサーまつり|8,9|星野リゾート ご当地ガイド「沖縄全島エイサーまつり」(旧盆明けの最初の週末。年により8〜9月);https://hoshinoresorts.com/jp/guide/area/kyushuokinawa/okinawa/okinawa-island/zentoeisa;2026-12-07
 event|47|那覇大綱挽|10|那覇市「那覇大綱挽まつり 実施計画」(10月);https://www.city.naha.okinawa.jp/_res/projects/default_project/_page_/001/008/790/1001_siryou01.pdf;2026-12-07
 event|47|首里城祭|11|琉球新報(沖縄美ら島財団)「首里城復興祭」(11月1日〜3日。いまは首里城復興祭として開催);https://ryukyushimpo.jp/prtimes/entry-4602770.html;2026-12-07
+# ===== 旬の特産品(spec|県ID|名前|旬の始め-終わり|出典) =====
+# --- 1 北海道 ---
+spec|1|鮭|9-11|北海道立総合研究機構 網走水試「ABミニレター」No.43(秋 9〜11月にサケの漁獲が多い);https://www.hro.or.jp/upload/34161/ABminiletter43.pdf;2015-10-02
+# --- 2 青森 ---
+spec|2|りんご|10-11|青森県 りんご生産情報 第13号・第14号(ふじは10月下旬から、遅くとも11月15日までに収穫);https://www.pref.aomori.lg.jp/release/files/2026/81643.pdf;2026-10-23
+spec|2|大間のマグロ|9-12|青森県産業技術センター 水産総合研究所 報告(大間では9月以降安定して漁獲);https://www.aomori-itc.or.jp/_files/00237574/15_kanri.pdf;2023
+# --- 3 岩手 / 4 宮城 ---
+spec|3|三陸のワカメ|3-4|岩手県水産技術センター 年報(岩手のワカメ養殖は3月から4月に限定して収穫)/岩手県「いわてお国自慢 わかめ」;https://www2.suigi.pref.iwate.jp/works/20201009worksreport;2020
+spec|3|ホヤ|6-7|岩手県水産技術センター「ミニ知識/マボヤ」(最も身の厚くなる6〜7月が旬);https://www2.suigi.pref.iwate.jp/others/tips_ascidian;2026-12-07
+spec|4|ホヤ|5-9|宮城県 気仙沼地方振興事務所 水産漁港部だより(ホヤの生産は5月から9月、旬は初夏);https://www.pref.miyagi.jp/documents/16731/r6_july_seasquirt.pdf;2024-07
+spec|5|きりたんぽ|10-11|農林水産省「うちの郷土料理」きりたんぽ鍋(新米の収穫が終わると囲む。季節検索「秋」);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_6_akita.html;2026-12-07
+spec|6|芋煮|9-12|農林水産省「にっぽん伝統食図鑑」芋煮(秋から冬にかけてよく食べられる。毎年9月に日本一の芋煮会フェスティバル);https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/imoni.html;2026-12-07
+spec|6|さくらんぼ|6-7|山形県「さくらんぼの話のタネ」(露地栽培の出荷は6月中下旬がピーク、県内では5月から7月中旬ごろまで);https://www.pref.yamagata.jp/140032/sangyo/nourinsuisangyou/nogyo/nousambutsu/sakurambo/tane.html;2026-12-07
+spec|6|ラ・フランス|10-12|山形県 県政広報(JAてんどう ラ・フランスセンター、出荷時期は10月から12月);https://www.pref.yamagata.jp/documents/50003/ayumi202601_p01-16.pdf;2026-01
+spec|4|牡蠣|10-5|宮城県「食材王国ぷれ宮夢みやぎ」(宮城県産カキは9月下旬から翌年5月までが主な出荷時期);https://premiya.pref.miyagi.jp/eat/index.html;2026-12-07
+spec|5|新米(あきたこまち)|9-10|秋田県 稲作指導指針(あきたこまちは成熟期が9月11日頃の早生品種);https://www.pref.akita.lg.jp/uploads/public/archive_0000010695_00/R3%E5%B9%B4%E5%BA%A6%E7%89%88%E7%A8%B2%E4%BD%9C%E6%8C%87%E9%87%9D.pdf;2021-03
+# --- 7 福島 ---
+spec|7|桃|7-9|福島県「ふくしまの園芸人 ふくしま産もも」(収穫・出荷時期 7月〜9月);https://www.pref.fukushima.lg.jp/w4/engeijin/peach/;2026-12-07
+spec|7|会津の新そば|10-11|会津若松観光ナビ「新そばまつり」(10月〜11月に会津各地で新そばまつり);https://www.aizukanko.com/feature/sobafes2024/sobafes2024;2026
+# --- 8 茨城 ---
+spec|8|干し芋|11-3|農林水産省「にっぽん伝統食図鑑」干し芋(主な出荷時期は11〜3月中旬);https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hosiimo.html;2026-12-07
+spec|8|レンコン|10-12|茨城県「いばらきの“野菜”特集!2025」(れんこん 出荷ピーク10月〜12月);https://www.pref.ibaraki.jp/bugai/koho/kenmin/syun/20250825.html;2025-08-25
+spec|8|常陸秋そば|11-12|茨城県「秋 常陸秋そば」(茨城県で秋そばが一般に出回るのは11月頃から);https://www.pref.ibaraki.jp/bugai/koho/kenmin/shizenkeikanaki.html;2026-12-07
+# --- 9 栃木 ---
+spec|9|いちご|11-6|栃木県 県民だより(とちおとめ 収穫時期 11月〜6月);https://www.pref.tochigi.lg.jp/c01/documents/kenmin350.pdf;2026-12-07
+spec|9|かんぴょう|7-8|栃木県「とちぎの園芸・農産・特産2024」(かんぴょうの収穫期は7〜8月頃);https://www.pref.tochigi.lg.jp/g05/documents/2024enngeinousan.pdf;2024
+# --- 10 群馬 ---
+spec|10|下仁田ねぎ|11-1|ぐんまアグリネット「ぐんま食材辞典 下仁田ねぎ」(出荷時期 11〜1月);https://aic.pref.gunma.jp/dictionary/%E4%B8%8B%E4%BB%81%E7%94%B0%E3%81%AD%E3%81%8E%EF%BC%88%E3%81%90%E3%82%93%E3%81%BE%E9%A3%9F%E6%9D%90%E8%BE%9E%E5%85%B8%EF%BC%89;2026-12-07
+spec|10|嬬恋キャベツ|7-10|群馬県「群馬県の野菜生産について」(高品質な夏秋キャベツ 7〜10月出荷);https://www.pref.gunma.jp/06/f2210167.html;2026-12-07
+# --- 11 埼玉 ---
+spec|11|深谷ねぎ|11-2|深谷市「深谷ねぎらいの日」(11月23日から2月下旬までを、深谷ねぎの一番おいしくなる時期「深谷ねぎ旬間」とする);https://www.city.fukaya.saitama.jp/soshiki/kyoudou/kyoudou/tanto/citypromotion/1542277784968.html;2025
+spec|11|狭山茶の新茶|5-5|埼玉県 よくある質問(狭山茶の一番茶は5月、二番茶は7月);https://www.pref.saitama.lg.jp/a0904/yokuarusitumon.html;2026-12-07
+# --- 12 千葉 ---
+spec|12|南房総の菜の花|1-2|農林水産省 都道府県の概要 千葉県(なばなは南房総市・鋸南町・館山市などが主産地で1月から2月が旬);https://www.maff.go.jp/j/kanbo/tiho/15sonota/todouhuken_gaiyou2025-12.pdf;2025-12
+spec|12|梨|8-9|千葉県「旬鮮図鑑 日本一の千葉の梨」(千葉の梨は8月から9月が旬);https://www.pref.chiba.lg.jp/ryuhan/pbmgm/zukan/kajitsu/nashi.html;2026-12-07
+spec|12|落花生|9-11|農林水産省「うちの郷土料理」ゆで落花生(品種により9月〜11月下旬にかけて収穫);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/yude_rakkasei_chiba.html;2026-12-07
+# --- 13 東京 ---
+spec|13|江戸前の穴子|5-8|農林水産省「うちの郷土料理」穴子寿司(晩春から夏が旬とされるあなごは東京湾でとれる魚);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_18_tokyo.html;2026-12-07
+spec|13|小松菜|12-2|江戸川区「小松菜のルーツを知ろう!」(元々は冬場の野菜で「冬菜」とも呼ばれ、旬は冬場);https://www.city.edogawa.tokyo.jp/e032/shigotosangyo/jigyosha_oen/nogyo_suisan/hana_calendar/k/k_02.html;2026-12-07
+# --- 14 神奈川 ---
+spec|14|湘南のしらす|3-12|農林水産省「うちの郷土料理」生しらす丼(漁期は3月11日〜12月31日。1月1日〜3月10日は禁漁期);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/35_3_kanagawa.html;2026-12-07
+spec|14|三浦大根|12-3|神奈川県 三浦半島地区事務所「ダイコン」(三浦ダイコンは契約栽培や直売などで12月から3月上旬まで販売);https://www.pref.kanagawa.jp/docs/kn3/cnt/f450003/p872830.html;2026-12-07
