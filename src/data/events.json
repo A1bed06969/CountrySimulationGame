@@ -1005,15 +1005,15 @@
   "months": [
    5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "宮城県 仙台地域の観光イベント情報(2026年5月16日・17日)",
+   "url": "https://www.pref.miyagi.jp/documents/64911/event-2026-may.pdf",
+   "asOf": "2026-05"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-04-2",
@@ -1023,15 +1023,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "国土交通省 観光庁 多言語解説文DB「仙台七夕まつり」(毎年8月6日〜8日)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001543361.docx",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-05-1",
@@ -1041,15 +1041,15 @@
   "months": [
    2
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "Japan Travel Guide(施設の公式確認済み)「なまはげ柴灯まつり」(2月第2土曜を含む金・土・日)",
+   "url": "https://www.gltjp.com/ja/directory/item/16495/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-05-2",
@@ -1059,15 +1059,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "Japan Travel Guide(施設の公式確認済み)「秋田竿燈まつり」(毎年8月3日〜6日)",
+   "url": "https://www.gltjp.com/ja/directory/item/12478/",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-05-3",
@@ -1077,15 +1077,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "東北観光推進機構「全国花火競技大会 大曲の花火」(毎年8月最終土曜日)",
+   "url": "https://www.tohokukanko.jp/festivals/detail_10050.html",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-06-1",
@@ -1095,15 +1095,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "日本政府観光局(JNTO)「山形花笠まつり」(8月5日〜7日)",
+   "url": "https://www.japan.travel/tw/spot/476",
+   "asOf": "2026-12-07"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-07-1",
@@ -1111,17 +1111,17 @@
   "name": "相馬野馬追",
   "kind": "festival",
   "months": [
-   7
+   5
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "共同通信(熊本日日新聞掲載)「相馬野馬追、武者が出陣式」(2026年は5月23日開幕。試作版の7月から修正)",
+   "url": "https://kumanichi.com/articles/1994322",
+   "asOf": "2026-05-23"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-07-2",
@@ -1131,15 +1131,15 @@
   "months": [
    8
   ],
-  "monthStatus": "draft",
+  "monthStatus": "verified",
   "heritage": null,
   "createdBy": "builtin",
   "source": {
-   "title": "試作版の下書き(一般的な知識から作成。出典の確認が必要)",
-   "url": "",
-   "asOf": "2026-12-06"
+   "title": "福島市 記者発表資料(2026年8月7日〜9日)",
+   "url": "https://www.city.fukushima.fukushima.jp/material/files/group/1/kaiken2026052903.pdf",
+   "asOf": "2026-05-29"
   },
-  "status": "draft"
+  "status": "verified"
  },
  {
   "id": "ev-08-1",

@@ -9,3 +9,15 @@ event|2|青森ねぶた祭|8|国土交通省 観光庁 多言語解説文DB「�
 # --- 3 岩手 ---
 event|3|平泉の藤原まつり|5|岩手県 束稲山麓地域イベントカレンダー(春の藤原まつり 5/1〜5/5);https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/074/689/ibento.pdf;2024
 event|3|盛岡さんさ踊り|8|盛岡市 報道発表「第49回盛岡さんさ踊りの開催について」(8月1日〜4日);https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/056/053/260731kanko.pdf;2026-07-31
+# --- 4 宮城 ---
+event|4|仙台青葉まつり|5|宮城県 仙台地域の観光イベント情報(2026年5月16日・17日);https://www.pref.miyagi.jp/documents/64911/event-2026-may.pdf;2026-05
+event|4|仙台七夕まつり|8|国土交通省 観光庁 多言語解説文DB「仙台七夕まつり」(毎年8月6日〜8日);https://www.mlit.go.jp/tagengo-db/common/001543361.docx;2026-12-07
+# --- 5 秋田 ---
+event|5|なまはげ柴灯まつり|2|Japan Travel Guide(施設の公式確認済み)「なまはげ柴灯まつり」(2月第2土曜を含む金・土・日);https://www.gltjp.com/ja/directory/item/16495/;2026-12-07
+event|5|秋田竿燈まつり|8|Japan Travel Guide(施設の公式確認済み)「秋田竿燈まつり」(毎年8月3日〜6日);https://www.gltjp.com/ja/directory/item/12478/;2026-12-07
+event|5|大曲の花火|8|東北観光推進機構「全国花火競技大会 大曲の花火」(毎年8月最終土曜日);https://www.tohokukanko.jp/festivals/detail_10050.html;2026-12-07
+# --- 6 山形 ---
+event|6|山形花笠まつり|8|日本政府観光局(JNTO)「山形花笠まつり」(8月5日〜7日);https://www.japan.travel/tw/spot/476;2026-12-07
+# --- 7 福島 ---
+event|7|相馬野馬追|5|共同通信(熊本日日新聞掲載)「相馬野馬追、武者が出陣式」(2026年は5月23日開幕。試作版の7月から修正);https://kumanichi.com/articles/1994322;2026-05-23
+event|7|福島わらじまつり|8|福島市 記者発表資料(2026年8月7日〜9日);https://www.city.fukushima.fukushima.jp/material/files/group/1/kaiken2026052903.pdf;2026-05-29
