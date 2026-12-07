@@ -14,6 +14,7 @@ import { changeIndFocus } from '../game/industry';
 import { jobBookHTML } from './industry';
 import { hire, dismiss } from '../game/experts';
 import { expertsHTML } from './experts';
+import { newsSheetHTML } from './trends';
 
 export function route(){
   if(!S){renderStart();return;}
@@ -46,6 +47,7 @@ app.addEventListener('click',ev=>{
   if(d.term){showTerm(d.term);return;}
   if(d.nav==='gloss'){showGloss();return;}
   if(d.nav==='hist'){showHist();return;}
+  if(d.nav==='news'){openSheet('ニュースとトレンド',newsSheetHTML());return;}
   if(d.nav==='experts'){openSheet('専門家と発見',expertsHTML());return;}
   if(d.nav==='jobs'){openSheet('産業と職業の図鑑',jobBookHTML());return;}
   if(d.nav==='book'){openSheet('文化財図鑑',bookHTML());return;}

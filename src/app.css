@@ -229,3 +229,13 @@ ul.book .sub{font-size:12px}
 .pred{margin:4px 0;font-weight:700}
 .exfield{margin-bottom:10px}
 button.small{min-height:36px;padding:4px 14px;font-size:14px}
+/* ニュースとトレンド(フェーズ5) */
+.news{list-style:none;padding:0;margin:6px 0}
+.news li{padding:6px 0;border-bottom:1px solid var(--rule);font-size:14px;line-height:1.5}
+.ncat{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:var(--rule);margin-right:6px}
+.trend{border:1px solid var(--rule);border-radius:8px;padding:8px 10px;margin:8px 0;background:var(--card)}
+.tlife{display:flex;flex-wrap:wrap;align-items:center;gap:2px;font-size:12px;margin:4px 0}
+.tlife span{padding:1px 5px;border-radius:4px;opacity:.5}
+.tlife span.past{opacity:.75}
+.tlife span.now{opacity:1;background:var(--indigo);color:#fff;font-weight:600}
+.tlife i{font-style:normal;opacity:.4}

@@ -25,6 +25,7 @@ export function topBar(){
   return `<div class="bar-top"><span class="brand">国づくり</span><div class="tools">
     <button class="tbtn" data-nav="gloss">用語 ${Object.keys(S.seen).length}/${Object.keys(TERMS).length}</button>
     <button class="tbtn" data-nav="book">図鑑 ${foundCount()}/${LANDMARKS.length}</button>
+    <button class="tbtn" data-nav="news">ニュース</button>
     <button class="tbtn" data-nav="experts">専門家</button>
     <button class="tbtn" data-nav="jobs">職業 ${jobCount()}</button>
     <button class="tbtn" data-nav="hist">年表</button>

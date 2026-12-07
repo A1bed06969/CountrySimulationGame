@@ -3,6 +3,7 @@ import data from '../data/industries.json';
 import prefIndJson from '../data/pref-industry.json';
 import { S } from './core';
 import type { Source, Status } from './culture';
+import { trendMultiplier } from './trends';
 
 export interface Industry { id: string; name: string; group: 1 | 2 | 3 | 4; growthWeight: number; unlockYear: number; summary: string }
 export interface Job { id: string; industry: string; name: string; unlockAt: number; summary: string }
@@ -67,7 +68,7 @@ export function industryMonth(L: string[]) {
   const before = new Set(Object.keys(seen));
   for (const i of INDUSTRIES) {
     const lv = indFocusOf(i.id), d = devOf(i.id);
-    if (lv && isUnlocked(i)) devs()[i.id] = Math.min(100, d + DEV_PER_LEVEL * lv);
+    if (lv && isUnlocked(i)) devs()[i.id] = Math.min(100, d + DEV_PER_LEVEL * lv * trendMultiplier(i.id));
     else if (d > DEV_BASE) devs()[i.id] = Math.max(DEV_BASE, d - 0.1);
   }
   const fresh = unlockedJobs().filter((j) => !before.has(j.id));

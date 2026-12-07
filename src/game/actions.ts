@@ -2,6 +2,7 @@
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { GENS, clamp, r1, S, ratio, growthWith, approval, bump } from '../game/core';
 import { LANDMARKS, siteState, survey, stars, SURVEY_COST, PROTECT_COST } from './sites';
+import { topTrend, trendDef, boostTrend, BOOST_COST, genName } from './trends';
 import { DISCOVERIES, discovered, hiredIn, surveyDiscovery, regionName } from './experts';
 import { PREF } from '../data/prefectures';
 
@@ -33,6 +34,10 @@ export const ACTIONS={
       if(dv){L.push(`専門家が「${dv.name}」(${regionName(dv.region)}地方・${stars(dv.rarity)})を発見しました! ${dv.summary} 図鑑に登録されました。`);return;}
       const f=survey(S.selPref);
       L.push(f?`調査団が「${f.name}」(${PREF[f.prefId-1].n}・${stars(f.rarity)})を見つけました。図鑑に登録されました。保護すると、国民の満足度が少し上がります。`:'調査を行いましたが、今回は新しい発見はありませんでした。');}},
+  boost:{name:'流行を後押しする',cat:'culture',short:'いちばん勢いのあるブームを長引かせる',meta:'費用 0.2兆円(国債) ・ トレンドがあるときだけ',
+    can:()=>!!topTrend(),whyNot:()=>'いまは目立つ流行がありません。',
+    detail:()=>{const a=topTrend();if(!a)return '';const d=trendDef(a.id);return `いま勢いのある「${d.name}」をキャンペーンで後押しします。ブームのピークが3か月のび、関係する産業が少し発展し、${genName(d.gen)}の満足度が少し上がります。`;},
+    run(e,L,c){c.oneOff+=BOOST_COST;boostTrend(L);}},
   wait:{name:'様子を見る',cat:'neutral',short:'何もせず、状況を見守る',meta:'費用なし',
     can:()=>true,whyNot:()=>'',
     detail:()=>'今月は何もしません。数字の動きを見守るのも、大切な判断です。',
@@ -46,7 +51,7 @@ export const ACTIONS={
     detail:()=>'国の資産を売って8兆円を得て、借金の返済にあてます。1回限りの収入で、全世代の満足度は少し下がります。',
     run(e,L,c){c.oneOff-=8;S.lastSale=S.t;GENS.forEach(k=>bump(k,-2));L.push('国の資産を売却し、8兆円を借金の返済にあてました。一度きりの手立てです。');}}
 };
-export const MAIN_ACTIONS=['talk','stim','child','care','admin','survey','wait'];
+export const MAIN_ACTIONS=['talk','stim','child','care','admin','survey','boost','wait'];
 export const EMERG_ACTIONS=['tax','sale'];
 
 export function hintAction(){

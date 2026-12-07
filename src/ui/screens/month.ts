@@ -12,6 +12,7 @@ import { mapCardHTML } from '../../ui/map';
 import { renderActions } from '../../ui/screens/result';
 import { industrySettingsHTML } from '../industry';
 import { briefingHTML } from '../experts';
+import { newsSectionHTML } from '../trends';
 
 export function faceOf(k){
   if(!S.face)S.face={};
@@ -92,6 +93,7 @@ export function renderMonth(){
   <section><h3>国民の様子</h3>${approvalBlock()}<div style="margin-top:12px">${genRows()}<p class="sub">満足度${ti('satisfaction')} と 影響力${ti('influence')}</p></div>
     <div class="voices">${GENS.slice().reverse().map(k=>`<div class="voice"><b>${C.gen[k]}の声</b>「${voice(k,T)}」</div>`).join('')}</div></section>
   <section><h3>国の財政</h3>${financeStats()}</section>
+  ${newsSectionHTML()}
   ${briefingHTML()}
   <section>${settingsHTML()}</section>
   <section><h3>今月の一手</h3><p class="sub" style="margin-bottom:6px">設定のあとに、1か月に1つだけ「一手」を打てます。選ぶと詳しい内容が出ます。</p><div id="actions"></div></section>
