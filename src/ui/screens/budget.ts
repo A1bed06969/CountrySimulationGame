@@ -3,6 +3,7 @@
 import { C, GENS, S, socialNeed, limits, ratio, targets } from '../../game/core';
 import { ico } from '../../ui/scene';
 import { budgetCalc } from '../../game/turn';
+import { localTotal } from '../../game/detail';
 import { app, $, fmt, pct, ti, topBar } from '../../ui/core';
 
 export function budgetRowHTML(k){
@@ -24,7 +25,7 @@ export function renderBudget(){
   <section><h3>使い道を配分する</h3>${['social','public','edu','child'].map(budgetRowHTML).join('')}</section>
   <section class="fixed"><h3>動かせない支出</h3>
     <div class="brow"><span class="bn">${ico("debt")}国債費(利払い)${ti('interest')}<span class="bsub">金利 <span id="F-rate"></span>${ti('rate')}</span></span><output id="F-int" class="tabular"></output></div>
-    <div class="brow"><span class="bn">${ico("local")}地方交付税${ti('local')}</span><output class="tabular">${fmt(C.fixed.local)}兆円</output></div>
+    <div class="brow"><span class="bn">${ico("local")}地方交付税${ti('local')}</span><output class="tabular">${fmt(localTotal())}兆円</output></div>
     <div class="brow"><span class="bn">${ico("defense")}防衛${ti('defense')}<span class="bsub">段階5で調整できるようになります</span></span><output class="tabular">${fmt(C.fixed.defense)}兆円</output></div>
     <div class="brow"><span class="bn"><span class="ico" style="background:none" aria-hidden="true"></span>その他の行政経費${ti('other')}</span><output class="tabular">${fmt(S.other)}兆円</output></div></section>
   <section><h3>国民の反応の見込み</h3><p class="sub" style="margin-bottom:6px">この配分を続けたとき、満足度がどちらに向かうかの傾向です。${ti('satisfaction')}</p><div class="react" id="react"></div></section>

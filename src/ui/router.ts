@@ -15,6 +15,7 @@ import { jobBookHTML } from './industry';
 import { hire, dismiss } from '../game/experts';
 import { expertsHTML } from './experts';
 import { newsSheetHTML } from './trends';
+import { setDetail, changeLocalTotal, setLocalPolicy } from '../game/detail';
 import { plansSheetHTML, setPlanTab, draft } from './plans';
 import { planEvent, cancelEvent, startProject, cancelProject } from '../game/plans';
 
@@ -43,6 +44,9 @@ app.addEventListener('click',ev=>{
   if(d.mfocus){changeFocus(S.focusSel,Number(d.d));refreshMonth();return;}
   if(d.ifocus){changeIndFocus(d.ifocus,Number(d.d));refreshMonth();return;}
   if(d.ipick){S.indSel=d.ipick;refreshMonth();return;}
+  if(d.mode){const notes=setDetail(d.mode==='detail');if(notes.length)S.notices.push(`かんたんモードに戻しました。${notes.includes('focus')||notes.includes('indFocus')?'3段階を超えていた支援は3段階にしました。':''}${notes.includes('local')?'地方交付税は標準(18兆円・財政の弱い県に厚く)に戻しました。':''}`);refreshMonth();save();return;}
+  if(d.ltot){changeLocalTotal(Number(d.ltot));refreshMonth();return;}
+  if(d.lpol){setLocalPolicy(d.lpol);refreshMonth();return;}
   if(d.fpick){S.focusSel=Number(d.fpick);refreshMonth();return;}
   if(d.view){S.view=d.view;refreshMap();return;}
   if(d.mode){S.mapMode=d.mode;refreshMap();return;}

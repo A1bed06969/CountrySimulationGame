@@ -4,6 +4,7 @@ import prefIndJson from '../data/pref-industry.json';
 import { S } from './core';
 import type { Source, Status } from './culture';
 import { trendMultiplier } from './trends';
+import { maxLevel } from './detail';
 
 export interface Industry { id: string; name: string; group: 1 | 2 | 3 | 4; growthWeight: number; unlockYear: number; summary: string }
 export interface Job { id: string; industry: string; name: string; unlockAt: number; summary: string }
@@ -32,7 +33,7 @@ export const unlockedIndustries = () => INDUSTRIES.filter(isUnlocked);
 export function changeIndFocus(id: string, d: number) {
   const i = INDUSTRIES.find((x) => x.id === id);
   if (!i || !isUnlocked(i)) return;
-  const v = Math.max(0, Math.min(3, indFocusOf(id) + d));
+  const v = Math.max(0, Math.min(maxLevel(), indFocusOf(id) + d));
   if (v) focus()[id] = v; else delete focus()[id];
 }
 

@@ -255,3 +255,10 @@ button.small{min-height:36px;padding:4px 14px;font-size:14px}
 .pbar i{display:block;height:100%;background:var(--indigo)}
 .plsum{list-style:none;padding:0;margin:6px 0}
 .plsum li{padding:4px 0;font-size:14px}
+/* 詳細モード(フェーズ7) */
+.modetg{display:flex;gap:0;margin:8px 0 4px;border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.modetg button{flex:1;padding:8px;border:0;background:var(--card);font:inherit}
+.modetg button.on{background:var(--indigo);color:#fff}
+.lpol{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.lpol button{text-align:left;padding:8px 10px;border:1px solid var(--rule);border-radius:8px;background:var(--card);font:inherit}
+.lpol button.on{border-color:var(--indigo);box-shadow:inset 3px 0 0 var(--indigo);font-weight:600}

@@ -12,6 +12,8 @@ import { mapCardHTML } from '../../ui/map';
 import { renderActions } from '../../ui/screens/result';
 import { industrySettingsHTML } from '../industry';
 import { briefingHTML } from '../experts';
+import { modeToggleHTML, localSettingsHTML } from '../detail';
+import { maxLevel } from '../../game/detail';
 import { newsSectionHTML } from '../trends';
 import { plansSummaryHTML } from '../plans';
 
@@ -70,16 +72,18 @@ export function settingsHTML(){
   const chips=Object.keys(f).map(id=>`<button data-fpick="${id}">${PREF[id-1].n} Lv${f[id]}</button>`).join('');
   return `<details class="settings" open><summary><h3 style="display:inline">今月の設定</h3></summary>
   <p class="sub">触らなくても先に進めます。変えた設定は、来月以降も続きます。</p>
+  ${modeToggleHTML()}
   <h4>予算の調整(年度の途中でも変えられます)</h4>${['social','public','edu','child'].map(row).join('')}
   <h4>税負担</h4><div class="brow"><div class="bl"><span class="bn">${ico('tax')}税収 ÷ GDP${ti('tax')}</span><span class="bsub">基準より ${d>=0?'+':''}${fmt(d,1)}% ・ 0.5%で年約${fmt(S.gdp*0.005)}兆円</span></div>
     <div class="stp"><button data-mtax="1" data-d="-0.5" aria-label="税負担を減らす">−</button><output class="tabular">${fmt(S.taxRate*100,1)}%</output><button data-mtax="1" data-d="0.5" aria-label="税負担を増やす">＋</button></div></div>
   <p class="sub">上げると収入が増えますが、満足度と成長が下がります。下げると逆に動きます。</p>
   <h4>県への重点支援</h4>
   <select class="pfsel" id="fsel" aria-label="支援する都道府県を選ぶ"><option value="">都道府県を選ぶ…</option>${PREF.map(p=>`<option value="${p.id}" ${sel===p.id?'selected':''}>${p.n}${f[p.id]?` (支援Lv${f[p.id]})`:''}</option>`).join('')}</select>
-  ${sel?`<div class="brow"><div class="bl"><span class="bn">${PREF[sel-1].n}</span><span class="bsub">1段階ごとに年0.25兆円。最大3段階</span></div>
-    <div class="stp"><button data-mfocus="1" data-d="-1" ${lv<=0?'disabled':''} aria-label="支援を減らす">−</button><output class="tabular">Lv${lv}</output><button data-mfocus="1" data-d="1" ${lv>=3?'disabled':''} aria-label="支援を増やす">＋</button></div></div>`:''}
+  ${sel?`<div class="brow"><div class="bl"><span class="bn">${PREF[sel-1].n}</span><span class="bsub">1段階ごとに年0.25兆円。最大${maxLevel()}段階</span></div>
+    <div class="stp"><button data-mfocus="1" data-d="-1" ${lv<=0?'disabled':''} aria-label="支援を減らす">−</button><output class="tabular">Lv${lv}</output><button data-mfocus="1" data-d="1" ${lv>=maxLevel()?'disabled':''} aria-label="支援を増やす">＋</button></div></div>`:''}
   ${chips?`<div class="pfhint">${chips}</div>`:''}
   ${industrySettingsHTML()}
+  ${localSettingsHTML()}
   <h4>外交・日銀・イベント</h4><p class="sub">この設定は、国の運営に慣れてから順に開放されます。(開発中)</p>
   <p class="setsum">いまの設定だと、年間で<b>${B.deficit>=0?'赤字':'黒字'} ${fmt(Math.abs(B.deficit))}兆円</b>、1年後の借金/GDPは<b>${pct(B.endRatio)}%</b>の見込みです。</p></details>`;
 }
