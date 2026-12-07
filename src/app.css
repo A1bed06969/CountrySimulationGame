@@ -222,3 +222,10 @@ ul.book .sub{font-size:12px}
 .indhead .tabular{margin-left:auto}
 .share3{display:flex;height:10px;border-radius:5px;overflow:hidden;margin:6px 0}
 .share3 .s1{background:var(--good)}.share3 .s2{background:var(--warn)}.share3 .s3{background:var(--indigo)}
+/* 専門家と発見(フェーズ4) */
+.brief,.excard{border:1px solid var(--rule);border-radius:8px;padding:8px 10px;margin:8px 0;background:var(--card)}
+.excard.on{border-color:var(--indigo);box-shadow:inset 3px 0 0 var(--indigo)}
+.bhead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.pred{margin:4px 0;font-weight:700}
+.exfield{margin-bottom:10px}
+button.small{min-height:36px;padding:4px 14px;font-size:14px}

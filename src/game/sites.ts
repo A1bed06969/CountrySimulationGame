@@ -3,6 +3,7 @@ import landmarksJson from '../data/landmarks.json';
 import { S, rng } from './core';
 import { PREF } from '../data/prefectures';
 import type { Source, Status } from './culture';
+import { cultureBoost, hiredIn } from './experts';
 
 export type Rarity = 'COMMON' | 'UNCOMMON' | 'RARE' | 'EPIC' | 'LEGENDARY';
 export interface Landmark {
@@ -38,7 +39,7 @@ export const protectedIds = () => Object.entries(st()).filter(([, v]) => v === '
 export function siteCost(): number { return protectedIds().length * PROTECT_COST; }
 
 /** 保護している遺産による、全世代の満足度の上乗せ(最大4) */
-export function heritageBonus(): number { return Math.min(4, protectedIds().length * 0.5); }
+export function heritageBonus(): number { return Math.min(4, protectedIds().length * 0.5 * cultureBoost()); }
 
 /** 県ごとの満足度の上乗せ(保護している遺産がある県) */
 export function prefHeritageBonus(prefId: number): number {
@@ -55,7 +56,7 @@ export function survey(prefId?: number | null): Landmark | null {
   const region = prefId ? PREF[prefId - 1].r : null;
   const inRegion = region === null ? [] : left.filter((l) => [l.prefId, ...l.alsoPrefIds].some((id) => PREF[id - 1].r === region));
   const pool = inRegion.length ? inRegion : left;
-  if (rng() >= SURVEY_CHANCE) return null;
+  if (rng() >= SURVEY_CHANCE + (hiredIn('archaeology') ? 0.1 : 0)) return null;
   const total = pool.reduce((a, l) => a + RARITY_INFO[l.rarity].weight, 0);
   let x = rng() * total;
   for (const l of pool) {

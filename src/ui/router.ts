@@ -12,6 +12,8 @@ import { LANDMARKS, setProtected } from '../game/sites';
 import { siteDetailHTML, bookHTML } from './sites';
 import { changeIndFocus } from '../game/industry';
 import { jobBookHTML } from './industry';
+import { hire, dismiss } from '../game/experts';
+import { expertsHTML } from './experts';
 
 export function route(){
   if(!S){renderStart();return;}
@@ -44,6 +46,7 @@ app.addEventListener('click',ev=>{
   if(d.term){showTerm(d.term);return;}
   if(d.nav==='gloss'){showGloss();return;}
   if(d.nav==='hist'){showHist();return;}
+  if(d.nav==='experts'){openSheet('専門家と発見',expertsHTML());return;}
   if(d.nav==='jobs'){openSheet('産業と職業の図鑑',jobBookHTML());return;}
   if(d.nav==='book'){openSheet('文化財図鑑',bookHTML());return;}
   if(d.nav==='hint'){S.hints=!S.hints;const keep=window.scrollY;route();window.scrollTo(0,keep);save();return;}
@@ -64,6 +67,9 @@ app.addEventListener('click',ev=>{
 });
 sheet.addEventListener('click',ev=>{
   if(ev.target.dataset&&ev.target.dataset.close){closeSheet();return;}
+  const hb=ev.target.closest('[data-hire],[data-dismiss]');
+  if(hb){if(hb.dataset.hire)hire(hb.dataset.hire);else dismiss(hb.dataset.dismiss);save();const keep=sheet.querySelector('.panel')?.scrollTop||0;openSheet('専門家と発見',expertsHTML());const pn=sheet.querySelector('.panel');if(pn)pn.scrollTop=keep;
+    if(S.screen==='month'){const k=window.scrollY;route();window.scrollTo(0,k);}return;}
   const pr=ev.target.closest('[data-protect]');
   if(pr){const id=pr.dataset.protect;setProtected(id,pr.dataset.on==='1');save();
     const l=LANDMARKS.find(x=>x.id===id);openSheet(l.name,siteDetailHTML(id));

@@ -1,0 +1,48 @@
+{
+ "_note": "専門家と発見物はゲーム用の架空の内容です(実在の人物・新種・遺跡ではありません)。fiction: true のデータは出典の検査の対象外。",
+ "fiction": true,
+ "fields": [
+  {"id":"economy","name":"経済","does":"来月の景気(GDPが伸びるか)を予測し、財政の助言をします。"},
+  {"id":"medical","name":"医療","does":"来月の高齢者の満足度を予測し、社会保障の助言をします。"},
+  {"id":"culture","name":"文化","does":"来月の支持率を予測し、行事や文化財の助言をします。保護した文化財の効果が少し上がります。"},
+  {"id":"agri","name":"農業","does":"農業の助言をします。雇っているあいだ、農業の発展度が毎月少し伸びます。"},
+  {"id":"archaeology","name":"考古学","does":"調査のときに遺跡を見つけられるようになり、文化財も見つけやすくなります。"},
+  {"id":"biology","name":"生物","does":"調査のときに新種の生き物を見つけられるようになります。"}
+ ],
+ "experts": [
+  {"id":"ex-eco-1","field":"economy","name":"早瀬 ミナト","title":"若手エコノミスト","accuracy":0.6,"cost":0.06,"quote":"数字の動きは、まず毎月の変化から見ます。"},
+  {"id":"ex-eco-2","field":"economy","name":"大河内 ソウイチ","title":"ベテラン経済学者","accuracy":0.85,"cost":0.12,"quote":"景気は波です。波の向きを読むのが仕事です。"},
+  {"id":"ex-med-1","field":"medical","name":"小野寺 ハルカ","title":"病院の若手医師","accuracy":0.6,"cost":0.06,"quote":"現場の声を、数字にして届けます。"},
+  {"id":"ex-med-2","field":"medical","name":"葛城 シズエ","title":"医療政策の研究者","accuracy":0.85,"cost":0.12,"quote":"高齢化の時代こそ、医療と介護の備えが大切です。"},
+  {"id":"ex-cul-1","field":"culture","name":"三浦 カナデ","title":"地域文化のライター","accuracy":0.6,"cost":0.06,"quote":"祭りの熱気は、人の気持ちを映します。"},
+  {"id":"ex-cul-2","field":"culture","name":"伊吹 ゲンサイ","title":"民俗学者","accuracy":0.85,"cost":0.12,"quote":"文化を守ることは、暮らしの誇りを守ることです。"},
+  {"id":"ex-agr-1","field":"agri","name":"田島 ミノリ","title":"農業の若手研究員","accuracy":0.6,"cost":0.06,"quote":"土と天気と、ドローンのデータを見ています。"},
+  {"id":"ex-agr-2","field":"agri","name":"稲村 ゴロウ","title":"農業試験場の元場長","accuracy":0.85,"cost":0.12,"quote":"良い作物は、良い土から。"},
+  {"id":"ex-arc-1","field":"archaeology","name":"砂川 アオイ","title":"発掘調査員","accuracy":0.6,"cost":0.06,"quote":"地面の下には、まだ知らない歴史が眠っています。"},
+  {"id":"ex-arc-2","field":"archaeology","name":"古賀 ハクト","title":"考古学の教授","accuracy":0.85,"cost":0.12,"quote":"土の色が変わる場所に、人の暮らしの跡があります。"},
+  {"id":"ex-bio-1","field":"biology","name":"森下 コハル","title":"生き物調査の学生研究者","accuracy":0.6,"cost":0.06,"quote":"小さな虫にも、大きな発見があります。"},
+  {"id":"ex-bio-2","field":"biology","name":"鷺沼 リンタロウ","title":"博物館の学芸員","accuracy":0.85,"cost":0.12,"quote":"森と海は、まだ名前のない生き物でいっぱいです。"}
+ ],
+ "discoveries": [
+  {"id":"dv-r1","field":"archaeology","region":0,"name":"オホーツク沿岸の竪穴住居跡","rarity":"UNCOMMON","summary":"海辺の暮らしの跡が見つかった。"},
+  {"id":"dv-r2","field":"archaeology","region":1,"name":"山あいの縄文の集落跡","rarity":"RARE","summary":"大きな柱の穴と土器が並んで出てきた。"},
+  {"id":"dv-r3","field":"archaeology","region":2,"name":"台地の古墳と埴輪","rarity":"UNCOMMON","summary":"馬の形をした埴輪がほぼ完全な形で見つかった。"},
+  {"id":"dv-r4","field":"archaeology","region":3,"name":"峠道の古い関所跡","rarity":"COMMON","summary":"旅人を調べた建物の礎石が出てきた。"},
+  {"id":"dv-r5","field":"archaeology","region":4,"name":"古い都の木簡","rarity":"EPIC","summary":"役人が荷物の中身を書いた木の札が見つかった。"},
+  {"id":"dv-r6","field":"archaeology","region":5,"name":"たたら製鉄の炉の跡","rarity":"RARE","summary":"鉄をつくった炉の底が残っていた。"},
+  {"id":"dv-r7","field":"archaeology","region":6,"name":"海の交易の船着き場跡","rarity":"UNCOMMON","summary":"石を積んだ船着き場が見つかった。"},
+  {"id":"dv-r8","field":"archaeology","region":7,"name":"大陸との交流を示す銅鏡","rarity":"EPIC","summary":"海の向こうから運ばれた鏡が出てきた。"},
+  {"id":"dv-r9","field":"archaeology","region":8,"name":"海辺の貝塚と貝の装飾品","rarity":"RARE","summary":"きれいな貝で作った腕輪が見つかった。"},
+  {"id":"dv-r10","field":"archaeology","region":4,"name":"幻の宮殿の柱跡","rarity":"LEGENDARY","summary":"巨大な柱が並ぶ、記録にない建物の跡が見つかった。"},
+  {"id":"dv-b1","field":"biology","region":0,"name":"湿原の新種のトンボ","rarity":"UNCOMMON","summary":"羽のもようが少し違うトンボが見つかった。"},
+  {"id":"dv-b2","field":"biology","region":1,"name":"ブナ林の新種のキノコ","rarity":"COMMON","summary":"夜にうっすら光るキノコが見つかった。"},
+  {"id":"dv-b3","field":"biology","region":2,"name":"干潟の新種のカニ","rarity":"COMMON","summary":"小さくて青いハサミのカニが見つかった。"},
+  {"id":"dv-b4","field":"biology","region":3,"name":"高山の新種の花","rarity":"RARE","summary":"雪どけの岩場だけに咲く花が見つかった。"},
+  {"id":"dv-b5","field":"biology","region":4,"name":"古い池の新種のメダカ","rarity":"UNCOMMON","summary":"ひれの形が違うメダカが見つかった。"},
+  {"id":"dv-b6","field":"biology","region":5,"name":"鍾乳洞の新種の目のない魚","rarity":"EPIC","summary":"光の届かない水の中で暮らす魚が見つかった。"},
+  {"id":"dv-b7","field":"biology","region":6,"name":"清流の新種のカエル","rarity":"RARE","summary":"鳥のように鳴くカエルが見つかった。"},
+  {"id":"dv-b8","field":"biology","region":7,"name":"火山の島の新種のトカゲ","rarity":"RARE","summary":"温かい岩のすき間に住むトカゲが見つかった。"},
+  {"id":"dv-b9","field":"biology","region":8,"name":"サンゴ礁の新種のウミウシ","rarity":"EPIC","summary":"虹のような色のウミウシが見つかった。"},
+  {"id":"dv-b10","field":"biology","region":8,"name":"深い海の新種の発光クラゲ","rarity":"LEGENDARY","summary":"深い海で光るクラゲが、初めて撮影された。"}
+ ]
+}

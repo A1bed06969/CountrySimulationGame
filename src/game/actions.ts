@@ -2,6 +2,7 @@
 // 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
 import { GENS, clamp, r1, S, ratio, growthWith, approval, bump } from '../game/core';
 import { LANDMARKS, siteState, survey, stars, SURVEY_COST, PROTECT_COST } from './sites';
+import { DISCOVERIES, discovered, hiredIn, surveyDiscovery, regionName } from './experts';
 import { PREF } from '../data/prefectures';
 
 export const ACTIONS={
@@ -26,9 +27,11 @@ export const ACTIONS={
     detail:()=>'行政経費を毎年0.5兆円減らします。長く効く節約ですが、反発で現役と若者の満足度が少し下がります。',
     run(e,L){S.other=r1(S.other-0.5);S.adminUsed++;bump('work',-2);bump('young',-1.5);bump('old',-1);L.push('行政経費を毎年0.5兆円削減することにしました。反発で満足度が少し下がります。');}},
   survey:{name:'文化財を調査する',cat:'culture',short:'世界遺産などを探して、図鑑に登録する',meta:'費用 0.1兆円(国債) ・ 見つかる確率 75%',
-    can:()=>LANDMARKS.some(l=>!siteState(l.id)),whyNot:()=>'すべて発見済みです。',
+    can:()=>LANDMARKS.some(l=>!siteState(l.id))||DISCOVERIES.some(d=>!discovered()[d.id]&&hiredIn(d.field)),whyNot:()=>'すべて発見済みです。',
     detail:()=>`調査団を送り、まだ見つけていない文化財を探します。地図で県を選んでいると、その地方を優先して探します。見つけたら、図鑑から予算をつけて保護できます(1件 年${PROTECT_COST}兆円)。`,
-    run(e,L,c){c.oneOff+=SURVEY_COST;const f=survey(S.selPref);
+    run(e,L,c){c.oneOff+=SURVEY_COST;const dv=surveyDiscovery(S.selPref);
+      if(dv){L.push(`専門家が「${dv.name}」(${regionName(dv.region)}地方・${stars(dv.rarity)})を発見しました! ${dv.summary} 図鑑に登録されました。`);return;}
+      const f=survey(S.selPref);
       L.push(f?`調査団が「${f.name}」(${PREF[f.prefId-1].n}・${stars(f.rarity)})を見つけました。図鑑に登録されました。保護すると、国民の満足度が少し上がります。`:'調査を行いましたが、今回は新しい発見はありませんでした。');}},
   wait:{name:'様子を見る',cat:'neutral',short:'何もせず、状況を見守る',meta:'費用なし',
     can:()=>true,whyNot:()=>'',
