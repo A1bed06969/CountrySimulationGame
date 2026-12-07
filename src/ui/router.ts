@@ -1,0 +1,60 @@
+// @ts-nocheck
+// 試作版 prototype/index.html から自動で分けたファイル(フェーズ0)。型付けは段階的に進める。
+import { clamp, S, newState, limits, changeTax, changeAlloc, changeFocus, setS } from '../game/core';
+import { takeAction, nextStep, newYear } from '../game/turn';
+import { app, sheet, $, fmt, save, loadSave, closeSheet, showTerm, showGloss, showHist } from '../ui/core';
+import { renderStart } from '../ui/screens/start';
+import { renderBudget, updateBudget } from '../ui/screens/budget';
+import { refreshMonth, renderMonth } from '../ui/screens/month';
+import { refreshMap } from '../ui/map';
+import { renderActions, renderResult, renderYearEnd } from '../ui/screens/result';
+
+export function route(){
+  if(!S){renderStart();return;}
+  ({budget:renderBudget,month:renderMonth,result:renderResult,yearend:renderYearEnd}[S.screen]||renderMonth)();
+  window.scrollTo(0,0);
+}
+export function bindEvents(){
+app.addEventListener('change',ev=>{if(ev.target.id==='fsel'){S.focusSel=Number(ev.target.value)||0;refreshMonth();return;}
+  if(ev.target.id==='pfsel'){S.selPref=Number(ev.target.value)||null;refreshMap();}});
+app.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('path[data-pref]')){ev.preventDefault();S.selPref=Number(ev.target.dataset.pref);refreshMap();}});
+app.addEventListener('click',ev=>{
+  const pf=ev.target.closest('[data-pref]');
+  if(pf){const id=Number(pf.dataset.pref);S.selPref=S.selPref===id&&pf.tagName==='path'?null:id;refreshMap();return;}
+  const t=ev.target.closest('button,[data-term]');if(!t)return;
+  const d=t.dataset;
+  if(t.id==='go'){newState({easy:$('#lv-easy').checked,hints:$('#hn-on').checked});route();return;}
+  if(t.id==='cont'){setS(loadSave());route();return;}
+  if(d.mstep){changeAlloc(d.mstep,Number(d.d));refreshMonth();return;}
+  if(d.mtax){changeTax(Number(d.d));refreshMonth();return;}
+  if(d.mfocus){changeFocus(S.focusSel,Number(d.d));refreshMonth();return;}
+  if(d.fpick){S.focusSel=Number(d.fpick);refreshMonth();return;}
+  if(d.view){S.view=d.view;refreshMap();return;}
+  if(d.mode){S.mapMode=d.mode;refreshMap();return;}
+  if(d.term){showTerm(d.term);return;}
+  if(d.nav==='gloss'){showGloss();return;}
+  if(d.nav==='hist'){showHist();return;}
+  if(d.nav==='hint'){S.hints=!S.hints;const keep=window.scrollY;route();window.scrollTo(0,keep);save();return;}
+  if(d.step){
+    const k=d.step,[lo,hi]=limits(k);
+    S.alloc[k]=Math.round(clamp(S.alloc[k]+Number(d.d)*0.5,lo,hi)*2)/2;
+    updateBudget();return;
+  }
+  if(t.id==='resetBudget'){S.alloc={...S.budgetStart};updateBudget();return;}
+  if(t.id==='confirmBudget'){
+    S.history.push(`${S.year}年目の予算: 社会保障${fmt(S.alloc.social)}、公共投資${fmt(S.alloc.public)}、教育${fmt(S.alloc.edu)}、子育て${fmt(S.alloc.child)}(兆円)`);
+    S.screen='month';save();route();return;
+  }
+  if(d.act){S.sel=S.sel===d.act?null:d.act;renderActions();return;}
+  if(d.do){takeAction(d.do);save();route();return;}
+  if(t.id==='next'){nextStep();save();route();return;}
+  if(t.id==='newyear'){newYear();save();route();return;}
+});
+sheet.addEventListener('click',ev=>{if(ev.target.dataset&&ev.target.dataset.close)closeSheet();});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!sheet.hidden)closeSheet();});
+}
+
+export function start(data){
+  if(data&&data.S&&data.S.started)setS(data.S);
+  route();
+}

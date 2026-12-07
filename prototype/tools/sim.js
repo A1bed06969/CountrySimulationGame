@@ -1,5 +1,7 @@
 const fs=require('fs');
-const html=fs.readFileSync('/home/claude/kuni/index.html','utf8');
+function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;}}
+Math.random=mulberry32(20261207);
+const html=fs.readFileSync(''+(process.argv[2]||__dirname+'/../index.html')+'','utf8');
 const logic=html.split('/*LOGIC_START*/')[1].split('/*LOGIC_END*/')[0];
 const code=logic+`
 return {C,GENS,newState,takeAction,nextStep,newYear,hintAction,approval,ratio,rateOf,budgetCalc,get S(){return S},limits,socialNeed,ACTIONS,growthWith,targets};

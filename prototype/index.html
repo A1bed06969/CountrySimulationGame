@@ -81,8 +81,18 @@ section>h3{font-size:19px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px s
 .pfpanel dt{color:var(--muted)}.pfpanel dd{margin:0;font-weight:700}
 .pfpanel ul{margin:6px 0 0;padding-left:1.2em;font-size:14px}
 .pfpanel li{margin:3px 0}
+.topics{margin:10px 0;border-top:1px solid var(--rule);padding-top:8px}
+.topics h5{font-size:14px;margin:0 0 6px}
+.tp{display:flex;gap:10px;margin:6px 0;font-size:14px;line-height:1.55}
+.tp .tk{flex:none;min-width:3.6em;text-align:center;align-self:flex-start;padding:1px 6px;border-radius:4px;background:var(--soft);color:var(--indigo);font-weight:700;font-size:12px}
+ul.fest{list-style:none;padding:0;margin:6px 0 0}
+ul.fest li{margin:6px 0;font-size:14px}
+ul.fest button{min-height:32px;padding:0 10px;border:1px solid var(--rule);background:var(--card);border-radius:6px;font-size:13px;cursor:pointer}
 .pfhint{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .pfhint button{min-height:36px;padding:0 12px;border:1px solid var(--rule);background:var(--card);border-radius:6px;font-size:13px;cursor:pointer}
+.settings summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+.settings h4{font-size:15px;margin:14px 0 4px}
+.setsum{margin-top:12px;padding:10px 12px;border:1px solid var(--rule);border-radius:8px;background:var(--soft);font-size:14px}
 .ico{display:inline-block;width:1.5em;height:1.5em;vertical-align:-.3em;margin-right:.4em;background:var(--indigo);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
 .scene{position:relative;margin:12px 0 0;border:1px solid var(--rule);border-radius:8px;overflow:hidden;aspect-ratio:2/1;background:var(--soft)}
 .scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;display:block}
@@ -258,7 +268,23 @@ function limits(k){
   return [0,Math.floor(C.base[k]*2.5*2)/2];
 }
 function allocSum(a){return a.social+a.public+a.edu+a.child;}
-function fixedAnnual(){return C.fixed.local+C.fixed.defense+S.other;}
+function focusOf(){return S.focus||(S.focus={});}
+function focusCost(){return Object.values(focusOf()).reduce((a,l)=>a+l*0.25,0);}
+function focusBonus(){
+  if(typeof PREF==='undefined')return 0;
+  const tot=PREF.reduce((a,p)=>a+p.pop,0),f=focusOf();
+  return 2.5*PREF.reduce((a,p)=>a+(f[p.id]||0)*p.pop/tot,0);
+}
+function fixedAnnual(){return C.fixed.local+C.fixed.defense+S.other+focusCost();}
+function changeTax(dpp){
+  const nr=clamp(Math.round((S.taxRate+dpp/100)*1000)/1000,0.06,0.20),d=(nr-S.taxRate)*100;
+  if(Math.abs(d)<1e-9)return;
+  if(d>0){bump('young',-7*d);bump('work',-9*d);bump('old',-4*d);}
+  else{bump('young',4.2*-d);bump('work',5.4*-d);bump('old',2.4*-d);}
+  S.taxRate=nr;
+}
+function changeAlloc(k,d){const [lo,hi]=limits(k);S.alloc[k]=Math.round(clamp(S.alloc[k]+d*0.5,lo,hi)*2)/2;}
+function changeFocus(id,d){const f=focusOf(),v=clamp((f[id]||0)+d,0,3);if(v)f[id]=v;else delete f[id];}
 function ratio(){return S.debt/S.gdp;}
 function rateOf(r){return Math.min(0.08,0.010+0.0080*r+Math.max(0,r-2.2)*0.012);}
 function ratioStatus(r){
@@ -271,14 +297,14 @@ function ratioStatus(r){
 function growthWith(a){
   const pr=a.public/C.base.public-1;
   const drag=Math.min(1.5,Math.max(0,ratio()-2.3)*1.5);
-  return S.potG+C.infl+pr*0.6+(S.stim.left>0?S.stim.pp:0)+(S.shock.left>0?S.shock.pp:0)+(S.easy?0.3:0)-drag;
+  return S.potG+C.infl+pr*0.6+(S.stim.left>0?S.stim.pp:0)+(S.shock.left>0?S.shock.pp:0)+(S.easy?0.3:0)-drag-(S.taxRate-C.taxRate0)*10;
 }
 function targets(a){
   const need=socialNeed();
   const ro=a.social/need-1,pr=a.public/C.base.public-1,er=a.edu/C.base.edu-1,cr=a.child/C.base.child-1;
   const worry=Math.max(0,ratio()-1.8)*2;
   const gE=growthWith(a)-1.0;
-  const mk=(base,parts)=>{const sum=parts.reduce((s,p)=>s+p.v,0);return {t:clamp(base+sum+(S.easy?4:0),8,92),parts};};
+  const mk=(base,parts)=>{const sum=parts.reduce((s,p)=>s+p.v,0);return {t:clamp(base+sum+(S.easy?4:0)+focusBonus(),8,92),parts};};
   return {
     old:mk(60,[{k:'social',l:'社会保障の手当て',v:220*ro},{k:'public',l:'公共投資',v:8*pr},{k:'growth',l:'景気',v:3*gE},{k:'worry',l:'財政への不安',v:-3*worry}]),
     work:mk(52,[{k:'public',l:'公共投資',v:12*pr},{k:'edu',l:'教育への投資',v:8*er},{k:'child',l:'子育て支援',v:6*cr},{k:'social',l:'社会保障の安心感',v:8*ro},{k:'growth',l:'景気',v:6*gE},{k:'worry',l:'財政への不安',v:-8*worry}]),
@@ -623,6 +649,31 @@ function conditionsHTML(){
   if(ratio()>=2.0)c.push('財政の警戒水準');
   return c.length?`<div class="conds">${c.map(x=>`<span class="cond">${x}</span>`).join('')}</div>`:'';
 }
+
+function settingsHTML(){
+  const B=budgetCalc(),need=socialNeed(),f=focusOf();
+  const row=(k)=>{const [lo,hi]=limits(k);
+    const sub=k==='social'?`必要額 ${fmt(need)}兆円の ${pct(S.alloc.social/need)}%`:`基準 ${fmt(C.base[k])}兆円より ${pct(S.alloc[k]/C.base[k]-1)>=0?'+':''}${pct(S.alloc[k]/C.base[k]-1)}%`;
+    return `<div class="brow"><div class="bl"><span class="bn">${ico(k)}${C.names[k]}</span><span class="bsub">${sub}</span></div>
+    <div class="stp"><button data-mstep="${k}" data-d="-1" ${S.alloc[k]<=lo+.01?'disabled':''} aria-label="${C.names[k]}を減らす">−</button><output class="tabular">${fmt(S.alloc[k])}兆円</output><button data-mstep="${k}" data-d="1" ${S.alloc[k]>=hi-.01?'disabled':''} aria-label="${C.names[k]}を増やす">＋</button></div></div>`;};
+  const d=Math.round((S.taxRate-C.taxRate0)*1000)/10;
+  const sel=S.focusSel||0,lv=f[sel]||0;
+  const chips=Object.keys(f).map(id=>`<button data-fpick="${id}">${PREF[id-1].n} Lv${f[id]}</button>`).join('');
+  return `<details class="settings" open><summary><h3 style="display:inline">今月の設定</h3></summary>
+  <p class="sub">触らなくても先に進めます。変えた設定は、来月以降も続きます。</p>
+  <h4>予算の調整(年度の途中でも変えられます)</h4>${['social','public','edu','child'].map(row).join('')}
+  <h4>税負担</h4><div class="brow"><div class="bl"><span class="bn">${ico('tax')}税収 ÷ GDP${ti('tax')}</span><span class="bsub">基準より ${d>=0?'+':''}${fmt(d,1)}% ・ 0.5%で年約${fmt(S.gdp*0.005)}兆円</span></div>
+    <div class="stp"><button data-mtax="1" data-d="-0.5" aria-label="税負担を減らす">−</button><output class="tabular">${fmt(S.taxRate*100,1)}%</output><button data-mtax="1" data-d="0.5" aria-label="税負担を増やす">＋</button></div></div>
+  <p class="sub">上げると収入が増えますが、満足度と成長が下がります。下げると逆に動きます。</p>
+  <h4>県への重点支援</h4>
+  <select class="pfsel" id="fsel" aria-label="支援する都道府県を選ぶ"><option value="">都道府県を選ぶ…</option>${PREF.map(p=>`<option value="${p.id}" ${sel===p.id?'selected':''}>${p.n}${f[p.id]?` (支援Lv${f[p.id]})`:''}</option>`).join('')}</select>
+  ${sel?`<div class="brow"><div class="bl"><span class="bn">${PREF[sel-1].n}</span><span class="bsub">1段階ごとに年0.25兆円。最大3段階</span></div>
+    <div class="stp"><button data-mfocus="1" data-d="-1" ${lv<=0?'disabled':''} aria-label="支援を減らす">−</button><output class="tabular">Lv${lv}</output><button data-mfocus="1" data-d="1" ${lv>=3?'disabled':''} aria-label="支援を増やす">＋</button></div></div>`:''}
+  ${chips?`<div class="pfhint">${chips}</div>`:''}
+  <h4>外交・日銀・イベント</h4><p class="sub">この設定は、国の運営に慣れてから順に開放されます。(開発中)</p>
+  <p class="setsum">いまの設定だと、年間で<b>${B.deficit>=0?'赤字':'黒字'} ${fmt(Math.abs(B.deficit))}兆円</b>、1年後の借金/GDPは<b>${pct(B.endRatio)}%</b>の見込みです。</p></details>`;
+}
+function refreshMonth(){const keep=window.scrollY;renderMonth();window.scrollTo(0,keep);save();}
 function renderMonth(){
   S.screen='month';
   const m=S.month,[season,cls]=seasonOf(m),T=targets(S.alloc);
@@ -633,7 +684,8 @@ function renderMonth(){
   <section><h3>国民の様子</h3>${approvalBlock()}<div style="margin-top:12px">${genRows()}<p class="sub">満足度${ti('satisfaction')} と 影響力${ti('influence')}</p></div>
     <div class="voices">${GENS.slice().reverse().map(k=>`<div class="voice"><b>${C.gen[k]}の声</b>「${voice(k,T)}」</div>`).join('')}</div></section>
   <section><h3>国の財政</h3>${financeStats()}</section>
-  <section><h3>今月の一手</h3><p class="sub" style="margin-bottom:6px">1か月に打てる手は1つだけです。選ぶと詳しい内容が出ます。</p><div id="actions"></div></section>
+  <section>${settingsHTML()}</section>
+  <section><h3>今月の一手</h3><p class="sub" style="margin-bottom:6px">設定のあとに、1か月に1つだけ「一手」を打てます。選ぶと詳しい内容が出ます。</p><div id="actions"></div></section>
   <p class="note">※ゲーム内は簡略化したモデルです。数字は規模感の目安で、現実とは異なる部分があります。(版: 地図あり 12/6)</p>`;
   renderActions();
 }
@@ -646,6 +698,41 @@ function actRow(k,hint){
 }
 
 /* ---------- 日本地図(都道府県) ---------- */
+const PTOP={"1":{"f":[["さっぽろ雪まつり",2],["YOSAKOIソーラン祭り",6]],"s":[["鮭",9,11],["夕張メロン",5,8],["とうもろこし",7,9]],"c":"二風谷イタ・二風谷アットゥシ"},"2":{"f":[["弘前さくらまつり",4],["青森ねぶた祭",8]],"s":[["りんご",10,12],["大間のマグロ",10,12]],"c":"津軽塗"},"3":{"f":[["平泉の藤原まつり",5],["盛岡さんさ踊り",8]],"s":[["三陸のワカメ",3,5],["ホヤ",6,8]],"c":"南部鉄器"},"4":{"f":[["仙台青葉まつり",5],["仙台七夕まつり",8]],"s":[["牡蠣",11,3],["ホヤ",6,8]],"c":"宮城伝統こけし"},"5":{"f":[["なまはげ柴灯まつり",2],["秋田竿燈まつり",8],["大曲の花火",8]],"s":[["きりたんぽ",10,2],["新米(あきたこまち)",9,10]],"c":"大館曲げわっぱ"},"6":{"f":[["山形花笠まつり",8]],"s":[["さくらんぼ",6,7],["芋煮",9,11],["ラ・フランス",10,12]],"c":"天童将棋駒"},"7":{"f":[["相馬野馬追",7],["福島わらじまつり",8]],"s":[["桃",7,8],["会津の新そば",11,12]],"c":"会津塗"},"8":{"f":[["水戸の梅まつり",2],["国営ひたち海浜公園のネモフィラ",4],["土浦全国花火競技大会",11]],"s":[["干し芋",12,2],["レンコン",10,2],["常陸秋そば",11,12]],"c":"結城紬"},"9":{"f":[["日光東照宮 春季例大祭",5],["宇都宮餃子まつり",11]],"s":[["いちご",12,5],["かんぴょう",7,8]],"c":"益子焼"},"10":{"f":[["高崎だるま市",1],["前橋まつり",8]],"s":[["下仁田ねぎ",11,2],["嬬恋キャベツ",6,10]],"c":"桐生織"},"11":{"f":[["川越まつり",10],["秩父夜祭",12]],"s":[["深谷ねぎ",11,2],["狭山茶の新茶",5,5]],"c":"江戸節句人形(岩槻)"},"12":{"f":[["成田祇園祭",7],["佐原の大祭",10]],"s":[["南房総の菜の花",1,3],["梨",8,10],["落花生",9,11]],"c":"房州うちわ"},"13":{"f":[["三社祭",5],["隅田川花火大会",7],["酉の市",11],["浅草の羽子板市",12]],"s":[["江戸前の穴子",6,8],["小松菜",11,2]],"c":"江戸切子"},"14":{"f":[["鎌倉まつり",4],["横浜開港祭",6],["小田原北条五代祭り",5]],"s":[["湘南のしらす",4,12],["三浦大根",11,1]],"c":"箱根寄木細工"},"15":{"f":[["十日町雪まつり",2],["長岡まつり大花火大会",8]],"s":[["魚沼産コシヒカリの新米",9,10],["笹団子",4,6]],"c":"小千谷縮"},"16":{"f":[["高岡御車山祭",5],["おわら風の盆",9]],"s":[["ホタルイカ",3,5],["寒ブリ",11,2],["白えび",4,11]],"c":"高岡銅器"},"17":{"f":[["金沢百万石まつり",6],["能登のあばれ祭",7]],"s":[["加能ガニ",11,12],["能登の牡蠣",11,3]],"c":"九谷焼・輪島塗"},"18":{"f":[["三国祭",5]],"s":[["越前がに",11,3],["梅",6,6]],"c":"越前和紙"},"19":{"f":[["信玄公祭り",4],["吉田の火祭り",8]],"s":[["桃",7,8],["ぶどう",8,10]],"c":"甲州印伝"},"20":{"f":[["松本ぼんぼん",8],["諏訪湖祭湖上花火大会",8]],"s":[["高原野菜",7,9],["新そば",10,11],["りんご",10,12]],"c":"南木曽ろくろ細工"},"21":{"f":[["高山祭(春)",4],["長良川鵜飼",7],["郡上おどり",8],["高山祭(秋)",10]],"s":[["鮎",6,9],["栗きんとん",9,1]],"c":"美濃焼"},"22":{"f":[["浜松まつり",5],["清水みなと祭",7]],"s":[["新茶",4,5],["桜えび(春漁)",3,6],["みかん",10,2]],"c":"駿河竹千筋細工"},"23":{"f":[["豊橋鬼祭",2],["犬山祭",4],["津島天王祭",7],["名古屋まつり",10]],"s":[["キャベツ",11,3],["三河湾のあさり",3,5]],"c":"有松・鳴海絞"},"24":{"f":[["桑名石取祭",8],["伊勢神宮 神嘗祭",10]],"s":[["伊勢海老",9,4],["伊勢茶の新茶",5,5]],"c":"伊賀組紐"},"25":{"f":[["近江八幡の左義長まつり",3],["長浜曳山まつり",4],["びわ湖大花火大会",8],["大津祭",10]],"s":[["近江米の新米",9,10],["鮎",5,8]],"c":"信楽焼"},"26":{"f":[["葵祭",5],["祇園祭",7],["五山送り火",8],["時代祭",10]],"s":[["京たけのこ",3,5],["賀茂なす",6,9],["九条ねぎ",11,2]],"c":"西陣織・京友禅"},"27":{"f":[["十日戎",1],["天神祭",7],["岸和田だんじり祭",9]],"s":[["泉州水なす",5,9],["ぶどう",7,9]],"c":"堺打刃物"},"28":{"f":[["西宮神社の福男選び",1],["灘のけんか祭り",10],["神戸ルミナリエ",12]],"s":[["明石のタコ",6,8],["丹波黒豆",10,12],["松葉ガニ",11,3]],"c":"播州そろばん"},"29":{"f":[["若草山焼き",1],["東大寺 修二会(お水取り)",3],["なら燈花会",8]],"s":[["大和茶の新茶",5,5],["柿",10,11]],"c":"奈良筆"},"30":{"f":[["熊野本宮大社 例大祭",4],["那智の火祭り",7]],"s":[["南高梅",6,6],["柿",10,11],["みかん",11,1]],"c":"紀州漆器"},"31":{"f":[["鳥取しゃんしゃん祭",8]],"s":[["二十世紀梨",8,9],["松葉ガニ",11,3]],"c":"因州和紙"},"32":{"f":[["松江水郷祭",8],["出雲大社 神在祭",11]],"s":[["隠岐の岩ガキ",5,8],["出雲そばの新そば",10,11],["宍道湖のしじみ",12,2]],"c":"石州和紙"},"33":{"f":[["西大寺会陽(裸祭)",2],["岡山うらじゃ",8]],"s":[["白桃",7,8],["マスカット",8,10]],"c":"備前焼"},"34":{"f":[["とうかさん",6],["宮島水中花火大会",8]],"s":[["牡蠣",10,3],["瀬戸田のレモン",10,5]],"c":"熊野筆"},"35":{"f":[["下関海峡まつり",5],["山口七夕ちょうちんまつり",8]],"s":[["ふぐ",10,3],["萩のウニ",6,8]],"c":"萩焼"},"36":{"f":[["阿波おどり",8]],"s":[["鳴門わかめ",2,4],["すだち",8,10],["鳴門金時",10,12]],"c":"大谷焼"},"37":{"f":[["高松まつり",8],["金刀比羅宮 例大祭",10]],"s":[["オリーブ",10,11]],"c":"丸亀うちわ"},"38":{"f":[["宇和島 牛鬼まつり",7],["新居浜太鼓祭り",10]],"s":[["みかん",11,1],["伊予柑",1,3]],"c":"砥部焼"},"39":{"f":[["よさこい祭り",8]],"s":[["初ガツオ",4,6],["戻りガツオ",9,11],["ゆず",11,12],["土佐文旦",2,4]],"c":"土佐和紙"},"40":{"f":[["博多どんたく港まつり",5],["博多祇園山笠",7],["筥崎宮 放生会",9]],"s":[["あまおう",12,5]],"c":"博多織"},"41":{"f":[["有田陶器市",4],["佐賀インターナショナルバルーンフェスタ",11],["唐津くんち",11]],"s":[["有明海苔",11,3]],"c":"有田焼"},"42":{"f":[["長崎ランタンフェスティバル",2],["精霊流し",8],["長崎くんち",10]],"s":[["茂木びわ",5,6]],"c":"波佐見焼"},"43":{"f":[["阿蘇の野焼き",3],["山鹿灯籠まつり",8],["藤崎八旛宮 秋季例大祭",9]],"s":[["スイカ",3,7],["デコポン",2,4]],"c":"肥後象がん"},"44":{"f":[["別府八湯温泉まつり",4],["日田祇園祭",7]],"s":[["かぼす",8,10]],"c":"別府竹細工"},"45":{"f":[["宮崎神宮大祭(神武さま)",10],["高千穂の夜神楽",11]],"s":[["日向夏",3,5],["マンゴー",4,8]],"c":"都城大弓"},"46":{"f":[["川内大綱引",9],["おはら祭",11]],"s":[["知覧茶の新茶",4,5],["さつまいも",10,12],["桜島大根",12,2]],"c":"薩摩焼・大島紬"},"47":{"f":[["那覇ハーリー",5],["沖縄全島エイサーまつり",9],["那覇大綱挽",10],["首里城祭",11]],"s":[["もずく",3,6],["ゴーヤー",5,9],["マンゴー",6,8]],"c":"琉球びんがた"}};
+
+const inSeason=(m,a,b)=>a<=b?(m>=a&&m<=b):(m>=a||m<=b);
+const SEASONAL={
+  agri:{4:'田植えの準備が始まる時期です。',5:'田植えの季節で、農家の仕事が増えます。',9:'収穫期で、農産物の出荷が増えます。',10:'収穫期のピークで、新米や果物が出回ります。',1:'農閑期で、加工品づくりや冬の仕事が中心です。',2:'農閑期で、加工品づくりや冬の仕事が中心です。'},
+  tourism:{4:'春の行楽シーズンで、観光客が増えます。',8:'夏休みの観光ピークで、宿泊・飲食が忙しい時期です。',10:'行楽シーズンで、秋の旅行客が増えます。',11:'紅葉の時期で、観光地がにぎわいます。',1:'年始の初詣と冬の観光で、客足があります。',6:'梅雨のため、観光はひと息つく時期です。'},
+  industrial:{3:'年度末で、工場の出荷と決算が重なる時期です。',12:'年末に向けて、工場の注文が増える時期です。',8:'お盆休みで、工場が一斉に休む時期です。',4:'新年度で、新入社員が入り、新しい注文も動き出します。'},
+  urban:{12:'年末商戦で、商業・サービスが忙しい時期です。',3:'年度末で、企業の決算と人の移動が重なります。',4:'新年度で、人の入れ替わりが活発な時期です。',8:'お盆休みで、都心は人が減る時期です。'},
+  mix:{3:'年度末で、企業の決算が重なる時期です。',8:'夏休みで、観光とサービスが忙しい時期です。',10:'実りの秋で、農産物と観光が動く時期です。',12:'年末で、出荷と商売が忙しい時期です。'}
+};
+function prefTopics(p,m){
+  const T=PTOP[p.id],out=[];
+  // イベント
+  const fm=T.f.filter(x=>x[1]===m);
+  if(fm.length)out.push({k:'イベント',t:fm.map(x=>x[0]).join('、')+'が開かれます。'});
+  else{
+    const nx=T.f.map(x=>({n:x[0],d:(x[1]-m+12)%12})).sort((a,b)=>a.d-b.d)[0];
+    out.push({k:'イベント',t:`今月は大きな行事はありません。次は${(m+nx.d-1)%12+1}月の${nx.n}です。`});
+  }
+  // 経済(その県の特徴と、いまの国の状況)
+  const gE=growthWith(S.alloc)-1,sens=ECOS[p.tag],first=p.ind.split('・')[0],eco=[];
+  if(S.shock.left>0)eco.push(sens>=.7?`世界経済の落ち込みで、${first}などの売上が伸び悩んでいます。`:`世界経済の影響は小さく、比較的安定しています。`);
+  else if(gE>.1)eco.push(`景気が上向きで、${first}の売上が伸びています。`);
+  else if(gE<-.1)eco.push(`景気が下向きで、${first}の売上が落ちています。`);
+  else eco.push('景気は横ばいで、大きな変化はありません。');
+  const sz=(SEASONAL[p.tag]||{})[m];if(sz)eco.push(sz);
+  out.push({k:'経済',t:eco.join('')});
+  // 文化
+  const fd=T.s.filter(x=>inSeason(m,x[1],x[2])).map(x=>x[0]);
+  out.push({k:'文化',t:(fd.length?`今が旬: ${fd.join('、')}。`:'今月は目立つ旬の特産品はありません。')+`伝統工芸は${T.c}です。`});
+  return out;
+}
+function monthFests(m){
+  const L=[];PREF.forEach(p=>PTOP[p.id].f.forEach(x=>{if(x[1]===m)L.push({id:p.id,n:p.n,e:x[0]});}));return L;
+}
 const TAGN={urban:'都市型',industrial:'工業型',agri:'農業型',tourism:'観光型',mix:'複合型'};
 const RURAL={agri:1,tourism:.6,mix:.5,industrial:.35,urban:0},ECOS={urban:1,industrial:1,tourism:.7,mix:.5,agri:.2};
 function prefMix(p){const o=p.aged/100,y=Math.max(.14,Math.min(.27,.20+(.287-o)*.5));return {old:o,young:y,work:1-o-y};}
@@ -653,8 +740,8 @@ function prefSats(){
   const T=targets(S.alloc),pubRel=S.alloc.public/C.base.public-1,gE=growthWith(S.alloc)-1,worry=Math.max(0,ratio()-1.8)*2;
   const raw=PREF.map(p=>{const m=prefMix(p);
     const base=m.old*S.sat.old+m.young*S.sat.young+m.work*S.sat.work;
-    const aPub=10*pubRel*(RURAL[p.tag]-.45),aG=5*gE*(ECOS[p.tag]-.6),aF=-(0.5-Math.min(.9,p.fis))*5*worry;
-    return {p,base,adj:aPub+aG+aF,aPub,aG,aF};});
+    const aFoc=1.2*(focusOf()[p.id]||0),aPub=10*pubRel*(RURAL[p.tag]-.45),aG=5*gE*(ECOS[p.tag]-.6),aF=-(0.5-Math.min(.9,p.fis))*5*worry;
+    return {p,base,adj:aPub+aG+aF+aFoc,aPub,aG,aF,aFoc};});
   const totPop=PREF.reduce((a,p)=>a+p.pop,0),mean=raw.reduce((a,r)=>a+(r.base+r.adj)*r.p.pop,0)/totPop;
   const out={};raw.forEach(r=>{out[r.p.id]={v:Math.max(4,Math.min(96,mean+2.5*(r.base+r.adj-mean))),aPub:r.aPub,aG:r.aG,aF:r.aF};});
   return out;
@@ -680,7 +767,9 @@ function prefPanel(sats){
   const id=S.selPref;
   if(!id){
     const low=PREF.slice().sort((a,b)=>sats[a.id].v-sats[b.id].v).slice(0,3);
-    return `<div class="pfpanel"><p class="sub">地図の県をタップすると、人口や産業、満足度の理由が見られます。</p>
+    const fests=monthFests(S.month).slice(0,10);
+    return `<div class="pfpanel"><h4>${S.month}月の全国トピック</h4>${fests.length?`<p class="sub">今月の主な行事(県名をタップすると、その県の様子が見られます)</p><ul class="fest">${fests.map(f=>`<li><button data-pref="${f.id}">${f.n}</button> ${f.e}</li>`).join('')}</ul>`:'<p class="sub">今月は、全国で目立つ行事はありません。</p>'}
+      <p class="sub" style="margin-top:10px">地図の県をタップすると、人口や産業、満足度の理由が見られます。</p>
       <p class="sub" style="margin-top:6px">いま満足度が低い県:</p><div class="pfhint">${low.map(p=>`<button data-pref="${p.id}">${p.n}</button>`).join('')}</div></div>`;
   }
   const p=PREF[id-1],r=sats[id],v=Math.round(r.v),m=prefMix(p),why=[];
@@ -693,12 +782,15 @@ function prefPanel(sats){
   if(ECOS[p.tag]>=.7&&Math.abs(gE)>.1)why.push(`${p.ind.split('・')[0]}など${TAGN[p.tag]}の産業が中心で、景気の波を受けやすい県です。いまの経済は${gE>0?'上向き':'下向き'}です。`);
   if(p.fis<.4&&ratio()>1.8)why.push(`財政力指数が${p.fis.toFixed(2)}と弱く、国の財政不安の影響を受けやすい県です。`);
   if(p.fis>=.8)why.push(`財政力指数が${p.fis.toFixed(2)}と高く、自前の税収で行政をまかなえる県です。`);
+  const fl=focusOf()[id]||0;
+  if(fl)why.push(`重点支援(レベル${fl})の対象です。年${fmt(fl*0.25,2)}兆円を使い、満足度が上がっています。`);
   if(!why.length)why.push('いまは全国平均に近い動きです。');
   return `<div class="pfpanel"><h4>${p.n}</h4><p class="sub">${REGION[p.r]}地方 ・ ${TAGN[p.tag]}</p>
     <p><span class="sat tabular">${v}</span> <span class="sub">満足度(全国の平均は${Math.round(approval())}%)</span></p>
+    <div class="topics"><h5>${S.month}月のトピック</h5>${prefTopics(p,S.month).map(x=>`<div class="tp"><span class="tk">${x.k}</span><span>${x.t}</span></div>`).join('')}</div>
     <dl><dt>人口</dt><dd class="tabular">${fmt(p.pop/1e4,0)}万人</dd><dt>高齢化率</dt><dd class="tabular">${p.aged}%</dd><dt>財政力指数</dt><dd class="tabular">${p.fis.toFixed(2)}</dd><dt>主な産業</dt><dd>${p.ind}</dd></dl>
     <ul>${why.map(w=>`<li>${w}</li>`).join('')}</ul>
-    <p class="note" style="margin-top:8px">人口・高齢化率は2020年国勢調査、財政力指数は2019年度の値です。満足度は、各県の年齢構成と産業の特徴から計算した目安で、県ごとの違いを見やすくしてあります。</p></div>`;
+    <p class="note" style="margin-top:8px">行事の時期と旬は例年の目安で、年によって変わります。出典の確認はこれからです。人口・高齢化率は2020年国勢調査、財政力指数は2019年度の値です。満足度は、各県の年齢構成と産業の特徴から計算した目安で、県ごとの違いを見やすくしてあります。</p></div>`;
 }
 function mapCardHTML(m){
   if(typeof MAP==="undefined")return `<p class="sub">地図データを読み込めませんでした。</p>`;
@@ -773,7 +865,8 @@ function route(){
   ({budget:renderBudget,month:renderMonth,result:renderResult,yearend:renderYearEnd}[S.screen]||renderMonth)();
   window.scrollTo(0,0);
 }
-app.addEventListener('change',ev=>{if(ev.target.id==='pfsel'){S.selPref=Number(ev.target.value)||null;refreshMap();}});
+app.addEventListener('change',ev=>{if(ev.target.id==='fsel'){S.focusSel=Number(ev.target.value)||0;refreshMonth();return;}
+  if(ev.target.id==='pfsel'){S.selPref=Number(ev.target.value)||null;refreshMap();}});
 app.addEventListener('keydown',ev=>{if((ev.key==='Enter'||ev.key===' ')&&ev.target.matches&&ev.target.matches('path[data-pref]')){ev.preventDefault();S.selPref=Number(ev.target.dataset.pref);refreshMap();}});
 app.addEventListener('click',ev=>{
   const pf=ev.target.closest('[data-pref]');
@@ -782,6 +875,10 @@ app.addEventListener('click',ev=>{
   const d=t.dataset;
   if(t.id==='go'){newState({easy:$('#lv-easy').checked,hints:$('#hn-on').checked});route();return;}
   if(t.id==='cont'){S=loadSave();route();return;}
+  if(d.mstep){changeAlloc(d.mstep,Number(d.d));refreshMonth();return;}
+  if(d.mtax){changeTax(Number(d.d));refreshMonth();return;}
+  if(d.mfocus){changeFocus(S.focusSel,Number(d.d));refreshMonth();return;}
+  if(d.fpick){S.focusSel=Number(d.fpick);refreshMonth();return;}
   if(d.view){S.view=d.view;refreshMap();return;}
   if(d.mode){S.mapMode=d.mode;refreshMap();return;}
   if(d.term){showTerm(d.term);return;}
