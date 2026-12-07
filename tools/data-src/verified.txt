@@ -68,6 +68,7 @@ event|21|郡上おどり|7,8,9|岐阜県観光連盟「郡上おどり」(7月11
 # --- 22 静岡 ---
 event|22|浜松まつり|5|静岡新聞 アットエス(主催者提供)「浜松まつり」(毎年5月3〜5日);https://www.at-s.com/event/article/120388;2026-12-07
 event|22|清水みなと祭|8|静岡新聞 アットエス(主催者提供)「清水みなと祭り」(2026年は7月31日〜8月2日。花火は8月のため8月に修正);https://www.at-s.com/event/article/121809;2026-12-07
+spec|22|みかん|11-3|静岡県「温州みかんとは」(普通温州の青島温州は12月中旬から3月下旬まで出荷)・しずおか食の情報センター(三ヶ日みかん早生温州 11月上旬〜);https://www.pref.shizuoka.jp/sangyoshigoto/nogyo/nosanbutsushinko/kaju/1003353/1003354/1027531.html;2026-12-07
 # --- 23 愛知 ---
 event|23|豊橋鬼祭|2|愛知県公式観光サイト Aichi Now「豊橋鬼祭」(毎年2月10・11日);https://aichinow.pref.aichi.jp/events/detail/152/;2026-12-07
 event|23|名古屋まつり|10|名古屋市 報道発表「第72回名古屋まつりの実施について」(2026年10月17日・18日);https://www.city.nagoya.jp/houdou/3003942/3003948/3005243.html;2026-09-07
@@ -92,6 +93,7 @@ event|28|神戸ルミナリエ|1,2|神戸市 記者発表「第32回神戸ルミ
 event|29|若草山焼き|1|るるぶ&more.(若草山焼き行事実行委員会提供)「若草山焼き行事」(毎年1月第4土曜日);https://rurubu.jp/andmore/spot/20000936;2026-12-07
 event|29|東大寺 修二会(お水取り)|3|文化庁 広報誌ぶんかる「特別陳列 お水取り」(修二会は3月1日〜14日);https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_130.html;2025-02-28
 event|29|なら燈花会|8|日本旅行 おでかけイベント情報「なら燈花会」(2026年8月5日〜14日);https://www.nta.co.jp/kokunai/special/eventinfo/10632384.htm;2026-12-07
+spec|29|大和茶の新茶|5-5|奈良県「大和茶」(時期 5月〜7月 一番茶・梅雨番茶・二番茶);https://www.pref.nara.lg.jp/n116/58619.html;2026-12-07
 # --- 30 和歌山 ---
 event|30|熊野本宮大社 例大祭|4|和歌山県「熊野本宮大社」(湯登神事 4月13日、例祭 15日);https://www.pref.wakayama.lg.jp/prefg/081300/d00214505.html;2026-12-07
 event|30|那智の火祭り|7|国土交通省 観光庁 多言語解説文DB「那智の扇祭り」(毎年7月14日);https://www.mlit.go.jp/tagengo-db/R2-00216.html;2026-12-07
@@ -215,3 +217,35 @@ spec|22|桜えび(春漁)|3-6|静岡県水産・海洋技術研究所「サク�
 # --- 23 愛知 ---
 spec|23|キャベツ|11-3|愛知県 報道発表(11月から3月に出荷される「冬キャベツ」の生産が盛ん);https://www.pref.aichi.jp/press-release/2025kyabetsu-pr.html;2025
 spec|23|三河湾のあさり|2-3|愛知県「新たなブランド・愛知県産養殖あさりをPRしました」(2〜3月は養殖あさりの出荷最盛期);https://www.pref.aichi.jp/soshiki/suisan/chijimeishi-asari-2025-report.html;2026-02
+# --- 24 三重 ---
+spec|24|伊勢海老|10-4|三重県 イセエビの資源評価(漁期は10月1日〜4月30日。鳥羽市離島以北は9月16日から);https://www.pref.mie.lg.jp/common/content/001149438.pdf;2025
+spec|24|伊勢茶の新茶|5-5|三重県「伊勢茶の振興」(一番茶はおおむね4月下旬から5月中旬に摘採)・みえ食材カタログ(新茶5月);https://www.pref.mie.lg.jp/NOUSAN/HP/77019045892.htm;2026-12-07
+# --- 25 滋賀 ---
+spec|25|近江米の新米|9-10|滋賀県 知事定例記者会見(9月、近江米が実りの季節。新米の出荷が始まる);https://www.pref.shiga.lg.jp/ab00/8148.html;2020-09-01
+spec|25|鮎|4-6|滋賀県 資料「琵琶湖の漁業」(アユ 漁最盛期 4月〜6月);https://www.pref.shiga.lg.jp/documents/7226/5591300.pdf;2026-12-07
+# --- 26 京都 ---
+spec|26|京たけのこ|3-5|京都府「京のブランド産品(野菜)」(京たけのこ 出回り時期 3月上旬〜5月上旬);https://www.pref.kyoto.jp/brand/1-1kyobrandnatu.html;2026-12-07
+spec|26|賀茂なす|5-10|京都府「京のブランド産品(野菜)」(賀茂なす 出回り時期 5月上旬〜10月下旬);https://www.pref.kyoto.jp/brand/1-1kyobrandnatu.html;2026-12-07
+spec|26|九条ねぎ|12-2|京都府 山城広域振興局「山城のねぎ」(冬が旬で一番おいしい九条ねぎ。今では年中出荷);https://www.pref.kyoto.jp/yamashiro/no-ryori/1201739106543.html;2026-12-07
+# --- 27 大阪 ---
+spec|27|ぶどう|5-8|大阪府「なにわ特産品」(大阪ぶどう 旬 デラウェア5月から8月、巨峰6月から8月);https://www.pref.osaka.lg.jp/o120090/nosei/naniwanonousanbutu/tokusanhin.html;2026-12-07
+# --- 28 兵庫 ---
+spec|28|明石のタコ|6-8|兵庫県「県の魚について」(兵庫県のプライドフィッシュ 夏「明石だこ」);https://web.pref.hyogo.lg.jp/kk04/teianbako/h3104/nourin31032.html;2026-12-07
+spec|28|丹波黒豆|10-12|農林水産省 日本農業遺産「丹波篠山の黒大豆栽培」(10月初旬から枝豆、11月中下旬から12月中旬が収穫期);https://www.maff.go.jp/j/nousin/kantai/attach/pdf/giahs_3_sasayama-3.pdf;2026-12-07
+spec|28|松葉ガニ|11-3|農林水産省「うちの郷土料理」ゆで松葉ガニ(カニ漁の期間は11月から3月まで);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/40_9_hyogo.html;2026-12-07
+# --- 29 奈良 ---
+spec|29|柿|9-12|奈良県「奈良県での柿生産」(刀根早生 9月中旬〜10月末、富有 11月〜12月上旬);https://www.pref.nara.lg.jp/n128/item315732.html;2026-12-07
+# --- 30 和歌山 ---
+spec|30|南高梅|6-6|和歌山県 西牟婁振興局「うめ」(青梅 南高 6月上旬から6月下旬);https://www.pref.wakayama.lg.jp/prefg/130600/130651/sanchi/ume/w42.html;2026-12-07
+spec|30|柿|10-11|和歌山県「わかやまの食(農産物)」(かき 旬10〜11月);https://www.pref.wakayama.lg.jp/prefg/070300/d00156944.html;2026-12-07
+spec|30|みかん|10-12|和歌山県「わかやまの食(農産物)」(みかん 旬10〜12月。蔵出しみかんは1〜3月);https://www.pref.wakayama.lg.jp/prefg/070300/d00156944.html;2026-12-07
+# --- 31 鳥取 ---
+spec|31|二十世紀梨|8-9|鳥取県農林水産業の概要(二十世紀は8月下旬〜9月下旬に収穫される青なしの代表的品種);https://www.pref.tottori.lg.jp/secure/128402/ikkatu.pdf;2022-06
+spec|31|松葉ガニ|11-3|鳥取県農林水産業の概要(松葉がには11月初旬から沖合底びき網で漁獲)・水産庁 日本海西部 ずわいがにの広域資源管理(雄ガニの採捕 11/6〜3/20);https://www.pref.tottori.lg.jp/secure/128402/ikkatu.pdf;2022-06
+# --- 32 島根 ---
+spec|32|隠岐の岩ガキ|3-6|島根県「隠岐のいわがき」(購入できるのは概ね3月から6月までの4ヶ月間);https://www1.pref.shimane.lg.jp/industry/suisan/shinkou/gyosei_info/oki_iwagaki/toiawase.html?site=sp;2026-12-07
+spec|32|出雲そばの新そば|10-11|農林水産省「うちの郷土料理」出雲そば(秋にとれたばかりのそばの実を使った新そばの出回る時期が旬);https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/izumosoba_shimane.html;2026-12-07
+spec|32|宍道湖のしじみ|1-2|島根県 東部農林水産振興センター「2月のおすすめ料理 シジミ」(7月前後の土用シジミと1-2月の寒シジミの2回の旬);https://www.pref.shimane.lg.jp/industry/suisan/chiho_kikan/matsue_suisan/suisansinkou/shun/sijimi.html;2026-12-07
+# --- 33 岡山 ---
+spec|33|白桃|7-8|岡山県広報紙「晴れの国おかやま」2025年6月号(清水白桃 7月中旬から8月中旬、おかやま夢白桃 7月下旬から8月下旬);https://www.pref.okayama.jp/page/977659.html;2025-06
+spec|33|マスカット|5-10|岡山県広報紙「晴れの国おかやま」2025年6月号(マスカット・オブ・アレキサンドリア 5月中旬から10月下旬);https://www.pref.okayama.jp/page/977659.html;2025-06
